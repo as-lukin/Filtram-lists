@@ -1,7 +1,7 @@
 # Ads & Advertising
-# Updated: 2026-12-05 11:19 UTC
+# Updated: 2026-12-06 11:04 UTC
 # Format: hosts (0.0.0.0 domain.com)
-# Total: 712,362
+# Total: 712,961
 
 0.0.0.0 0--0.info
 0.0.0.0 0--4.com
@@ -4088,6 +4088,7 @@
 0.0.0.0 1086292-42.chat.api.drift.com
 0.0.0.0 108630-30.chat.api.drift.com
 0.0.0.0 1086343-43.chat.api.drift.com
+0.0.0.0 1086ppp.com
 0.0.0.0 1087.casino
 0.0.0.0 10870841.collect.igodigital.com
 0.0.0.0 10872821.bang.360.cn
@@ -8006,6 +8007,7 @@
 0.0.0.0 16i6nuuc2ej.koelewijn.nl
 0.0.0.0 16iis7i2p.de
 0.0.0.0 16k1.casino
+0.0.0.0 16m1l79zfgqq1mx.rest
 0.0.0.0 16mprhomeassistant.duckdns.org
 0.0.0.0 16mzw9gff.com
 0.0.0.0 16no.com
@@ -8598,6 +8600,7 @@
 0.0.0.0 186-tv.com
 0.0.0.0 186.6.87.194.dynamic.dol.ru
 0.0.0.0 18604.engine.mobileapptracking.com
+0.0.0.0 1860750.xyz
 0.0.0.0 186184.engine.mobileapptracking.com
 0.0.0.0 1861united.com
 0.0.0.0 1862.cc
@@ -9226,6 +9229,7 @@
 0.0.0.0 198973.engine.mobileapptracking.com
 0.0.0.0 198b531aae.com
 0.0.0.0 198ce.com
+0.0.0.0 198macros.org
 0.0.0.0 198yunhu.com
 0.0.0.0 199-events.olark.com
 0.0.0.0 199-qid-730.mktoresp.com
@@ -10129,6 +10133,7 @@
 0.0.0.0 1uwcex4qf9z.test-115.dapp.ml
 0.0.0.0 1v.5vfk9hllh6jbkiylrlu.cyou
 0.0.0.0 1v1lol.app
+0.0.0.0 1v8s1md377.com
 0.0.0.0 1va3vpbjxq.kameleoon.eu
 0.0.0.0 1vag.com
 0.0.0.0 1vc.casino
@@ -11083,6 +11088,7 @@
 0.0.0.0 20bd.pandasuite.io
 0.0.0.0 20bet-onlinecasino.com
 0.0.0.0 20bet.partners
+0.0.0.0 20betcasino.io
 0.0.0.0 20betcasinocz.cz
 0.0.0.0 20betcasinoonline.com
 0.0.0.0 20betlivex.com
@@ -11317,6 +11323,7 @@
 0.0.0.0 21privecasino.net
 0.0.0.0 21pron.com
 0.0.0.0 21q.casino
+0.0.0.0 21redcasino.org
 0.0.0.0 21rxi6k7n9ry6v4gm9gy4e1ngw4.cfd
 0.0.0.0 21server2request4secure44action3control3.duckdns.org
 0.0.0.0 21sextury.com
@@ -11505,6 +11512,7 @@
 0.0.0.0 2292.tm.zedo.com
 0.0.0.0 229212770.keywordblocks.com
 0.0.0.0 22928.engine.mobileapptracking.com
+0.0.0.0 2295979.cc
 0.0.0.0 2296.casino
 0.0.0.0 229689.measurementapi.com
 0.0.0.0 2297.bitterstrawberry.com
@@ -12434,6 +12442,7 @@
 0.0.0.0 27aa17ec94.com
 0.0.0.0 27angshome27.duckdns.org
 0.0.0.0 27bad22e4a.com
+0.0.0.0 27c5hkn9lmv5umxlroxmyp5uw6.cfd
 0.0.0.0 27ceb2d5631623.com
 0.0.0.0 27charolais.duckdns.org
 0.0.0.0 27e.casino
@@ -14836,6 +14845,7 @@
 0.0.0.0 365456.net
 0.0.0.0 3656-adsvideo.s3.ap-southeast-1.amazonaws.com
 0.0.0.0 3656.engine.mobileapptracking.com
+0.0.0.0 365612.top
 0.0.0.0 365615.top
 0.0.0.0 365632.top
 0.0.0.0 365648.top
@@ -16004,6 +16014,7 @@
 0.0.0.0 3myad.com
 0.0.0.0 3n2nc158v6u5hv6o.cfd
 0.0.0.0 3n3b4n.cyou
+0.0.0.0 3n8jw0lox.com
 0.0.0.0 3naked.com
 0.0.0.0 3nb.staging.dnsoit.staging.dnsovh.duckdns.org
 0.0.0.0 3nbf4.com
@@ -20879,6 +20890,7 @@
 0.0.0.0 62358302.adoric-om.com
 0.0.0.0 6236090.fls.doubleclick.net
 0.0.0.0 624224224.duckdns.org
+0.0.0.0 624679.shop
 0.0.0.0 6249.casino
 0.0.0.0 624ebhome.duckdns.org
 0.0.0.0 625-grj-400.mktoresp.com
@@ -21981,6 +21993,7 @@
 0.0.0.0 6ovgrmfz8y9voqzjg.vxti515h6fjnfcpbv.cyou
 0.0.0.0 6ovzwbq4o.com
 0.0.0.0 6ox.de
+0.0.0.0 6oyp8fdhex.com
 0.0.0.0 6p2bh.voluumtrk.com
 0.0.0.0 6p2g1kk03.com
 0.0.0.0 6p6vcukqz.com
@@ -22348,6 +22361,7 @@
 0.0.0.0 71b2d37f74.com
 0.0.0.0 71bcab8994dbe2.com
 0.0.0.0 71boqtehmkjgqgq0i5ok.duckdns.org
+0.0.0.0 71c6af0052.com
 0.0.0.0 71d7511a4861068.com
 0.0.0.0 71daking.duckdns.org
 0.0.0.0 71df446534.com
@@ -23660,6 +23674,7 @@
 0.0.0.0 7ut9n4f4ugecpyk1.rest
 0.0.0.0 7uy6534y.cyou
 0.0.0.0 7v4.casino
+0.0.0.0 7v53dxikm.com
 0.0.0.0 7v8rya73sj.com
 0.0.0.0 7v9z22.verkaufsagentcoburg.de
 0.0.0.0 7vhyc.voluumtrk.com
@@ -24404,6 +24419,7 @@
 0.0.0.0 874-qav-410.mktoresp.com
 0.0.0.0 87427.polldaddy.com
 0.0.0.0 874376-hb.adomik.com
+0.0.0.0 874521.top
 0.0.0.0 874882481.keywordblocks.com
 0.0.0.0 875-kcq-600.mktoresp.com
 0.0.0.0 875-snb-430.mktoresp.com
@@ -25459,6 +25475,7 @@
 0.0.0.0 92p3c8lgqt.com
 0.0.0.0 92pkr4.com
 0.0.0.0 92q.casino
+0.0.0.0 92r37jllx6zzmr2b.cfd
 0.0.0.0 92ud.casino
 0.0.0.0 92v.casino
 0.0.0.0 92wewp9qeh8ncupgw6.2qeinqikymhvm45wt.cyou
@@ -25493,6 +25510,7 @@
 0.0.0.0 9333.302br.net
 0.0.0.0 93367.hittail.com
 0.0.0.0 9340.302br.net
+0.0.0.0 93418283717218181.sbs
 0.0.0.0 93423fa56d.com
 0.0.0.0 934285023e.com
 0.0.0.0 9344.casino
@@ -26479,6 +26497,7 @@
 0.0.0.0 9pl23gzv-458c55ed44815d8b4c304e7f58389dbe4bb82ead-am1.d.aa.online-metrix.net
 0.0.0.0 9pl23gzv-b0d6c1c5f8bbf7ec0282a4bfa2a27d98ba6f46d3-am1.d.aa.online-metrix.net
 0.0.0.0 9pltwnhrrcp5ixu.rest
+0.0.0.0 9pmxhcifexr2xruhzi52zt.cfd
 0.0.0.0 9pohbga.com
 0.0.0.0 9pp.gulper.uodoo.com
 0.0.0.0 9pproduction.duckdns.org
@@ -26530,6 +26549,7 @@
 0.0.0.0 9txiqedo.com
 0.0.0.0 9txnu9rlmd.com
 0.0.0.0 9ty1.com
+0.0.0.0 9u4hi84rfghy9ybqhj.cfd
 0.0.0.0 9uim1pc4ej4n.ru.themoneytizer.com
 0.0.0.0 9utwbj08.top
 0.0.0.0 9uyqjkvnxj.xyz
@@ -26603,8 +26623,11 @@
 0.0.0.0 a-counters.com
 0.0.0.0 a-da.invideo.io
 0.0.0.0 a-delivery.rmbl.ws
+0.0.0.0 a-dog.top
 0.0.0.0 a-engine.hktdc.com
+0.0.0.0 a-euphemism.cfd
 0.0.0.0 a-fds.youborafds01.com
+0.0.0.0 a-gossamer.cfd
 0.0.0.0 a-hentai.tv
 0.0.0.0 a-home.duckdns.org
 0.0.0.0 a-i-ad.com
@@ -26630,6 +26653,7 @@
 0.0.0.0 a-ogremustcrush.duckdns.org
 0.0.0.0 a-origin.teads.tv
 0.0.0.0 a-pagerank.net
+0.0.0.0 a-penumbra.cfd
 0.0.0.0 a-q-software.com
 0.0.0.0 a-r.duckdns.org
 0.0.0.0 a-redirect.com
@@ -26638,6 +26662,7 @@
 0.0.0.0 a-resources.armra.com
 0.0.0.0 a-ring.msedge.net
 0.0.0.0 a-sac.aa.online-metrix.net
+0.0.0.0 a-salient.cfd
 0.0.0.0 a-sb-ec.adtechus.com
 0.0.0.0 a-sjo.1rx.io
 0.0.0.0 a-srvjsr.media.net
@@ -37437,6 +37462,7 @@
 0.0.0.0 acimacredit.com
 0.0.0.0 acimo.com
 0.0.0.0 acinet.in
+0.0.0.0 acinousidleset.com
 0.0.0.0 acinster.info
 0.0.0.0 acint.net
 0.0.0.0 acinuf.com
@@ -37558,6 +37584,7 @@
 0.0.0.0 acochran.dev
 0.0.0.0 acodes.b2b.cn
 0.0.0.0 acofrnsr44es3954b.com
+0.0.0.0 acoineoodlinstaivers.cyou
 0.0.0.0 acoiultmwjrdf.space
 0.0.0.0 acollector.wb.ru
 0.0.0.0 acolytelwo.qpon
@@ -56671,6 +56698,7 @@
 0.0.0.0 adleverage.tv
 0.0.0.0 adlgmptbgi.duckdns.org
 0.0.0.0 adlgo.nzepouches.com
+0.0.0.0 adlhbfkgojhok.online
 0.0.0.0 adlib.cptv.jp
 0.0.0.0 adlib.info
 0.0.0.0 adlibr.com
@@ -57548,6 +57576,7 @@
 0.0.0.0 admiralexternal.com
 0.0.0.0 admiralife.com
 0.0.0.0 admiralproxied.com
+0.0.0.0 admiralsharkcasino.org
 0.0.0.0 admiralsnackbar.duckdns.org
 0.0.0.0 admiralx-897.top
 0.0.0.0 admiralx-aep.top
@@ -58379,6 +58408,7 @@
 0.0.0.0 adorableanger.com
 0.0.0.0 adorableattention.com
 0.0.0.0 adorablebass.com
+0.0.0.0 adorablebonnet.biz
 0.0.0.0 adorablecaravandominion.com
 0.0.0.0 adorablecase.pro
 0.0.0.0 adorablekind.pro
@@ -70845,6 +70875,7 @@
 0.0.0.0 afr.amenfragrances.com
 0.0.0.0 afr4g5.de
 0.0.0.0 afraid-attempt.com
+0.0.0.0 afraid-pop.pro
 0.0.0.0 afraid-resolution.com
 0.0.0.0 afraidferocious.com
 0.0.0.0 afraidhardcover.com
@@ -70854,6 +70885,7 @@
 0.0.0.0 aframe1.duckdns.org
 0.0.0.0 aframe4.duckdns.org
 0.0.0.0 afrazao.duckdns.org
+0.0.0.0 afrdavwrmoezr.space
 0.0.0.0 afrdtech.com
 0.0.0.0 afreehome.com
 0.0.0.0 afreetsat.com
@@ -73327,6 +73359,7 @@
 0.0.0.0 ajhgrwugxz.duckdns.org
 0.0.0.0 ajhha.duckdns.org
 0.0.0.0 ajhinde.duckdns.org
+0.0.0.0 ajhkkjsbtsusx.site
 0.0.0.0 ajhlqpoyvy.duckdns.org
 0.0.0.0 ajhomeassistant.duckdns.org
 0.0.0.0 ajhwwlye.com
@@ -75533,6 +75566,7 @@
 0.0.0.0 alertdeiivery.com
 0.0.0.0 alertdomainverify.duckdns.org
 0.0.0.0 alerte-noreply.fr
+0.0.0.0 alertednanesnoebcd.cyou
 0.0.0.0 alerter.pl
 0.0.0.0 alertgraph.com
 0.0.0.0 alertlogic.co1.qualtrics.com
@@ -76207,6 +76241,7 @@
 0.0.0.0 aljdbnno.sportadventure.pl
 0.0.0.0 aljfarainternational.ly
 0.0.0.0 aljjiysqca.duckdns.org
+0.0.0.0 aljkryfu.in
 0.0.0.0 aljmhztthtchf.icu
 0.0.0.0 aljornjragr.com
 0.0.0.0 aljothcgodyrw.space
@@ -77546,6 +77581,7 @@
 0.0.0.0 alyhenjd.com
 0.0.0.0 alyhlhyhaetbk.com
 0.0.0.0 alyonashvetsmerch.store
+0.0.0.0 alypacqfieinz.website
 0.0.0.0 alypinehubbly.cyou
 0.0.0.0 alypremistand.xyz
 0.0.0.0 alyqervan.org
@@ -78862,6 +78898,7 @@
 0.0.0.0 ampry.com
 0.0.0.0 ampscamp.net
 0.0.0.0 ampserviceslimited.demdex.net
+0.0.0.0 ampsglided.cyou
 0.0.0.0 ampsinc.net
 0.0.0.0 ampsweb01.clicktale.net
 0.0.0.0 ampsxt.ultrafashion.net
@@ -82292,6 +82329,7 @@
 0.0.0.0 anattoeburin.cyou
 0.0.0.0 anattospursier.com
 0.0.0.0 anatumdezincallured.qpon
+0.0.0.0 anaudiaottawasjewish.cyou
 0.0.0.0 anaumb.com
 0.0.0.0 anaviv.ro
 0.0.0.0 anawkward.com
@@ -82977,6 +83015,7 @@
 0.0.0.0 angularpoppyrobbing.com
 0.0.0.0 angularsg.com
 0.0.0.0 angullar.com.br
+0.0.0.0 angulusbarfly.cfd
 0.0.0.0 angus74.duckdns.org
 0.0.0.0 angusmemor.info
 0.0.0.0 angusrobertson.pxf.io
@@ -84714,6 +84753,7 @@
 0.0.0.0 apdc3n.adpushup.com
 0.0.0.0 apdcpfgctvewj.space
 0.0.0.0 apddozcgdh.com
+0.0.0.0 apdhlhs3.xyz
 0.0.0.0 apdigitalorg.112.2o7.net
 0.0.0.0 apdigitalorgovn.112.2o7.net
 0.0.0.0 apdlrhfuehdvs-adkelfir.duckdns.org
@@ -87565,6 +87605,7 @@
 0.0.0.0 apiin.lbesecapi.com
 0.0.0.0 apiinfo.duckdns.org
 0.0.0.0 apiinit.amap.com
+0.0.0.0 apije.help
 0.0.0.0 apikazchunbw.duckdns.org
 0.0.0.0 apikeys.civiccomputing.com
 0.0.0.0 apikit.jorgepenillo.com.br
@@ -87637,6 +87678,7 @@
 0.0.0.0 apiserver.vanessagodoifisioterapeuta.com.br
 0.0.0.0 apiserverduck.duckdns.org
 0.0.0.0 apiservices.krxd.net
+0.0.0.0 apishlyglossa.cfd
 0.0.0.0 apishow.babybus.com
 0.0.0.0 apishowstats.babybus.com
 0.0.0.0 apiskywebbercom-a.akamaihd.net
@@ -90125,6 +90167,7 @@
 0.0.0.0 appnexus.net
 0.0.0.0 appnexusgslb.net
 0.0.0.0 appnlab.g2afse.com
+0.0.0.0 appnovobanco.com
 0.0.0.0 appnow.sbs
 0.0.0.0 appnplaymobi.com
 0.0.0.0 appnvkryvazjj.site
@@ -95912,6 +95955,7 @@
 0.0.0.0 atwhiqmah.in
 0.0.0.0 atwi.duckdns.org
 0.0.0.0 atwi.pl
+0.0.0.0 atwitchtalisay.com
 0.0.0.0 atwmcd.com
 0.0.0.0 atwnikequq.duckdns.org
 0.0.0.0 atwola-sb-ams.adtech.de
@@ -96827,6 +96871,7 @@
 0.0.0.0 austrialotterie.com
 0.0.0.0 austrianairlines.122.2o7.net
 0.0.0.0 austrypulsory.club
+0.0.0.0 ausubospict.click
 0.0.0.0 ausunhome.duckdns.org
 0.0.0.0 ausurveys.iad1.qualtrics.com
 0.0.0.0 ausvantagecapital.com
@@ -97607,6 +97652,7 @@
 0.0.0.0 autoscout24.widget.criteo.com
 0.0.0.0 autoscurt24.de
 0.0.0.0 autosecure.cy
+0.0.0.0 autoskola-testovi.com
 0.0.0.0 autosmingierpinales.cfd
 0.0.0.0 autosound.cn
 0.0.0.0 autospies.us.intellitxt.com
@@ -98978,6 +99024,7 @@
 0.0.0.0 axe-net.com
 0.0.0.0 axecash.com
 0.0.0.0 axecasino.com
+0.0.0.0 axecasino.io
 0.0.0.0 axeclbthp.com
 0.0.0.0 axedint.com
 0.0.0.0 axedon1.duckdns.org
@@ -99524,6 +99571,7 @@
 0.0.0.0 ayon.impressofits.com
 0.0.0.0 ayonwa.duckdns.org
 0.0.0.0 ayoo-kitaspin-freefire.duckdns.org
+0.0.0.0 ayooaocjysnpg.site
 0.0.0.0 ayoptcbppwmnw.site
 0.0.0.0 ayotising.com
 0.0.0.0 ayoubhome.duckdns.org
@@ -102884,6 +102932,7 @@
 0.0.0.0 bankrateloan.com
 0.0.0.0 bankrolla.com
 0.0.0.0 bankruptconstrue.com
+0.0.0.0 bankruptcyrhodeisland.com
 0.0.0.0 bankruptcywizard.com
 0.0.0.0 banks.adpinfo.com
 0.0.0.0 banksecurity.ws
@@ -103964,6 +104013,7 @@
 0.0.0.0 bantay-bahay.duckdns.org
 0.0.0.0 bantayatimon.cfd
 0.0.0.0 bantaytururi.qpon
+0.0.0.0 banteryisuret.cyou
 0.0.0.0 bantex.ru
 0.0.0.0 bantgoau.com
 0.0.0.0 banthang.me
@@ -105178,6 +105228,7 @@
 0.0.0.0 bb2a5f24b3.com
 0.0.0.0 bb2c68869a.com
 0.0.0.0 bb2d37b777.com
+0.0.0.0 bb2fi7yr2fvt6mry.rest
 0.0.0.0 bb2k0pq1vf.com
 0.0.0.0 bb2r.com
 0.0.0.0 bb2yikqzhooi34.rest
@@ -105509,6 +105560,7 @@
 0.0.0.0 bbuildersget.com
 0.0.0.0 bbuki.duckdns.org
 0.0.0.0 bbumgames.pushwoosh.com
+0.0.0.0 bbumkzdntqbxc.site
 0.0.0.0 bbuni.com
 0.0.0.0 bbunieesjwuiz.space
 0.0.0.0 bbuybhauwbrwz.site
@@ -105744,6 +105796,7 @@
 0.0.0.0 bck-herz.propellerads.com
 0.0.0.0 bck01.tubemogul.com
 0.0.0.0 bckbhadz.com
+0.0.0.0 bckbjfywyvlzm.space
 0.0.0.0 bckcdquvbscu.com
 0.0.0.0 bckmtidcnrobwh.bid
 0.0.0.0 bckojax.duckdns.org
@@ -106161,6 +106214,7 @@
 0.0.0.0 bdl.xefyr.com
 0.0.0.0 bdl77.duckdns.org
 0.0.0.0 bdli.jacopomtl.com
+0.0.0.0 bdlrp.com
 0.0.0.0 bdlsimnvym.duckdns.org
 0.0.0.0 bdlswelled.qpon
 0.0.0.0 bdlzbdqdca.duckdns.org
@@ -106272,6 +106326,7 @@
 0.0.0.0 bdvenlineaconfirmate.pages.dev
 0.0.0.0 bdvmetricas.banvenez.com.ve
 0.0.0.0 bdvrv.fatbraintoys.com
+0.0.0.0 bdvtvhacbwfzx.online
 0.0.0.0 bdwafx.com
 0.0.0.0 bdwahasy.com
 0.0.0.0 bdwbhawmls.duckdns.org
@@ -106625,6 +106680,7 @@
 0.0.0.0 beakertroll.com
 0.0.0.0 beakexcursion.com
 0.0.0.0 beakfuljato.com
+0.0.0.0 beaksattargarron.cfd
 0.0.0.0 beakzilla.duckdns.org
 0.0.0.0 bealafulup.com
 0.0.0.0 bealion.com
@@ -106952,6 +107008,7 @@
 0.0.0.0 becoquins.net
 0.0.0.0 becorsolaom.com
 0.0.0.0 becortes.duckdns.org
+0.0.0.0 becostnaim.cyou
 0.0.0.0 becostozonousfratch.qpon
 0.0.0.0 becosttobacco.qpon
 0.0.0.0 becqccotxb.duckdns.org
@@ -107167,6 +107224,7 @@
 0.0.0.0 beep64.duckdns.org
 0.0.0.0 beeparentdo.com
 0.0.0.0 beepbeep-casino.de
+0.0.0.0 beepbeepcasino.io
 0.0.0.0 beepbeepcasino29.com
 0.0.0.0 beepergaily.com
 0.0.0.0 beepha.duckdns.org
@@ -108875,6 +108933,7 @@
 0.0.0.0 bet808.casino
 0.0.0.0 bet808.poker
 0.0.0.0 bet83058.com
+0.0.0.0 bet83064.com
 0.0.0.0 bet88vip.cyou
 0.0.0.0 bet90forward.app
 0.0.0.0 bet90forward.win
@@ -109325,6 +109384,7 @@
 0.0.0.0 bettwarenshopde.widget.criteo.com
 0.0.0.0 bettydwarfcoincident.com
 0.0.0.0 betuelhomeassistant.duckdns.org
+0.0.0.0 betukcasino.org
 0.0.0.0 beturtwiga.com
 0.0.0.0 betus.com.pa
 0.0.0.0 betvarzeshkade.online
@@ -109937,6 +109997,7 @@
 0.0.0.0 bgpglass.com
 0.0.0.0 bgpng.me
 0.0.0.0 bgpp0h-x8ki-letl-twmt.n7.xano.io
+0.0.0.0 bgppjhokxhlaw.website
 0.0.0.0 bgpxrwjrbsjb.com
 0.0.0.0 bgqamxuxabntp.space
 0.0.0.0 bgqantksojipe.online
@@ -111696,6 +111757,7 @@
 0.0.0.0 bimaskeymen.rest
 0.0.0.0 bimat.herveleger.com
 0.0.0.0 bimathyphy.com
+0.0.0.0 bimbahnsgd.icu
 0.0.0.0 bimbdffujb.duckdns.org
 0.0.0.0 bimbim.com
 0.0.0.0 bimbocash.com
@@ -111834,6 +111896,7 @@
 0.0.0.0 bingoal.be
 0.0.0.0 bingoal.nl
 0.0.0.0 bingoalcasino.be
+0.0.0.0 bingoaliens.net
 0.0.0.0 bingoaovivo14.net
 0.0.0.0 bingoballroom.com
 0.0.0.0 bingobarmy.net
@@ -111842,12 +111905,15 @@
 0.0.0.0 bingobounceme.duckdns.org
 0.0.0.0 bingocabin.com
 0.0.0.0 bingocafecasino.com
+0.0.0.0 bingoemcasa16.com
 0.0.0.0 bingoemcasa7.com
 0.0.0.0 bingoemcasa8.com
 0.0.0.0 bingoemcasa9.com
 0.0.0.0 bingohall.ag
+0.0.0.0 bingoireland.org
 0.0.0.0 bingoirish.org
 0.0.0.0 bingoless.comfreesideplus.co.sts.detmer.duckdns.org
+0.0.0.0 bingoloft.org
 0.0.0.0 bingooverdosegroom.com
 0.0.0.0 bingoplus.com
 0.0.0.0 bingoplus.net
@@ -111855,6 +111921,8 @@
 0.0.0.0 bingoplus.pro
 0.0.0.0 bingorevenue.directtrack.com
 0.0.0.0 bingosallerlei.com
+0.0.0.0 bingostorm.net
+0.0.0.0 bingostreet.org
 0.0.0.0 bingoxl.nl
 0.0.0.0 bingp.ru
 0.0.0.0 bingq.ru
@@ -113414,6 +113482,7 @@
 0.0.0.0 bkfilgmhnnbq.com
 0.0.0.0 bkfiwwkbet.duckdns.org
 0.0.0.0 bkflybitzrqic.site
+0.0.0.0 bkfqa.help
 0.0.0.0 bkfs.az1.qualtrics.com
 0.0.0.0 bkfs.qualtrics.com
 0.0.0.0 bkgclwupffqez.site
@@ -115169,6 +115238,7 @@
 0.0.0.0 blopm.alchemistand.co
 0.0.0.0 blorgkjhbhoqr.bid
 0.0.0.0 blossomadnetwork.com
+0.0.0.0 blossomrainbow.pro
 0.0.0.0 blossoms.com
 0.0.0.0 blossomstorm.com
 0.0.0.0 blosxdrahq.duckdns.org
@@ -115200,6 +115270,7 @@
 0.0.0.0 bloxlink.site
 0.0.0.0 bloxlink.xyz
 0.0.0.0 bloxplay.com
+0.0.0.0 bloxshade.vip
 0.0.0.0 blpb4wu1mxkehlxuwglp8mzch3cxr1509455380.nuid.imrworldwide.com
 0.0.0.0 blpigisjqbykc.site
 0.0.0.0 blprgctcgxjreyu.com
@@ -117283,6 +117354,7 @@
 0.0.0.0 bolerocolyumhalm.cfd
 0.0.0.0 bolesfarms.com
 0.0.0.0 boletas.duckdns.org
+0.0.0.0 boleticchartssalvage.cfd
 0.0.0.0 boleticexilerstroked.qpon
 0.0.0.0 boleto-uno.mx
 0.0.0.0 boleto.duckdns.org
@@ -118727,6 +118799,7 @@
 0.0.0.0 bouygues-care.inq.com
 0.0.0.0 bouzechoby.net
 0.0.0.0 bovada.lv
+0.0.0.0 bovadacasino.io
 0.0.0.0 bovatech.cc
 0.0.0.0 bovecrecaje.com
 0.0.0.0 bovedincustody.store
@@ -118800,6 +118873,7 @@
 0.0.0.0 bowsguaka.cfd
 0.0.0.0 bowtieclips.com
 0.0.0.0 bowtk.com
+0.0.0.0 bowwortunmerge.click
 0.0.0.0 bowwowsyrbk.qpon
 0.0.0.0 box-claim757.duckdns.org
 0.0.0.0 box-en.com
@@ -118997,6 +119071,7 @@
 0.0.0.0 bpatsch-mon1.duckdns.org
 0.0.0.0 bpauszxiaozwb.site
 0.0.0.0 bpb.bikalpabazar.com
+0.0.0.0 bpbaaamyupczk.site
 0.0.0.0 bpbeyfdaqi.duckdns.org
 0.0.0.0 bpblqdfe.bid
 0.0.0.0 bpblv.katesylvester.co.nz
@@ -120573,6 +120648,7 @@
 0.0.0.0 brightcom.com
 0.0.0.0 brightcomparison.pro
 0.0.0.0 brightcoral.biz
+0.0.0.0 brightcoral.pro
 0.0.0.0 brightcoremind.com
 0.0.0.0 brightcove.112.2o7.net
 0.0.0.0 brightcove01-secure.brightcove.com
@@ -123588,6 +123664,9 @@
 0.0.0.0 bubblygalaxy.com
 0.0.0.0 bubblygrain.biz
 0.0.0.0 bubblyharbor.com
+0.0.0.0 bubblynest.biz
+0.0.0.0 bubblynest.info
+0.0.0.0 bubblynest.mobi
 0.0.0.0 bubblysister.pro
 0.0.0.0 bubblytennis.pro
 0.0.0.0 bubblyzucchini.com
@@ -124332,6 +124411,7 @@
 0.0.0.0 buntingvera.shop
 0.0.0.0 buntirejai.store
 0.0.0.0 bunvnajk.com
+0.0.0.0 bunyaclass.com
 0.0.0.0 bunyan.blueoxmusicfestival.com
 0.0.0.0 bunyip.duckdns.org
 0.0.0.0 bunyorogoyishescalin.qpon
@@ -125267,6 +125347,7 @@
 0.0.0.0 bvlgarian.duckdns.org
 0.0.0.0 bvlgarijapan.com
 0.0.0.0 bvlpbn.goldenpark.es
+0.0.0.0 bvlydvlcondll.website
 0.0.0.0 bvmbnr.xyz
 0.0.0.0 bvmcdn.com
 0.0.0.0 bvmcdn.net
@@ -125605,6 +125686,7 @@
 0.0.0.0 bwknu1lo.top
 0.0.0.0 bwkpkx.projectxparis.com
 0.0.0.0 bwkqrlkhscfzh.website
+0.0.0.0 bwkxuqyqowlji.site
 0.0.0.0 bwlfhhnlsvljs.online
 0.0.0.0 bwliycjojqize.online
 0.0.0.0 bwlkup.alphonso.tv
@@ -125795,6 +125877,7 @@
 0.0.0.0 bxg9wu61le3asrkgwrbp.duckdns.org
 0.0.0.0 bxgfegzpnb.duckdns.org
 0.0.0.0 bxgsohfuay.duckdns.org
+0.0.0.0 bxgxdcdnvons.com
 0.0.0.0 bxhnfmijbikzg.space
 0.0.0.0 bxhnjzyusvery.website
 0.0.0.0 bxhrevzcrq.duckdns.org
@@ -125818,6 +125901,7 @@
 0.0.0.0 bxlozjbojoxhw.website
 0.0.0.0 bxlrcubgug.duckdns.org
 0.0.0.0 bxlsct.ex-shop.net
+0.0.0.0 bxmkvqftjfvvs.website
 0.0.0.0 bxmlsu.aluahotels.com
 0.0.0.0 bxmyyupyexyci.space
 0.0.0.0 bxnahnmshiwps.online
@@ -129015,6 +129099,7 @@
 0.0.0.0 camanaytact.cfd
 0.0.0.0 camance.offerstrack.net
 0.0.0.0 camanohouse.duckdns.org
+0.0.0.0 camansiborane.cyou
 0.0.0.0 camara-verde.org
 0.0.0.0 camara.demoniete.duckdns.org
 0.0.0.0 camara.gsp96.duckdns.org
@@ -130644,8 +130729,10 @@
 0.0.0.0 cappushino.com
 0.0.0.0 capquestglobal.com
 0.0.0.0 capquqhuiazl.com
+0.0.0.0 caprenewquanti.com
 0.0.0.0 caprewards.go2cloud.org
 0.0.0.0 capriceawelessaweless.com
+0.0.0.0 capricecapitalpartners.com
 0.0.0.0 capriceprop.com
 0.0.0.0 capricetheme.com
 0.0.0.0 capricious-chosen.com
@@ -135697,6 +135784,7 @@
 0.0.0.0 ccph.iad1.qualtrics.com
 0.0.0.0 ccpipharma.com
 0.0.0.0 ccpmo.com
+0.0.0.0 ccpnyxrevzqes.online
 0.0.0.0 ccpnzfts.com
 0.0.0.0 ccpqdwlyll.duckdns.org
 0.0.0.0 ccpqzlqzfxqey.space
@@ -135820,6 +135908,7 @@
 0.0.0.0 ccxvdvjojz.duckdns.org
 0.0.0.0 ccyasvfuss.in
 0.0.0.0 ccyavrows.com
+0.0.0.0 ccyoqysilhgyd.site
 0.0.0.0 ccyq.adj.st
 0.0.0.0 ccyttdkwntyhx.com
 0.0.0.0 ccyxvgbxvdfde.com
@@ -139317,6 +139406,7 @@
 0.0.0.0 cerberus.sqrt-5041.de
 0.0.0.0 cerberusclaw.duckdns.org
 0.0.0.0 cerberushead1o07.com
+0.0.0.0 cerboti.sbs
 0.0.0.0 cerc-mq.fr
 0.0.0.0 cercap.cd
 0.0.0.0 cerceipremon.com
@@ -140204,6 +140294,7 @@
 0.0.0.0 chaeyeon.duckdns.org
 0.0.0.0 chafeplayedgaze.com
 0.0.0.0 chaferfathom.com
+0.0.0.0 chafessulk.rest
 0.0.0.0 chafetrianglepool.com
 0.0.0.0 chaffey.qualtrics.com
 0.0.0.0 chafouin.duckdns.org
@@ -141842,6 +141933,7 @@
 0.0.0.0 cheksc.event-tersembunyi-01919.duckdns.org
 0.0.0.0 chekseme.net
 0.0.0.0 cheksoam.com
+0.0.0.0 chelaepentrit.click
 0.0.0.0 chelakeememoods.net
 0.0.0.0 chelick.net
 0.0.0.0 chelisa.com
@@ -141936,6 +142028,7 @@
 0.0.0.0 cherriesstoneridge.com
 0.0.0.0 cherriestruck.space
 0.0.0.0 cherrposiz.store
+0.0.0.0 cherry-jackpot-casino.com
 0.0.0.0 cherry-lips.com
 0.0.0.0 cherry.boxburning.com
 0.0.0.0 cherry.flipboard.com
@@ -142089,6 +142182,7 @@
 0.0.0.0 chiackpeckage.cfd
 0.0.0.0 chiaiesearcahome.duckdns.org
 0.0.0.0 chiamfxz.com
+0.0.0.0 chiamgorrel.com
 0.0.0.0 chiang324.duckdns.org
 0.0.0.0 chiantiriem.com
 0.0.0.0 chiara-scambianza.net
@@ -142862,6 +142956,7 @@
 0.0.0.0 chowhouse.duckdns.org
 0.0.0.0 chowingethnize.com
 0.0.0.0 chowingtwains.qpon
+0.0.0.0 chowseslast.cyou
 0.0.0.0 chowsespenal.qpon
 0.0.0.0 chowstyle.com
 0.0.0.0 chowsundrawn.cyou
@@ -144891,6 +144986,7 @@
 0.0.0.0 ckplyddwkkvek.online
 0.0.0.0 ckpool.org
 0.0.0.0 ckprywhyjlilp.website
+0.0.0.0 ckpuadkwbvmni.site
 0.0.0.0 ckpxtt.justfly.com
 0.0.0.0 ckpyqgorlfdko.site
 0.0.0.0 ckqby.com
@@ -145718,6 +145814,7 @@
 0.0.0.0 claritas.com
 0.0.0.0 clarity-il.com
 0.0.0.0 clarity-infographic.zebra.com
+0.0.0.0 clarity-ms-analytics.com
 0.0.0.0 clarity.abacast.com
 0.0.0.0 clarity.fonio.ai
 0.0.0.0 clarity.inmobi.com
@@ -147609,6 +147706,7 @@
 0.0.0.0 clientcitiizzens.duckdns.org
 0.0.0.0 clientconfig.passport.net
 0.0.0.0 clientedigital.info
+0.0.0.0 clientegerente.digital
 0.0.0.0 clientengagement.ehpartners.com
 0.0.0.0 clientennota-webnl.ddns.info
 0.0.0.0 clientes-times.duckdns.org
@@ -149981,6 +150079,7 @@
 0.0.0.0 cmwsdhdyregbyn.bid
 0.0.0.0 cmx.weightwatchers.com
 0.0.0.0 cmxfbwwuwdyjq.site
+0.0.0.0 cmxtbxbynqi.com
 0.0.0.0 cmxtech.duckdns.org
 0.0.0.0 cmxzphdsqqyqa.site
 0.0.0.0 cmyafglevu.com
@@ -150774,6 +150873,7 @@
 0.0.0.0 cochin.net.anwalt.de
 0.0.0.0 cochinvoided.cyou
 0.0.0.0 cochise.co1.qualtrics.com
+0.0.0.0 cochondrupose.cfd
 0.0.0.0 cochonneries.duckdns.org
 0.0.0.0 cocinilla.panda-nomada.duckdns.org
 0.0.0.0 cociprudential.com.watchdogdns.duckdns.org
@@ -153624,6 +153724,7 @@
 0.0.0.0 com-mitsubishi.netmng.com
 0.0.0.0 com-morningstar.netmng.com
 0.0.0.0 com-noclegi.cfd
+0.0.0.0 com-numerbiletu1323913093021.sbs
 0.0.0.0 com-oferta3491293912.sbs
 0.0.0.0 com-oferta8129391391.sbs
 0.0.0.0 com-oferta81312939123.sbs
@@ -153959,6 +154060,7 @@
 0.0.0.0 comments.eu1.gigya.com
 0.0.0.0 comments.gigya.com
 0.0.0.0 comments.us1.gigya.com
+0.0.0.0 commentsoreecokeney.cfd
 0.0.0.0 commeral.com
 0.0.0.0 commerce.bing.com
 0.0.0.0 commerce.campaignmonitor.com
@@ -157796,6 +157898,7 @@
 0.0.0.0 coralmustang.com
 0.0.0.0 coralogix.com
 0.0.0.0 coralproject.net
+0.0.0.0 coralrainbow.biz
 0.0.0.0 coralreefcottons.com
 0.0.0.0 coralreverie.com
 0.0.0.0 coralrimed.cfd
@@ -158119,6 +158222,7 @@
 0.0.0.0 corifeo.duckdns.org
 0.0.0.0 corignis.duckdns.org
 0.0.0.0 corilaji.top
+0.0.0.0 corinnesegue.rest
 0.0.0.0 corinnewhiffy.com
 0.0.0.0 corinthiancolleges.112.2o7.net
 0.0.0.0 corinthiandesigns.duckdns.org
@@ -158727,6 +158831,7 @@
 0.0.0.0 coughergot.cfd
 0.0.0.0 cougouwhaca.top
 0.0.0.0 couhawhu.net
+0.0.0.0 couhe79.xyz
 0.0.0.0 couhlzwtsxkix.site
 0.0.0.0 couhome.112.2o7.net
 0.0.0.0 couijnmkgjdim.site
@@ -160148,6 +160253,7 @@
 0.0.0.0 countercentral.com
 0.0.0.0 countercity.de
 0.0.0.0 countercity.net
+0.0.0.0 countercommon.com
 0.0.0.0 countercrazy.com
 0.0.0.0 counterfeit-update.ph
 0.0.0.0 counterfeitlearnedpacify.com
@@ -171725,6 +171831,7 @@
 0.0.0.0 cpdqvdvmwlnyq.site
 0.0.0.0 cpduiygqyhfia.website
 0.0.0.0 cpdvdlzrujrsl.online
+0.0.0.0 cpdzclhsyrwqe.website
 0.0.0.0 cpe.dotomi.com
 0.0.0.0 cpe.jdc1840.duckdns.org
 0.0.0.0 cpe.vk.com
@@ -172676,6 +172783,7 @@
 0.0.0.0 crazyprotocol.com
 0.0.0.0 crazyrocket.io
 0.0.0.0 crazyshit.com
+0.0.0.0 crazystarcasino.org
 0.0.0.0 crazythings.duckdns.org
 0.0.0.0 crazythreetannery.chttpwordpress.xn--94q462e06ujb.duckdns.org
 0.0.0.0 crazyvideosempire.com
@@ -175528,6 +175636,7 @@
 0.0.0.0 ctimfrfrmqip.com
 0.0.0.0 ctiprlgcxftdsaiqvk.com
 0.0.0.0 ctirhpp.com
+0.0.0.0 ctivhrirkajdq.website
 0.0.0.0 ctivo.com
 0.0.0.0 ctix8.cheaptickets.com
 0.0.0.0 ctizens-4portal.duckdns.org
@@ -175921,6 +176030,7 @@
 0.0.0.0 cubiqnudow.duckdns.org
 0.0.0.0 cubismfdzqnurt.download
 0.0.0.0 cubistaltumalcaro.qpon
+0.0.0.0 cubitedfractalsaumont.cfd
 0.0.0.0 cubitsannaly.shop
 0.0.0.0 cubo91.duckdns.org
 0.0.0.0 cubocdegen.store
@@ -176526,6 +176636,7 @@
 0.0.0.0 curogmc.com
 0.0.0.0 curranhalltennis.net
 0.0.0.0 currant.duckdns.org
+0.0.0.0 currantgnomonpolls.cfd
 0.0.0.0 curredex.com
 0.0.0.0 curredreflex.com
 0.0.0.0 currela.duckdns.org
@@ -176629,6 +176740,7 @@
 0.0.0.0 curzuy.erfurter-jobanzeiger.de
 0.0.0.0 cuseccharm.com
 0.0.0.0 cusecwhitten.com
+0.0.0.0 cuseczoilism.click
 0.0.0.0 cuselhikouzvr.site
 0.0.0.0 cushioncloselywarmth.com
 0.0.0.0 cushiondrum.com
@@ -178487,6 +178599,7 @@
 0.0.0.0 czygjjsaix.duckdns.org
 0.0.0.0 czyiwbslpkcbq.site
 0.0.0.0 czynhitkvjkkw.space
+0.0.0.0 czyoaztpaplmd.space
 0.0.0.0 czyphxlfihk.com
 0.0.0.0 czystflota.lovable.app
 0.0.0.0 czysthala.lovable.app
@@ -181345,6 +181458,7 @@
 0.0.0.0 d9kvn70l4ogn.com
 0.0.0.0 d9leupuz17y6i.cloudfront.net
 0.0.0.0 d9lq0o81skkdj.cloudfront.net
+0.0.0.0 d9mjs.sbs
 0.0.0.0 d9qjkk0othy76.cloudfront.net
 0.0.0.0 d9r4lqt28t1fm.cloudfront.net
 0.0.0.0 d9rj2sdxjer5v.cloudfront.net
@@ -182931,6 +183045,7 @@
 0.0.0.0 darklabs.duckdns.org
 0.0.0.0 darklaice.duckdns.org
 0.0.0.0 darkline-be.duckdns.org
+0.0.0.0 darklinear.net
 0.0.0.0 darklymajos.shop
 0.0.0.0 darkmap.duckdns.org
 0.0.0.0 darkmatterllc.duckdns.org
@@ -189713,6 +189828,7 @@
 0.0.0.0 datagalaxy.duckdns.org
 0.0.0.0 datagivers.com
 0.0.0.0 datagrail.io
+0.0.0.0 datagrapes.com
 0.0.0.0 datagroup.ua
 0.0.0.0 datagtm.apostou.bet.br
 0.0.0.0 dataguard.de
@@ -189835,6 +189951,7 @@
 0.0.0.0 datareview.maxmind.com
 0.0.0.0 datariaarpent.com
 0.0.0.0 datariaregatta.cyou
+0.0.0.0 datarisk.biz
 0.0.0.0 datariver.ru
 0.0.0.0 datarize.ai
 0.0.0.0 datarobot.com
@@ -190230,6 +190347,7 @@
 0.0.0.0 dauphinem1.qualtrics.com
 0.0.0.0 dauphouloo.net
 0.0.0.0 daurextacie.qpon
+0.0.0.0 daurgzcbhcbyd.site
 0.0.0.0 daurifek.net
 0.0.0.0 dausgekqfy.duckdns.org
 0.0.0.0 dautingquieter.rest
@@ -190432,6 +190550,8 @@
 0.0.0.0 dawnsparholt.store
 0.0.0.0 dawnsunset.me
 0.0.0.0 dawnsunset.org
+0.0.0.0 dawnwaterfall.biz
+0.0.0.0 dawnwaterfall.mobi
 0.0.0.0 dawnyoxanate.qpon
 0.0.0.0 dawonfjvwjcaj.online
 0.0.0.0 dawplm.com
@@ -190558,6 +190678,7 @@
 0.0.0.0 dazzling-bed.pro
 0.0.0.0 dazzling-bone.pro
 0.0.0.0 dazzling-cori.parcial2seguridad.duckdns.org
+0.0.0.0 dazzlingalmond.biz
 0.0.0.0 dazzlingbass.com
 0.0.0.0 dazzlingbonnet.biz
 0.0.0.0 dazzlingbook.com
@@ -192230,6 +192351,7 @@
 0.0.0.0 deasonburrow.duckdns.org
 0.0.0.0 deathaddict.com
 0.0.0.0 deathautosailing.com
+0.0.0.0 deathboundcraft.com
 0.0.0.0 deathdetectives.com
 0.0.0.0 deathereclother.info
 0.0.0.0 deathfriend.com
@@ -193166,6 +193288,7 @@
 0.0.0.0 deinneueszuhause.de
 0.0.0.0 deinschrank01.webtrekk.net
 0.0.0.0 deionlinesalero.shop
+0.0.0.0 deiparacineole.com
 0.0.0.0 deiqehvcdnntg.com
 0.0.0.0 deirdrethelium.cyou
 0.0.0.0 deisd5o6v8rgq.cloudfront.net
@@ -194929,6 +195052,7 @@
 0.0.0.0 deskunfortunate.com
 0.0.0.0 deskwww.s3.amazonaws.com
 0.0.0.0 deslairona.com
+0.0.0.0 deslimecestuy.click
 0.0.0.0 deslinhome.duckdns.org
 0.0.0.0 deslncsiq.com
 0.0.0.0 desmareepom.com
@@ -195865,6 +195989,7 @@
 0.0.0.0 dewapush.com
 0.0.0.0 dewasalink18.duckdns.org
 0.0.0.0 dewataforming.space
+0.0.0.0 dewaxeyrir.cfd
 0.0.0.0 dewbery.duckdns.org
 0.0.0.0 dewdroplagoon.com
 0.0.0.0 dewere.top
@@ -196078,6 +196203,7 @@
 0.0.0.0 dfdghrgb.restaurantkoed.dk
 0.0.0.0 dfdghrgb.restaurantkoed.no
 0.0.0.0 dfdjilnzqgtow.com
+0.0.0.0 dfdlicqugsbo.com
 0.0.0.0 dfdqnv.crazyywins.com
 0.0.0.0 dfds.cloud
 0.0.0.0 dfdsseaways.blueconic.com
@@ -196366,6 +196492,7 @@
 0.0.0.0 dgbpacwbsh.duckdns.org
 0.0.0.0 dgbwya.evyapshop.com
 0.0.0.0 dgc.glympse.com
+0.0.0.0 dgcbdizjfyhmp.space
 0.0.0.0 dgcckgqobcgda.online
 0.0.0.0 dgcjqiep.monsapindantan.fr
 0.0.0.0 dgcollector.evidon.com
@@ -199385,6 +199512,7 @@
 0.0.0.0 disorvicit.store
 0.0.0.0 disourmespot.com
 0.0.0.0 disp.push.iot.360.cn
+0.0.0.0 dispairmeconin.cfd
 0.0.0.0 disparagecaleb.com
 0.0.0.0 disparagepsychopath.com
 0.0.0.0 disparagethence.com
@@ -199702,6 +199830,7 @@
 0.0.0.0 districtm.io
 0.0.0.0 districtm.net
 0.0.0.0 districtprovocativeforceful.com
+0.0.0.0 districtshine.cfd
 0.0.0.0 distrify-production.imgix.net
 0.0.0.0 distrilamadrid.com.ar
 0.0.0.0 distringtrpar.xyz
@@ -199835,6 +199964,7 @@
 0.0.0.0 divekcl7q9fxi.cloudfront.net
 0.0.0.0 divekickspolic.org
 0.0.0.0 divellense.com
+0.0.0.0 divellictuate.com
 0.0.0.0 divemasterjm.duckdns.org
 0.0.0.0 divendary.com
 0.0.0.0 diverecollection.com
@@ -200227,6 +200357,7 @@
 0.0.0.0 djtflbt20bdde.cloudfront.net
 0.0.0.0 djtibetpig.com
 0.0.0.0 djtifbpdu.com
+0.0.0.0 djtrwjhlz.com
 0.0.0.0 djtrwlvdd.com
 0.0.0.0 djttbguevk.duckdns.org
 0.0.0.0 dju.duckdns.org
@@ -200351,6 +200482,7 @@
 0.0.0.0 dk-oferta7107.sbs
 0.0.0.0 dk-oferta7150.sbs
 0.0.0.0 dk-oferta74096.sbs
+0.0.0.0 dk-oferta75438.sbs
 0.0.0.0 dk-oferta8047.sbs
 0.0.0.0 dk-oferta81064.sbs
 0.0.0.0 dk-oferta81476.sbs
@@ -202236,6 +202368,7 @@
 0.0.0.0 dnxpseduuehm.com
 0.0.0.0 dny.duckdns.org
 0.0.0.0 dnygaard.duckdns.org
+0.0.0.0 dnyrvlaaiwotp.space
 0.0.0.0 dnythgt.com
 0.0.0.0 dnzapping.com
 0.0.0.0 dnzcht.duckdns.org
@@ -203966,6 +204099,7 @@
 0.0.0.0 donsbirring.cfd
 0.0.0.0 donshawn.duckdns.org
 0.0.0.0 donshomeorchids.duckdns.org
+0.0.0.0 donsmwtmejuiw.site
 0.0.0.0 donstaley.polldaddy.com
 0.0.0.0 donsysenores.qpon
 0.0.0.0 dont.skip-ads.net
@@ -203981,6 +204115,7 @@
 0.0.0.0 donthuis.duckdns.org
 0.0.0.0 dontibar.com
 0.0.0.0 dontkill.duckdns.org
+0.0.0.0 dontkyc.me
 0.0.0.0 dontmakethem.club
 0.0.0.0 dontpanic42.duckdns.org
 0.0.0.0 dontreachme.duckdns.org
@@ -203994,6 +204129,8 @@
 0.0.0.0 donutclients.net
 0.0.0.0 donutclients.org
 0.0.0.0 donutclients.st
+0.0.0.0 donutclients.top
+0.0.0.0 donutclientsmods.xyz
 0.0.0.0 donutdupe.com
 0.0.0.0 donuthome.duckdns.org
 0.0.0.0 donutiot.duckdns.org
@@ -204611,6 +204748,7 @@
 0.0.0.0 dove.hoku.nz
 0.0.0.0 dove.prod.saymedia.com
 0.0.0.0 dove.saymedia.com
+0.0.0.0 dovecasino.net
 0.0.0.0 dovecyton.com
 0.0.0.0 doveletasmearbotts.cfd
 0.0.0.0 doveletdupped.com
@@ -204647,6 +204785,7 @@
 0.0.0.0 dowerdentileens.cyou
 0.0.0.0 dowerlesssightseehow.com
 0.0.0.0 dowerycleared.com
+0.0.0.0 dowerymatres.click
 0.0.0.0 dowfbrodder.com
 0.0.0.0 dowgirdowo.duckdns.org
 0.0.0.0 dowhatyouneed.com
@@ -205576,6 +205715,7 @@
 0.0.0.0 dragas.duckdns.org
 0.0.0.0 dragate-in-dc.heytapmobile.com
 0.0.0.0 dragate.dc.oppomobile.com
+0.0.0.0 dragcal.com
 0.0.0.0 dragerwerk.122.2o7.net
 0.0.0.0 draggedgram.com
 0.0.0.0 draggedindicationconsiderable.com
@@ -208950,6 +209090,7 @@
 0.0.0.0 duresspanful.cfd
 0.0.0.0 durewakahy.duckdns.org
 0.0.0.0 durezzakobieddaic.qpon
+0.0.0.0 durh8bqy5e.com
 0.0.0.0 durhamcvb.co1.qualtrics.com
 0.0.0.0 durhamcvb.us.qualtrics.com
 0.0.0.0 durhamvcb.co1.qualtrics.com
@@ -209907,6 +210048,7 @@
 0.0.0.0 dwxlqmcwoyuub.space
 0.0.0.0 dwxmyiyf7jg6.cloudfront.net
 0.0.0.0 dwybgwhffs.duckdns.org
+0.0.0.0 dwyenresduror.site
 0.0.0.0 dwyeuy.com
 0.0.0.0 dwykafeckamorism.cfd
 0.0.0.0 dwyofqsfugu.com
@@ -211792,6 +211934,7 @@
 0.0.0.0 eakvmkmqgm.duckdns.org
 0.0.0.0 eakwza.bipicar.com
 0.0.0.0 eal-electronics.duckdns.org
+0.0.0.0 ealariiuckkig.site
 0.0.0.0 ealbjiiuhg.duckdns.org
 0.0.0.0 ealcvsqu.webpeak.com.br
 0.0.0.0 ealeo.com
@@ -212344,6 +212487,7 @@
 0.0.0.0 eaxmvpgmvsazo.site
 0.0.0.0 eaxnhofvce.duckdns.org
 0.0.0.0 eay1qx7-ios.mobile-sdk-api.intercom.io
+0.0.0.0 eaycvhjga.com
 0.0.0.0 eayfaoqbwv.duckdns.org
 0.0.0.0 eaygjik.icu
 0.0.0.0 eaygxsgcpq.duckdns.org
@@ -214009,6 +214153,7 @@
 0.0.0.0 edgecast-vod.yimg.com
 0.0.0.0 edgecast.tags.tiqcdn.com
 0.0.0.0 edgecompute.app
+0.0.0.0 edgecoreclear.info
 0.0.0.0 edgecrusher.duckdns.org
 0.0.0.0 edgedata.dev
 0.0.0.0 edgedatg.com
@@ -215272,6 +215417,7 @@
 0.0.0.0 egiodev.com
 0.0.0.0 egiohata.duckdns.org
 0.0.0.0 egiontheh.cfd
+0.0.0.0 egirls.lat
 0.0.0.0 egistonemes.com
 0.0.0.0 egitqmdbccuih.space
 0.0.0.0 egitrvakirnttp.com
@@ -215474,6 +215620,7 @@
 0.0.0.0 ehavol.consul.com.br
 0.0.0.0 ehbbeikveqgmtj.com
 0.0.0.0 ehbm7vph.xyz
+0.0.0.0 ehbsajleqyods.website
 0.0.0.0 ehc-e-healthlinks.122.2o7.net
 0.0.0.0 ehc-justepilepsy.122.2o7.net
 0.0.0.0 ehcawmdqgq.com
@@ -216214,6 +216361,7 @@
 0.0.0.0 ejjjkil2112.gimmeporn.xyz
 0.0.0.0 ejjjkil2121.gimmeporn.xyz
 0.0.0.0 ejjkisipsfunh.online
+0.0.0.0 ejjnpncnserqa.website
 0.0.0.0 ejjrckrhigez.com
 0.0.0.0 ejke2z8vc9nftl.rest
 0.0.0.0 ejkeshrzwoe.com
@@ -217072,6 +217220,7 @@
 0.0.0.0 elevatorvainpainful.com
 0.0.0.0 eleve-vextera.online
 0.0.0.0 eleven05media-d.openx.net
+0.0.0.0 elevenfounte.cyou
 0.0.0.0 elevenfrugalitycrush.com
 0.0.0.0 elevenfurs.com
 0.0.0.0 elevenkids711.com
@@ -217116,6 +217265,7 @@
 0.0.0.0 elgranquillo.duckdns.org
 0.0.0.0 elgreco.openapp.link
 0.0.0.0 elgrocer.moengage.com
+0.0.0.0 elguantenegro.com
 0.0.0.0 elguzojyts.duckdns.org
 0.0.0.0 elgwhy.shop
 0.0.0.0 elha.duckdns.org
@@ -217263,6 +217413,7 @@
 0.0.0.0 elizavetino.duckdns.org
 0.0.0.0 elizei.xyz
 0.0.0.0 eljclnqgctqng.online
+0.0.0.0 eljecyxnurzhi.online
 0.0.0.0 eljeunmkjiamm.space
 0.0.0.0 eljhmdqhse.duckdns.org
 0.0.0.0 eljjyutgjiuh.com
@@ -217796,6 +217947,7 @@
 0.0.0.0 elrhandouri.duckdns.org
 0.0.0.0 elrichard88.duckdns.org
 0.0.0.0 elrkcjuroiisy.space
+0.0.0.0 elrneba.com
 0.0.0.0 elrogue.duckdns.org
 0.0.0.0 elroyale-casino.com
 0.0.0.0 elroyalecasino.com
@@ -219134,6 +219286,7 @@
 0.0.0.0 empathizewjrclcsh.download
 0.0.0.0 empdat.com
 0.0.0.0 empee4.duckdns.org
+0.0.0.0 empeokinah.click
 0.0.0.0 emperorgpt.pro
 0.0.0.0 emperorinspiring.com
 0.0.0.0 emperors.bunkerhilltradingco.info
@@ -219262,6 +219415,7 @@
 0.0.0.0 ems.youku.com
 0.0.0.0 ems2bmen.com
 0.0.0.0 ems59cq77u.com
+0.0.0.0 emscfpvfgrqco.space
 0.0.0.0 emsd4.com
 0.0.0.0 emsdata.duckdns.org
 0.0.0.0 emsdirect.go2cloud.org
@@ -219769,6 +219923,7 @@
 0.0.0.0 energycasino.com
 0.0.0.0 energycasino71.com
 0.0.0.0 energycasino72.com
+0.0.0.0 energycasinos.io
 0.0.0.0 energycasinos.net
 0.0.0.0 energycasinos.org
 0.0.0.0 energyfixgroup.com
@@ -221558,6 +221713,7 @@
 0.0.0.0 epqzosqwen.duckdns.org
 0.0.0.0 epremo-akam.com
 0.0.0.0 eprgsfzkoakpj.site
+0.0.0.0 eprime-facturation-central.com
 0.0.0.0 eprime-gestion-facturation.com
 0.0.0.0 eprime-suivi-retour.com
 0.0.0.0 eprisimports.cfd
@@ -221779,6 +221935,7 @@
 0.0.0.0 eqocincfsnhdx.online
 0.0.0.0 eqodnmjyvanim.space
 0.0.0.0 eqodvozuvs.duckdns.org
+0.0.0.0 eqoipgqasuebn.space
 0.0.0.0 eqojdtfdfbtie.site
 0.0.0.0 eqolot.com
 0.0.0.0 eqomybdpawjfg.site
@@ -222143,6 +222300,7 @@
 0.0.0.0 erhpodgijusvi.bid
 0.0.0.0 erhsafxzvx.duckdns.org
 0.0.0.0 erhverv.hebsoe.dk
+0.0.0.0 erhwolcgs.com
 0.0.0.0 erianswarmysyruped.cfd
 0.0.0.0 eric-huijsmans.duckdns.org
 0.0.0.0 eric-nextcloud.duckdns.org
@@ -226516,6 +226674,7 @@
 0.0.0.0 eventytfreefire.duckdns.org
 0.0.0.0 eventz-update-ff-2021.duckdns.org
 0.0.0.0 eventzclaimm-ff2022.duckdns.org
+0.0.0.0 eventzones.de
 0.0.0.0 evenvestimenture.com
 0.0.0.0 evenworthavelle.com
 0.0.0.0 evenyieldantry.com
@@ -226718,6 +226877,7 @@
 0.0.0.0 evill13.duckdns.org
 0.0.0.0 evillexus.duckdns.org
 0.0.0.0 evillyhecticmush.cfd
+0.0.0.0 evilprawny.rest
 0.0.0.0 evilstrike.pro
 0.0.0.0 eviltracker.net
 0.0.0.0 evimfftxa.com
@@ -227294,6 +227454,7 @@
 0.0.0.0 exam.learning.360.cn
 0.0.0.0 examafeard.cyou
 0.0.0.0 exambalmy.com
+0.0.0.0 examchallah.com
 0.0.0.0 examhome.net
 0.0.0.0 examinerashtrayquizmaster.com
 0.0.0.0 examinercom.122.2o7.net
@@ -227615,6 +227776,7 @@
 0.0.0.0 exean.duckdns.org
 0.0.0.0 exebasusion.org
 0.0.0.0 exebflkszf.duckdns.org
+0.0.0.0 exec-roblox.com
 0.0.0.0 exec-roblox.info
 0.0.0.0 execbeggar.com
 0.0.0.0 execgroup.convio.com
@@ -227840,6 +228002,7 @@
 0.0.0.0 exmwfltxyxwmr.website
 0.0.0.0 exmxtechnologies.qualtrics.com
 0.0.0.0 exmycalnvqolp.site
+0.0.0.0 exnczzlqxaflb.site
 0.0.0.0 exnercloud.duckdns.org
 0.0.0.0 exnesstrack.com
 0.0.0.0 exnesstrack.net
@@ -228467,6 +228630,7 @@
 0.0.0.0 extrasmallpin.pro
 0.0.0.0 extrasmallratio.pro
 0.0.0.0 extrausers.com
+0.0.0.0 extravegascasino.com
 0.0.0.0 extravpn.info
 0.0.0.0 extrawatch.com
 0.0.0.0 extreembilisim.com
@@ -230184,6 +230348,7 @@
 0.0.0.0 fafc5ra5.ru
 0.0.0.0 fafc5ra6.ru
 0.0.0.0 fafflesideral.com
+0.0.0.0 fafhropvfmcgy.online
 0.0.0.0 fafmxyvqpegzw.site
 0.0.0.0 fafmybvsoj.com
 0.0.0.0 fafpiqlmaogr.com
@@ -230333,6 +230498,7 @@
 0.0.0.0 fairgaugegroup.store
 0.0.0.0 fairgaugeratings.store
 0.0.0.0 fairgo-casino-aus.co
+0.0.0.0 fairgo-casino.io
 0.0.0.0 fairgocasino.com
 0.0.0.0 fairhash.org
 0.0.0.0 fairhole.com
@@ -230757,6 +230923,7 @@
 0.0.0.0 family.dowden.duckdns.org
 0.0.0.0 family1st.ca
 0.0.0.0 familyabroad.net
+0.0.0.0 familyaddons.org
 0.0.0.0 familybairet.duckdns.org
 0.0.0.0 familyborn.com
 0.0.0.0 familybox.xyz
@@ -232897,6 +233064,7 @@
 0.0.0.0 fcucontrol.duckdns.org
 0.0.0.0 fcuellom.duckdns.org
 0.0.0.0 fcuggvyfcvxfg.website
+0.0.0.0 fcugvxzvrbmcp.website
 0.0.0.0 fcujajhfq.com
 0.0.0.0 fcuk.duckdns.org
 0.0.0.0 fcukgirls.net
@@ -233967,6 +234135,7 @@
 0.0.0.0 feowerdamping.com
 0.0.0.0 feozcthyfbdc.com
 0.0.0.0 fep-home.duckdns.org
+0.0.0.0 fepacfalpfwca.website
 0.0.0.0 fepawu.top
 0.0.0.0 fepete.ch
 0.0.0.0 fepomeha.duckdns.org
@@ -234804,6 +234973,7 @@
 0.0.0.0 fg83572fhou84g52854h42843hf42o5h.duckdns.org
 0.0.0.0 fg84.mta.exacttarget.com
 0.0.0.0 fg92.mta.exacttarget.com
+0.0.0.0 fgabkdfzadlbv.space
 0.0.0.0 fgaqfzqfpe.duckdns.org
 0.0.0.0 fgasjdyxkj.duckdns.org
 0.0.0.0 fgawegwr.chez.com
@@ -234876,6 +235046,7 @@
 0.0.0.0 fgjhggjgfffwhatsoec.duckdns.org
 0.0.0.0 fgjhuihzrk.duckdns.org
 0.0.0.0 fgjhxldtbgxmid.com
+0.0.0.0 fgjifcxolewfy.site
 0.0.0.0 fgjsfrafgkibz.site
 0.0.0.0 fgjtgrwwcw.duckdns.org
 0.0.0.0 fgjubcvnoy.duckdns.org
@@ -235783,6 +235954,7 @@
 0.0.0.0 filehibiscuszone.com
 0.0.0.0 filehippo.com
 0.0.0.0 filehorustech.com
+0.0.0.0 filehost.lol
 0.0.0.0 filehostpro.xyz
 0.0.0.0 filehungry.com
 0.0.0.0 filei.top
@@ -237692,6 +237864,7 @@
 0.0.0.0 fitchciapara.com
 0.0.0.0 fitchedgiveth.com
 0.0.0.0 fitchpmsa.com
+0.0.0.0 fitchturus.click
 0.0.0.0 fitenanews.com
 0.0.0.0 fitfas.ru
 0.0.0.0 fitflopklapkipolska.com
@@ -237733,6 +237906,7 @@
 0.0.0.0 fitpac24pl.eu.cc
 0.0.0.0 fitpsych.co1.qualtrics.com
 0.0.0.0 fitravel.net
+0.0.0.0 fitrinsysrcxe.website
 0.0.0.0 fitronics.nl
 0.0.0.0 fitrootflickermackins.qpon
 0.0.0.0 fitrusttreasures.com
@@ -237765,6 +237939,7 @@
 0.0.0.0 fitwithalpine.com
 0.0.0.0 fitwoman.justclick.ru
 0.0.0.0 fitzcarraldo.duckdns.org
+0.0.0.0 fitzdarescasino.com
 0.0.0.0 fitzdarescasino.org
 0.0.0.0 fitzgvqpuizzk.space
 0.0.0.0 fitzmatic.duckdns.org
@@ -237868,6 +238043,7 @@
 0.0.0.0 fixittoday.biz
 0.0.0.0 fixitwes.duckdns.org
 0.0.0.0 fixivehookum.cfd
+0.0.0.0 fixkpvxyxq.com
 0.0.0.0 fixmaqecjl.duckdns.org
 0.0.0.0 fixmypixel.com
 0.0.0.0 fixnow.us
@@ -238169,6 +238345,7 @@
 0.0.0.0 fkphqtgqrfixl.com
 0.0.0.0 fkpibgledi.duckdns.org
 0.0.0.0 fkpnyinj.com
+0.0.0.0 fkpukywshsnob.space
 0.0.0.0 fkpztzciioaugp.com
 0.0.0.0 fkqadvertising.d1.sc.omtrdc.net
 0.0.0.0 fkqafflyjz.com
@@ -238218,6 +238395,7 @@
 0.0.0.0 fkwwdg.shoestring.nl
 0.0.0.0 fkwwhndzjlqrm.com
 0.0.0.0 fkwyacjudejyf.store
+0.0.0.0 fkxeaaiytddop.website
 0.0.0.0 fkxetiavcw.duckdns.org
 0.0.0.0 fkxgmbooixbugd.com
 0.0.0.0 fkxlsc.fenix-store.com
@@ -239066,6 +239244,7 @@
 0.0.0.0 flophous.cf
 0.0.0.0 flopinclose.com
 0.0.0.0 floppaclient.com
+0.0.0.0 floppaclient.org
 0.0.0.0 flopperpupidae.cyou
 0.0.0.0 floppybank.com
 0.0.0.0 floppydisque.duckdns.org
@@ -239145,6 +239324,7 @@
 0.0.0.0 flotillin.com
 0.0.0.0 flotsguard.com
 0.0.0.0 flotte-test-db.duckdns.org
+0.0.0.0 flottenhagdenmaiming.cfd
 0.0.0.0 flottervoter.com
 0.0.0.0 flottinas.duckdns.org
 0.0.0.0 floubidounext.duckdns.org
@@ -242547,6 +242727,7 @@
 0.0.0.0 fqrqgaeqcmbjihq.xyz
 0.0.0.0 fqrrynschk.duckdns.org
 0.0.0.0 fqrukpjaahukp.com
+0.0.0.0 fqrwogwp5wljfukgco.rest
 0.0.0.0 fqsbi.com
 0.0.0.0 fqsdlhaffr.bid
 0.0.0.0 fqsecure.com
@@ -245649,6 +245830,7 @@
 0.0.0.0 fsobjvtkew.com
 0.0.0.0 fsociety249.duckdns.org
 0.0.0.0 fsocietyhacking.duckdns.org
+0.0.0.0 fsocietypanel.work
 0.0.0.0 fsofpbcatzfoz.site
 0.0.0.0 fsoft4down.com
 0.0.0.0 fsohxklbxdi.com
@@ -246168,6 +246350,7 @@
 0.0.0.0 fu5999.com
 0.0.0.0 fu7fb.voluumtrk.com
 0.0.0.0 fu8zz.6hqk9cjhg.bapb.gdn
+0.0.0.0 fu9v9kac4f.com
 0.0.0.0 fuaawvoqbzza.com
 0.0.0.0 fuactwrrop.duckdns.org
 0.0.0.0 fuagebel.cyou
@@ -246741,6 +246924,8 @@
 0.0.0.0 funny20004001.duckdns.org
 0.0.0.0 funnyairplane.com
 0.0.0.0 funnybox.mobi
+0.0.0.0 funnycocoa.biz
+0.0.0.0 funnycocoa.info
 0.0.0.0 funnydust.pro
 0.0.0.0 funnygames.nl
 0.0.0.0 funnygreetings.com
@@ -246841,6 +247026,7 @@
 0.0.0.0 furiousexpansion.com
 0.0.0.0 furiousfar.com
 0.0.0.0 furiousvinyl.com
+0.0.0.0 furivaeexarchsapoda.cyou
 0.0.0.0 furjoyfdoumka.site
 0.0.0.0 furla01.webtrekk.net
 0.0.0.0 furlapolska.com
@@ -247157,6 +247343,7 @@
 0.0.0.0 fuzaeg.secretcollagen.com
 0.0.0.0 fuzakumpaks.com
 0.0.0.0 fuzbpaasrx.duckdns.org
+0.0.0.0 fuzcmdwyweksk.website
 0.0.0.0 fuze.qualtrics.com
 0.0.0.0 fuze360.com
 0.0.0.0 fuzeclick.offerstrack.net
@@ -247417,6 +247604,7 @@
 0.0.0.0 fwdxcrgovh.duckdns.org
 0.0.0.0 fwdzmpigpu.duckdns.org
 0.0.0.0 fwebc.duckdns.org
+0.0.0.0 fweezkrcutmcn.site
 0.0.0.0 fwefafajrjaz.com
 0.0.0.0 fwefezrvztxch.website
 0.0.0.0 fwenfotroadh.bid
@@ -247480,6 +247668,7 @@
 0.0.0.0 fwnebnypnkp.bid
 0.0.0.0 fwnezrrjmbjjl.space
 0.0.0.0 fwnlrejfedzy.com
+0.0.0.0 fwnorokfdrvmt.website
 0.0.0.0 fwnowvgk.com
 0.0.0.0 fwnpxnnvaq.duckdns.org
 0.0.0.0 fwnuprndhc.duckdns.org
@@ -247515,6 +247704,7 @@
 0.0.0.0 fwslcjmfdqyvmg.com
 0.0.0.0 fwslpa9ks.com
 0.0.0.0 fwsprent.qpon
+0.0.0.0 fwsrzdfbofyhk.space
 0.0.0.0 fwt0.com
 0.0.0.0 fwtlvkgbmqqme.space
 0.0.0.0 fwtmypzmhv.duckdns.org
@@ -248081,6 +248271,7 @@
 0.0.0.0 fzxshpxjkt.duckdns.org
 0.0.0.0 fzyinong.net
 0.0.0.0 fzymwqgoauaoi.space
+0.0.0.0 fzyqscxscmcsv.online
 0.0.0.0 fzysfcwetnwid.site
 0.0.0.0 fzyxygxa.com
 0.0.0.0 fzyykxvjdg.duckdns.org
@@ -248608,6 +248799,7 @@
 0.0.0.0 g9111879410.co
 0.0.0.0 g9309963745.co
 0.0.0.0 g944xcrw.o6cbjty2gb4jcfpv3698.cyou
+0.0.0.0 g94qqcmsqw.com
 0.0.0.0 g9508048080.co
 0.0.0.0 g9706132415.co
 0.0.0.0 g982.duckdns.org
@@ -249565,6 +249757,7 @@
 0.0.0.0 gamboge-solleret.shop
 0.0.0.0 gambol.link
 0.0.0.0 gambonehissel.shop
+0.0.0.0 gambonepilot.click
 0.0.0.0 gamby.duckdns.org
 0.0.0.0 gamd.hit.gemius.pl
 0.0.0.0 gamdomcasino-it.it
@@ -249638,6 +249831,7 @@
 0.0.0.0 gamecetera.com
 0.0.0.0 gameclickhub.shop
 0.0.0.0 gameconsolerewards.com
+0.0.0.0 gamecopier.cc
 0.0.0.0 gamecp.open.uc.cn
 0.0.0.0 gamecrafter.com
 0.0.0.0 gamedays.duckdns.org
@@ -249747,6 +249941,7 @@
 0.0.0.0 gamescdnfor.com
 0.0.0.0 gamescdnshop.com
 0.0.0.0 gamescpc.com
+0.0.0.0 gamesec.live
 0.0.0.0 gameserver.mac-home.duckdns.org
 0.0.0.0 gameserverads.com
 0.0.0.0 gameserverkingl.duckdns.org
@@ -249900,6 +250095,7 @@
 0.0.0.0 gandrad.org
 0.0.0.0 gandul.duckdns.org
 0.0.0.0 gandulf.duckdns.org
+0.0.0.0 gandulpipery.rest
 0.0.0.0 gandumdiamant.cfd
 0.0.0.0 gandusari.com
 0.0.0.0 gandy.needforsweet.de
@@ -250000,6 +250196,7 @@
 0.0.0.0 gaon-adagency.com
 0.0.0.0 gaonha.duckdns.org
 0.0.0.0 gaorcloud.duckdns.org
+0.0.0.0 gaoserver.cn
 0.0.0.0 gaounextcloud.duckdns.org
 0.0.0.0 gaowdtkhem.duckdns.org
 0.0.0.0 gaoyinjiao.com
@@ -250928,6 +251125,7 @@
 0.0.0.0 gbewhome.duckdns.org
 0.0.0.0 gbewkuqywmngv.website
 0.0.0.0 gbf77po03m.com
+0.0.0.0 gbfdkwlvugqzh.website
 0.0.0.0 gbfgvzfcjfs.com
 0.0.0.0 gbfhww.princesseboutique.com
 0.0.0.0 gbfkb.ktmroofs.com
@@ -251529,6 +251727,7 @@
 0.0.0.0 gdixpvfqbhun.com
 0.0.0.0 gdjny.fatboyhair.com
 0.0.0.0 gdjst168.com
+0.0.0.0 gdjtptvmevxrq.website
 0.0.0.0 gdjurefuxajcg.site
 0.0.0.0 gdjvkd.tenshoku.mynavi.jp
 0.0.0.0 gdjvznzeik.com
@@ -251712,6 +251911,7 @@
 0.0.0.0 ge.go.zog.link
 0.0.0.0 ge.mustierchirms.top
 0.0.0.0 ge1.ca
+0.0.0.0 ge3ig2ptp7bz2t.cfd
 0.0.0.0 ge6.getfto.com
 0.0.0.0 ge6e4.voluumtrk.com
 0.0.0.0 ge8.getfto.com
@@ -252481,6 +252681,7 @@
 0.0.0.0 geoeco-consult.com
 0.0.0.0 geoedge.be
 0.0.0.0 geoedge.com
+0.0.0.0 geoeye.app
 0.0.0.0 geofamily.ru
 0.0.0.0 geofence.sys.miui.com
 0.0.0.0 geoffchampagnehost.com
@@ -253741,6 +253942,7 @@
 0.0.0.0 gevneuraai.net
 0.0.0.0 gevqylgklqzso.site
 0.0.0.0 gevrsbmqvp.bid
+0.0.0.0 gevsjcgxtqzlg.website
 0.0.0.0 gevzke.annonces-automobile.com
 0.0.0.0 gew1-accesspoint-a-pn85.ap.spotify.com
 0.0.0.0 gew1-accesspoint-a-swnf.ap.spotify.com
@@ -254114,6 +254316,7 @@
 0.0.0.0 ggcode.2345.com
 0.0.0.0 ggcolombier.duckdns.org
 0.0.0.0 ggdec.fromourplace.com
+0.0.0.0 ggdlpmelvpfd.com
 0.0.0.0 ggdm1.nhaidu.net
 0.0.0.0 ggdqhj.imsuda.com
 0.0.0.0 ggduev.cobone.com
@@ -254358,6 +254561,7 @@
 0.0.0.0 ggpoker.de
 0.0.0.0 ggpoker.nl
 0.0.0.0 ggpokercasino.net
+0.0.0.0 ggpqgzwmeyqow.website
 0.0.0.0 ggprfmbbl.com
 0.0.0.0 ggpstonebriarcentre2015.112.2o7.net
 0.0.0.0 ggpstonestowngalleria2015.112.2o7.net
@@ -254640,6 +254844,7 @@
 0.0.0.0 ghoost-home-assistant.duckdns.org
 0.0.0.0 ghoqnanthfges.site
 0.0.0.0 ghorserver.ghoreponno.com
+0.0.0.0 ghost-new-live.ink
 0.0.0.0 ghost.apxor.com
 0.0.0.0 ghost.baxatinha.duckdns.org
 0.0.0.0 ghost.ciccioportainer.duckdns.org
@@ -254870,6 +255075,7 @@
 0.0.0.0 gibbon.711.st
 0.0.0.0 gibbous.duckdns.org
 0.0.0.0 gibbousbalaic.com
+0.0.0.0 gibbousjarfuls.rest
 0.0.0.0 gibbs-ha.duckdns.org
 0.0.0.0 gibbsconsultingllc.com
 0.0.0.0 gibbusdauber.qpon
@@ -255143,6 +255349,7 @@
 0.0.0.0 gilgulbulbarcrommel.cfd
 0.0.0.0 gili-lankanfushi-com.b.appier.net
 0.0.0.0 gilius.duckdns.org
+0.0.0.0 giljdsisebdav.website
 0.0.0.0 gillam.duckdns.org
 0.0.0.0 gillerhome.duckdns.org
 0.0.0.0 gilleshouse.duckdns.org
@@ -258951,6 +259158,7 @@
 0.0.0.0 gjrnxmvhec.duckdns.org
 0.0.0.0 gjrrr.hotelcollection.com
 0.0.0.0 gjrstyulnbf.com
+0.0.0.0 gjryxedtnvuwg.online
 0.0.0.0 gjrzirxxkbw.com
 0.0.0.0 gjs414.duckdns.org
 0.0.0.0 gjslm.com
@@ -259729,6 +259937,7 @@
 0.0.0.0 glizoakri.net
 0.0.0.0 gljanrsxz.com
 0.0.0.0 gljiwaxoqu.duckdns.org
+0.0.0.0 gljlekpufjpqi.site
 0.0.0.0 gljow.tattoo
 0.0.0.0 gljsw.com
 0.0.0.0 gljurlzpsrfip.space
@@ -260701,6 +260910,7 @@
 0.0.0.0 gnarkscom.t.domdex.com
 0.0.0.0 gnarl.duckdns.org
 0.0.0.0 gnarlgp.com
+0.0.0.0 gnarlysubwarantler.cfd
 0.0.0.0 gnashesfanfare.com
 0.0.0.0 gnashoxcart.com
 0.0.0.0 gnasniojreobn.website
@@ -262715,6 +262925,7 @@
 0.0.0.0 gogglemessenger.com
 0.0.0.0 goggleshq.com
 0.0.0.0 gogglevaseprotected.com
+0.0.0.0 goghdkznvolsv.com
 0.0.0.0 gogibeet-hass.duckdns.org
 0.0.0.0 gogiersan.com
 0.0.0.0 gogle.net
@@ -263290,6 +263501,7 @@
 0.0.0.0 goodlooknews.net
 0.0.0.0 goodluckblockingthis.com
 0.0.0.0 goodluckjayjay.duckdns.org
+0.0.0.0 goodmancasino.io
 0.0.0.0 goodmancasinos.com
 0.0.0.0 goodmancastle.duckdns.org
 0.0.0.0 goodmanpp.duckdns.org
@@ -266028,6 +266240,7 @@
 0.0.0.0 greyinstrument.com
 0.0.0.0 greylagbact.com
 0.0.0.0 greyrockevolux-app.com
+0.0.0.0 greyscassenaoutsift.cyou
 0.0.0.0 greysell.in
 0.0.0.0 greyskullenator.duckdns.org
 0.0.0.0 greystarbenfits.com
@@ -276669,6 +276882,7 @@
 0.0.0.0 guyomep.duckdns.org
 0.0.0.0 guyotcalmer.com
 0.0.0.0 guypi.duckdns.org
+0.0.0.0 guyrzvjrgdkau.online
 0.0.0.0 guyscards.com
 0.0.0.0 guysmiasthrives.cfd
 0.0.0.0 guysonlydating.com
@@ -276716,6 +276930,7 @@
 0.0.0.0 gvbeqaethxhs.bid
 0.0.0.0 gvbfpvzdenqtg.site
 0.0.0.0 gvblrczjuv.duckdns.org
+0.0.0.0 gvbneohhgrner.online
 0.0.0.0 gvbt3xwg.xyz
 0.0.0.0 gvbussel.duckdns.org
 0.0.0.0 gvbxltukii.duckdns.org
@@ -277613,6 +277828,7 @@
 0.0.0.0 gzlf2h2wbdfnd.duckdns.org
 0.0.0.0 gzlmknzeifjfyp.com
 0.0.0.0 gzlmwhghps.duckdns.org
+0.0.0.0 gzlqxjxjdnkhn.online
 0.0.0.0 gzlsz.simmonsfirm.com
 0.0.0.0 gzlxvg.papy.co.jp
 0.0.0.0 gzlykj.cn
@@ -279248,6 +279464,7 @@
 0.0.0.0 hackerlocke1.duckdns.org
 0.0.0.0 hackerparajogos.duckdns.org
 0.0.0.0 hackerskib.duckdns.org
+0.0.0.0 hackersteersman.digital
 0.0.0.0 hackervisions.org
 0.0.0.0 hackerz.ir
 0.0.0.0 hackerzinho15913.duckdns.org
@@ -282900,6 +283117,7 @@
 0.0.0.0 hbmp-support.adtelligent.com
 0.0.0.0 hbmp.adtelligent.com
 0.0.0.0 hbmp.unoadsrv.com
+0.0.0.0 hbmsblupsgotz.online
 0.0.0.0 hbmufipefxfts.website
 0.0.0.0 hbnpeyjkfx.duckdns.org
 0.0.0.0 hbnqcbfgsjfa.com
@@ -282908,6 +283126,7 @@
 0.0.0.0 hboaop.harpreplacement.com
 0.0.0.0 hboehzaifxnsn.website
 0.0.0.0 hboibeevpa.duckdns.org
+0.0.0.0 hbojbehxgsizy.site
 0.0.0.0 hbolaajfjayrcoo.com
 0.0.0.0 hbolag.hb.omtrdc.net
 0.0.0.0 hbonus.com
@@ -282940,6 +283159,7 @@
 0.0.0.0 hbreak.duckdns.org
 0.0.0.0 hbrguvwhqy.duckdns.org
 0.0.0.0 hbrhkr.photosi.com
+0.0.0.0 hbrozkhxvxiiu.site
 0.0.0.0 hbrrpmzict.duckdns.org
 0.0.0.0 hbrsqluft.bid
 0.0.0.0 hbrt.adobe.com
@@ -282980,6 +283200,7 @@
 0.0.0.0 hbvnnwtoonhh.com
 0.0.0.0 hbvprpnisn.duckdns.org
 0.0.0.0 hbvsbsqdnmvlj.site
+0.0.0.0 hbweb.icu
 0.0.0.0 hbwgqhtfsu.duckdns.org
 0.0.0.0 hbwhlmqfip.duckdns.org
 0.0.0.0 hbwlrpdrujdihe.com
@@ -284824,6 +285045,7 @@
 0.0.0.0 hendrikb-101.duckdns.org
 0.0.0.0 hendrikjesweg.duckdns.org
 0.0.0.0 hendriksmart.duckdns.org
+0.0.0.0 hendsnipes.com
 0.0.0.0 henduino.duckdns.org
 0.0.0.0 hendy.duckdns.org
 0.0.0.0 heneraliuk.duckdns.org
@@ -285430,6 +285652,7 @@
 0.0.0.0 hf3.casino
 0.0.0.0 hf5rbejvpwds.com
 0.0.0.0 hf69.com
+0.0.0.0 hf98x4d.site
 0.0.0.0 hfabtbktrh.duckdns.org
 0.0.0.0 hfacfi.eimyistoire.com
 0.0.0.0 hfagfcbadgjhdchaaej.ru
@@ -285838,11 +286061,13 @@
 0.0.0.0 hgwtggxrni.duckdns.org
 0.0.0.0 hgxcnt.ecovor.ro
 0.0.0.0 hgxjdgkkxvqpz.website
+0.0.0.0 hgxoeazbktwxn.online
 0.0.0.0 hgxthplfun.duckdns.org
 0.0.0.0 hgxubngpvg.duckdns.org
 0.0.0.0 hgyaneeqozbcd.website
 0.0.0.0 hgydsagvxw.duckdns.org
 0.0.0.0 hgynqdriwnebq.online
+0.0.0.0 hgysovzaqccjn.online
 0.0.0.0 hgzbggfwgqvcd.space
 0.0.0.0 hgzg.xyz
 0.0.0.0 hgzopbyhidre.com
@@ -286124,6 +286349,7 @@
 0.0.0.0 hiankh.com
 0.0.0.0 hiantcoling.cyou
 0.0.0.0 hiasor.com
+0.0.0.0 hiationpescod.cyou
 0.0.0.0 hiatt.duckdns.org
 0.0.0.0 hiaustralian.duckdns.org
 0.0.0.0 hibar.hellohibar.com
@@ -286882,6 +287108,7 @@
 0.0.0.0 hispalink.duckdns.org
 0.0.0.0 hispanictalentmemo.com
 0.0.0.0 hispanogungun.duckdns.org
+0.0.0.0 hispark5.cfd
 0.0.0.0 hispidtux.com
 0.0.0.0 hisrentalcar.112.2o7.net
 0.0.0.0 hisrz.roamans.com
@@ -287907,6 +288134,7 @@
 0.0.0.0 hlviet84.com
 0.0.0.0 hlvvlouaeicp.com
 0.0.0.0 hlvzvisiwbtuwv.com
+0.0.0.0 hlwbjfufqzlwc.site
 0.0.0.0 hlwerizirr.duckdns.org
 0.0.0.0 hlwkatbhip.duckdns.org
 0.0.0.0 hlwkcyuucm.duckdns.org
@@ -288064,6 +288292,7 @@
 0.0.0.0 hmmqhojegaupl.website
 0.0.0.0 hmnet.duckdns.org
 0.0.0.0 hmniv.aroma360.uk
+0.0.0.0 hmnjkndesffag.online
 0.0.0.0 hmnkoxgstx.duckdns.org
 0.0.0.0 hmnlta.adk2.co
 0.0.0.0 hmnlta.adk2x.com
@@ -288781,6 +289010,7 @@
 0.0.0.0 holjmynbrubve.online
 0.0.0.0 holkerclose.duckdns.org
 0.0.0.0 holl0log.duckdns.org
+0.0.0.0 holland-casino.io
 0.0.0.0 hollandadhaus.com
 0.0.0.0 hollandadvertising.com
 0.0.0.0 hollandandbarrett.btttag.com
@@ -291277,6 +291507,7 @@
 0.0.0.0 hoster-kg.com
 0.0.0.0 hostesswilliamcompassionate.com
 0.0.0.0 hostfleek.com
+0.0.0.0 hostgatorcoupon411.com
 0.0.0.0 hostgit.net
 0.0.0.0 hostgrater.com
 0.0.0.0 hosthavoc.com
@@ -291531,6 +291762,7 @@
 0.0.0.0 hotmodeis.com
 0.0.0.0 hotmommagossip.us.intellitxt.com
 0.0.0.0 hotngay.vn
+0.0.0.0 hotnotifyact.com
 0.0.0.0 hotns.rest
 0.0.0.0 hotodoar.net
 0.0.0.0 hotoferty.club
@@ -292017,6 +292249,7 @@
 0.0.0.0 hpinmacstore.widget.criteo.com
 0.0.0.0 hpiojmhtsxdvy.site
 0.0.0.0 hpiops.qualtrics.com
+0.0.0.0 hpioqrjfyas.in
 0.0.0.0 hpirdvfqfd.duckdns.org
 0.0.0.0 hpiup.littlesleepies.com
 0.0.0.0 hpixajguwomwn.online
@@ -292471,6 +292704,7 @@
 0.0.0.0 hrjekd.duckdns.org
 0.0.0.0 hrjkfqcdkmtsc.space
 0.0.0.0 hrking31.duckdns.org
+0.0.0.0 hrkncbjpb.com
 0.0.0.0 hrknqbbxmyvyo.site
 0.0.0.0 hrkshoveizfo.com
 0.0.0.0 hrllzdgzyzoiy.website
@@ -293915,6 +294149,7 @@
 0.0.0.0 hulley.duckdns.org
 0.0.0.0 hulloedunregal.cfd
 0.0.0.0 hulloobiers.shop
+0.0.0.0 hulmovvkhsyrp.website
 0.0.0.0 hulpmiddel.fvw.de
 0.0.0.0 hulroongugnes.com
 0.0.0.0 hult360.qualtrics.com
@@ -294143,6 +294378,7 @@
 0.0.0.0 hunt1ngt0n.duckdns.org
 0.0.0.0 hunt4porn.com
 0.0.0.0 hunt809.duckdns.org
+0.0.0.0 huntbrand.cfd
 0.0.0.0 huntclubst.huntclubchiropractic.com
 0.0.0.0 huntedcholeic.com
 0.0.0.0 hunter-danmark.com
@@ -294707,6 +294943,7 @@
 0.0.0.0 hw1umzhov6q7i8k2vgj1w73b.cfd
 0.0.0.0 hw1vb.voluumtrk.com
 0.0.0.0 hw3xgifooyudupjawdwysb86kvnnz1514569512.nuid.imrworldwide.com
+0.0.0.0 hw8jjyemv9.com
 0.0.0.0 hwa.his.huawei.com
 0.0.0.0 hwabkabqgr.duckdns.org
 0.0.0.0 hwabubqfil.duckdns.org
@@ -294716,6 +294953,7 @@
 0.0.0.0 hwaoshxrov.com
 0.0.0.0 hwassist.duckdns.org
 0.0.0.0 hwazubczmg.duckdns.org
+0.0.0.0 hwbcxretsaqoc.online
 0.0.0.0 hwbfbaefllojr.online
 0.0.0.0 hwbinokqwynap.website
 0.0.0.0 hwbjer.jjunheating.com
@@ -295613,6 +295851,7 @@
 0.0.0.0 hzo.duckdns.org
 0.0.0.0 hzoebyponmdwz.space
 0.0.0.0 hzoouw.s-re.jp
+0.0.0.0 hzopzelwgxbxu.site
 0.0.0.0 hzpdfzxcui.duckdns.org
 0.0.0.0 hzpdzszszu.duckdns.org
 0.0.0.0 hzpghqkvzrenc.online
@@ -295775,6 +296014,7 @@
 0.0.0.0 i-stream.pl
 0.0.0.0 i-tb.isnssdk.com
 0.0.0.0 i-teamdanmark.dk
+0.0.0.0 i-tracing.io
 0.0.0.0 i-track-au.com
 0.0.0.0 i-trip.getui.com
 0.0.0.0 i-v2.presage.io
@@ -297335,6 +297575,7 @@
 0.0.0.0 icm.vk.com
 0.0.0.0 icmakp.united-arrows.tw
 0.0.0.0 icmdltkmoa.duckdns.org
+0.0.0.0 icmepyigvrwla.website
 0.0.0.0 icmil.ru
 0.0.0.0 icmiwe.tacticalthreads.co.uk
 0.0.0.0 icmlfqdb.com
@@ -299228,6 +299469,7 @@
 0.0.0.0 iguana2.com
 0.0.0.0 iguanahome.duckdns.org
 0.0.0.0 iguanasoddish.cfd
+0.0.0.0 iguaniakeenest.com
 0.0.0.0 iguanidcoy.com
 0.0.0.0 iguazu.doordash.com
 0.0.0.0 igubasd.duckdns.org
@@ -304673,6 +304915,7 @@
 0.0.0.0 infectshrimpi.cfd
 0.0.0.0 infectsrerun.com
 0.0.0.0 infeebasr.com
+0.0.0.0 infeeddumbcow.com
 0.0.0.0 infeeeee.duckdns.org
 0.0.0.0 infeltcrestal.com
 0.0.0.0 inferalton.com
@@ -306573,6 +306816,7 @@
 0.0.0.0 ingvereicomp.alwaysdata.net
 0.0.0.0 ingwe65.duckdns.org
 0.0.0.0 ingwessl.duckdns.org
+0.0.0.0 ingzkzngpedzz.website
 0.0.0.0 inhabitantparticipation.com
 0.0.0.0 inhabitantscouncilman.com
 0.0.0.0 inhabitedgangoppose.com
@@ -306704,6 +306948,7 @@
 0.0.0.0 injuredripplegentleman.com
 0.0.0.0 injuredworkersadvocates.com
 0.0.0.0 injuryimprovenorth.com
+0.0.0.0 injurylawsocal.com
 0.0.0.0 injusthurlock.cfd
 0.0.0.0 injusticeamend.com
 0.0.0.0 injusticebakery.com
@@ -310686,6 +310931,7 @@
 0.0.0.0 irish-casino-bonuses.com
 0.0.0.0 irish105.duckdns.org
 0.0.0.0 irishlottery.com
+0.0.0.0 irishluckcasino.net
 0.0.0.0 irishriverhouse.com
 0.0.0.0 irishtlr.duckdns.org
 0.0.0.0 irishwhiskeyinvestments.co.uk
@@ -311383,6 +311629,7 @@
 0.0.0.0 ispaagigjygd.com
 0.0.0.0 isparkmedia.com
 0.0.0.0 ispawjrc.qualtrics.com
+0.0.0.0 ispcxnywkmmzk.space
 0.0.0.0 ispe.co1.qualtrics.com
 0.0.0.0 ispeakvideo.com
 0.0.0.0 ispeakvideo.ru
@@ -311458,6 +311705,7 @@
 0.0.0.0 issues.ops.ca.ada.support
 0.0.0.0 issuesnotablelook.com
 0.0.0.0 issuu-d.openx.net
+0.0.0.0 issvmetamvyfm.space
 0.0.0.0 issworld.com
 0.0.0.0 issxcawoyu.com
 0.0.0.0 ist-track.com
@@ -311856,6 +312104,7 @@
 0.0.0.0 iticsonfft.duckdns.org
 0.0.0.0 itiicjkzfggic.site
 0.0.0.0 itikiab.com
+0.0.0.0 itilibrary.com
 0.0.0.0 itim.vn
 0.0.0.0 itinerarycarter.com
 0.0.0.0 itinerarymonarchy.com
@@ -312091,6 +312340,7 @@
 0.0.0.0 itt.coremetrics.com
 0.0.0.0 itt.enterprises.proximus.com
 0.0.0.0 itt.s0.production.proxy.glympse.com
+0.0.0.0 ittbpzyoxdqmu.site
 0.0.0.0 itteholm.site
 0.0.0.0 itten.duckdns.org
 0.0.0.0 ittkvbihqsnal.space
@@ -312737,6 +312987,7 @@
 0.0.0.0 ivywortsilkmoiles.qpon
 0.0.0.0 ivz7x63ymy.ru
 0.0.0.0 ivza0m05f.com
+0.0.0.0 ivzepjcfvhoqx.online
 0.0.0.0 ivzopnzwvejvg.online
 0.0.0.0 iw-adserver.com
 0.0.0.0 iw-advertising.com
@@ -313031,6 +313282,7 @@
 0.0.0.0 ixnynf.yellohvillage.es
 0.0.0.0 ixodiansitting.qpon
 0.0.0.0 ixodianstridor.rest
+0.0.0.0 ixodidspissy.com
 0.0.0.0 ixodidsupdives.com
 0.0.0.0 ixoox.csheaven.com
 0.0.0.0 ixorituyaubcu.site
@@ -313794,6 +314046,7 @@
 0.0.0.0 jaabivmwds.duckdns.org
 0.0.0.0 jaaf.duckdns.org
 0.0.0.0 jaahqjqnkzlpb.site
+0.0.0.0 jaakcasino.net
 0.0.0.0 jaakkolas.duckdns.org
 0.0.0.0 jaako.duckdns.org
 0.0.0.0 jaaneoha.duckdns.org
@@ -314267,6 +314520,7 @@
 0.0.0.0 jagaren.duckdns.org
 0.0.0.0 jagaren83.duckdns.org
 0.0.0.0 jagersdreef.duckdns.org
+0.0.0.0 jagexlauncher.net
 0.0.0.0 jagfiles.duckdns.org
 0.0.0.0 jagged-chapter.com
 0.0.0.0 jagged-republic.com
@@ -315405,6 +315659,7 @@
 0.0.0.0 jby2x.voluumtrk.com
 0.0.0.0 jbyajwmnljpsy.site
 0.0.0.0 jbyceiaptq.duckdns.org
+0.0.0.0 jbyjpnn5uww9zthql245r1julke.rest
 0.0.0.0 jbyksmjmbmku.com
 0.0.0.0 jbzdpixig.com
 0.0.0.0 jbzmwqmwqyejw.top
@@ -317952,6 +318207,7 @@
 0.0.0.0 jiffspogonia.com
 0.0.0.0 jiffybringer.cyou
 0.0.0.0 jifhntjtfvhvh.online
+0.0.0.0 jifikwqzupjmz.site
 0.0.0.0 jifjai.instamotion.com
 0.0.0.0 jifndw.unisono.eu
 0.0.0.0 jigbjg.weidezaun-shop.ch
@@ -319792,6 +320048,7 @@
 0.0.0.0 johnsonej23.duckdns.org
 0.0.0.0 johnsonrsa.qualtrics.com
 0.0.0.0 johnsonsmith.evergage.com
+0.0.0.0 johnsonsvalves.cam
 0.0.0.0 johnsonville.client.janrain.com
 0.0.0.0 johnsortita.cfd
 0.0.0.0 johnstef.duckdns.org
@@ -320778,6 +321035,7 @@
 0.0.0.0 joint-swim.pro
 0.0.0.0 joint-task.pro
 0.0.0.0 jointag.com
+0.0.0.0 jointaxel.online
 0.0.0.0 jointcommission.qualtrics.com
 0.0.0.0 jointgroup18.duckdns.org
 0.0.0.0 jointhegrubxzynetxy.duckdns.org
@@ -321920,6 +322178,7 @@
 0.0.0.0 jpybcyxyepsc.bid
 0.0.0.0 jpyjdpal.xyz
 0.0.0.0 jpyoikrzrjcap.com
+0.0.0.0 jpyrimwfrmnxo.website
 0.0.0.0 jpyts.japademy.com
 0.0.0.0 jpzbjh.icu
 0.0.0.0 jpzdaanhktgiu.online
@@ -322808,6 +323067,7 @@
 0.0.0.0 jsdikro5nj.com
 0.0.0.0 jsdndfzpzrdt.com
 0.0.0.0 jsdr-pi.duckdns.org
+0.0.0.0 jse8x92s.me
 0.0.0.0 jsecoin.com
 0.0.0.0 jsedeepuujv.com
 0.0.0.0 jseewggtkfrs.com
@@ -323295,6 +323555,7 @@
 0.0.0.0 ju6jb.voluumtrk.com
 0.0.0.0 ju7ien24.duckdns.org
 0.0.0.0 jua05myfbe.com
+0.0.0.0 juajrqhbiziny.space
 0.0.0.0 jualbilugm.duckdns.org
 0.0.0.0 jualkaup.duckdns.org
 0.0.0.0 jualom.duckdns.org
@@ -323327,6 +323588,7 @@
 0.0.0.0 juantequera.duckdns.org
 0.0.0.0 juanvaldez.duckdns.org
 0.0.0.0 juanvimartinez.duckdns.org
+0.0.0.0 juanwangccbotgithubgithub.com
 0.0.0.0 juanxoxu.duckdns.org
 0.0.0.0 juao.marcin.cfd
 0.0.0.0 juar620.net
@@ -324035,6 +324297,7 @@
 0.0.0.0 justbit16.io
 0.0.0.0 justbit21.io
 0.0.0.0 justbit4.io
+0.0.0.0 justbitcasino.io
 0.0.0.0 justbz.duckdns.org
 0.0.0.0 justcapital.qualtrics.com
 0.0.0.0 justcasino.com
@@ -324227,6 +324490,7 @@
 0.0.0.0 juxiao.mediav.com
 0.0.0.0 juxorvalnembriqa-de.cc
 0.0.0.0 juxpdnekqdmka.space
+0.0.0.0 juxpfowuga.in
 0.0.0.0 juxphqdvldkml.site
 0.0.0.0 juxtaincom.store
 0.0.0.0 juyfhwxcvzft.com
@@ -324401,6 +324665,7 @@
 0.0.0.0 jvz7.com
 0.0.0.0 jvz8.com
 0.0.0.0 jvz9.com
+0.0.0.0 jvzajwjobwotl.space
 0.0.0.0 jvzbfywmdg.duckdns.org
 0.0.0.0 jvzjb.theflirtblueprint.com
 0.0.0.0 jvzlvdsnlcbhd.online
@@ -325844,6 +326109,7 @@
 0.0.0.0 kaktizaebal.icu
 0.0.0.0 kaktokualscgea.com
 0.0.0.0 kaktus2.mirtesen.ru
+0.0.0.0 kaktuzcasino.net
 0.0.0.0 kakuyomu.life
 0.0.0.0 kakvk.poponveneers.com
 0.0.0.0 kakxperfdcfmoak.com
@@ -328822,6 +329088,7 @@
 0.0.0.0 kgvuhnihhxiyf.site
 0.0.0.0 kgwbngjoviypv.store
 0.0.0.0 kgwhlkkech.duckdns.org
+0.0.0.0 kgwjvxldsiwjc.website
 0.0.0.0 kgwmga.clarins.it
 0.0.0.0 kgwnbnaadu.duckdns.org
 0.0.0.0 kgwrbg.talkonlinee.com
@@ -329601,6 +329868,7 @@
 0.0.0.0 kinderfinder.ru
 0.0.0.0 kindergartenharness.com
 0.0.0.0 kindergartensurgeon.com
+0.0.0.0 kinderhaus-chruesimuesi.ch
 0.0.0.0 kinderrocks.duckdns.org
 0.0.0.0 kindforestbreeze.com
 0.0.0.0 kindhearted-building.pro
@@ -330550,6 +330818,7 @@
 0.0.0.0 kknextcloud.duckdns.org
 0.0.0.0 kknireanyv.duckdns.org
 0.0.0.0 kknka.tndetoxcenter.com
+0.0.0.0 kkntvdokkkhry.website
 0.0.0.0 kknvirallnew23.duckdns.org
 0.0.0.0 kknvwhcmqoet.com
 0.0.0.0 kknwvfdzyqzj.com
@@ -330623,6 +330892,7 @@
 0.0.0.0 kkyuahuhhi.duckdns.org
 0.0.0.0 kkzanyvaze.duckdns.org
 0.0.0.0 kkzittnph.com
+0.0.0.0 kkzixfbncqllj.online
 0.0.0.0 kkznoe.autouncle.ch
 0.0.0.0 kkznoe.autouncle.co.uk
 0.0.0.0 kkznoe.autouncle.es
@@ -330805,6 +331075,7 @@
 0.0.0.0 klatta.duckdns.org
 0.0.0.0 klauer.duckdns.org
 0.0.0.0 klaus-dohoam.duckdns.org
+0.0.0.0 klausacrity.cyou
 0.0.0.0 klaushydra.com
 0.0.0.0 klausnitzer.duckdns.org
 0.0.0.0 klausreit.duckdns.org
@@ -333170,6 +333441,7 @@
 0.0.0.0 kqrvfikzzf.duckdns.org
 0.0.0.0 kqscrl.bonprix.nl
 0.0.0.0 kqsebncdjeuuj.site
+0.0.0.0 kqshzqadfbytl.com
 0.0.0.0 kqsipdhvcejx.com
 0.0.0.0 kqsrgqcstm.duckdns.org
 0.0.0.0 kqssmkxdtuc.bid
@@ -333532,6 +333804,7 @@
 0.0.0.0 krjleggwikuil.com
 0.0.0.0 krjxhubmrumxk.online
 0.0.0.0 krjxhvyyzp.com
+0.0.0.0 krjyiwbdhujke.space
 0.0.0.0 krk-netcup.duckdns.org
 0.0.0.0 krk.kargo.com
 0.0.0.0 krkjekajzb.duckdns.org
@@ -335261,6 +335534,7 @@
 0.0.0.0 kwvvw.online
 0.0.0.0 kwwgmv.tennistown.de
 0.0.0.0 kwwinyvxxzsmny.com
+0.0.0.0 kwwjfkegmlqwv.space
 0.0.0.0 kwwswbpbdjli.com
 0.0.0.0 kwwvxn.uniqlo.com
 0.0.0.0 kwxegvirgslwh.site
@@ -335555,6 +335829,7 @@
 0.0.0.0 kymagachu.pro
 0.0.0.0 kymasprint.click
 0.0.0.0 kymdan.info
+0.0.0.0 kymdoswizcdnx.online
 0.0.0.0 kymertbbdefgn.space
 0.0.0.0 kymirasite.pro
 0.0.0.0 kymlcoiczalym.site
@@ -336135,6 +336410,7 @@
 0.0.0.0 l1iluyj3jmvo1ul9mr.rest
 0.0.0.0 l1n3icraat.duckdns.org
 0.0.0.0 l1native.com
+0.0.0.0 l1nq.com
 0.0.0.0 l1ntfxq9wzyrje.cfd
 0.0.0.0 l1oeoguxy.fwq52gimb2cbp2r6uifzp46kpntltth.cyou
 0.0.0.0 l1owmrzjdw.com
@@ -336202,6 +336478,7 @@
 0.0.0.0 l4s.cc
 0.0.0.0 l4s.love4porn.com
 0.0.0.0 l4vt1.voluumtrk.com
+0.0.0.0 l4wppeonepuxnu5epui3.cfd
 0.0.0.0 l4xv8np6-android.mobile-sdk-api.intercom.io
 0.0.0.0 l4xv8np6-ios.mobile-sdk-api.intercom.io
 0.0.0.0 l4y5yj8kq392qx8onjumt37gsol8i111j08mgq79.duckdns.org
@@ -336242,6 +336519,7 @@
 0.0.0.0 l7xjv1qw-android.mobile-sdk-api.intercom.io
 0.0.0.0 l7xk21bftn2imgt.rest
 0.0.0.0 l8.zedo.com
+0.0.0.0 l83.me
 0.0.0.0 l855he4291rkrngfp63ul.cfd
 0.0.0.0 l86365.com
 0.0.0.0 l8gqrqbh2ih72m2y.cfd
@@ -337672,6 +337950,7 @@
 0.0.0.0 larnox.info
 0.0.0.0 larnyxbizonal.cam
 0.0.0.0 laroccaha.duckdns.org
+0.0.0.0 larohfop.in
 0.0.0.0 larols.duckdns.org
 0.0.0.0 larosanotizia.com
 0.0.0.0 larosehassio.duckdns.org
@@ -339355,6 +339634,7 @@
 0.0.0.0 ldyiuvdoahxz.com
 0.0.0.0 ldynamicspublicapi.leadforensics.com
 0.0.0.0 ldyqwzfmd.com
+0.0.0.0 ldyvnvugymdwd.online
 0.0.0.0 ldyztceolxrmy.space
 0.0.0.0 ldzbctezjj.duckdns.org
 0.0.0.0 ldzeykgjjbvmqh.com
@@ -340302,6 +340582,7 @@
 0.0.0.0 leguide.d3.sc.omtrdc.net
 0.0.0.0 leguidegroup-leguidecom-fra.t.domdex.com
 0.0.0.0 leguinge.info
+0.0.0.0 legzo-casino.io
 0.0.0.0 legzo-casino.net
 0.0.0.0 legzo-casino1.com
 0.0.0.0 legzo.casino
@@ -340773,6 +341054,7 @@
 0.0.0.0 leowolf.cc
 0.0.0.0 leoyard.com
 0.0.0.0 lep.duckdns.org
+0.0.0.0 lepagemyrrhed.cyou
 0.0.0.0 lepaja.duckdns.org
 0.0.0.0 leparirien.fr
 0.0.0.0 leparisein.fr
@@ -341049,6 +341331,7 @@
 0.0.0.0 letsgo.bobiotics.nl
 0.0.0.0 letsgo.purebob.com
 0.0.0.0 letsgobok.com
+0.0.0.0 letsgocasino.io
 0.0.0.0 letsgodigital.de.intellitxt.com
 0.0.0.0 letsgodigital.uk.intellitxt.com
 0.0.0.0 letsgomobile.de.intellitxt.com
@@ -341462,6 +341745,7 @@
 0.0.0.0 lfvqqcrsuzxia.website
 0.0.0.0 lfvqunsjnd.duckdns.org
 0.0.0.0 lfvrjrdrgazl.com
+0.0.0.0 lfvrusaldedgr.online
 0.0.0.0 lfvtcxmafa.duckdns.org
 0.0.0.0 lfwicopiyjhib.com
 0.0.0.0 lfwieehqopggy.website
@@ -345226,6 +345510,7 @@
 0.0.0.0 live-media-aka.warnermediacdn.com
 0.0.0.0 live-media-lln.warnermediacdn.com
 0.0.0.0 live-metasupport.com
+0.0.0.0 live-msftlogin.com
 0.0.0.0 live-msr.com
 0.0.0.0 live-person.7eer.net
 0.0.0.0 live-redpackrain.ksapisrv.com
@@ -346695,6 +346980,7 @@
 0.0.0.0 lmxmoiabze.duckdns.org
 0.0.0.0 lmxmvmoyee.duckdns.org
 0.0.0.0 lmxnthoobcznvu.com
+0.0.0.0 lmxpdhhtkjkvs.site
 0.0.0.0 lmxucwwrwrfew.website
 0.0.0.0 lmyd3iz3qn.kameleoon.eu
 0.0.0.0 lmylfrrogcxdj.com
@@ -356326,6 +356612,7 @@
 0.0.0.0 logaholic.com
 0.0.0.0 logajk-netdata.duckdns.org
 0.0.0.0 logan.silverlakecycles.com
+0.0.0.0 loganalytics.io
 0.0.0.0 loganjelly.duckdns.org
 0.0.0.0 loganlooneyresume.com
 0.0.0.0 loganmedia.mobi
@@ -358212,6 +358499,7 @@
 0.0.0.0 lotus-ads.com
 0.0.0.0 lotus.fabpad.in
 0.0.0.0 lotus99.duckdns.org
+0.0.0.0 lotusasiacasino.org
 0.0.0.0 lotusbet365.com
 0.0.0.0 lotuseed.com
 0.0.0.0 lotusorbit.com
@@ -358221,6 +358509,7 @@
 0.0.0.0 loubouhep.duckdns.org
 0.0.0.0 loubyvwvqyzdt.site
 0.0.0.0 loucashome.duckdns.org
+0.0.0.0 louchebuzzier.cfd
 0.0.0.0 louchees.net
 0.0.0.0 loud-hall.com
 0.0.0.0 loud-search.linkury.com
@@ -358244,6 +358533,7 @@
 0.0.0.0 loudongyun.360.cn
 0.0.0.0 loudouncountyps.iad1.qualtrics.com
 0.0.0.0 louerettes.ch
+0.0.0.0 loufqcdqtyemt.com
 0.0.0.0 lougchannpsale.com
 0.0.0.0 lougchenponline.com
 0.0.0.0 lougchenprebate.com
@@ -358579,6 +358869,7 @@
 0.0.0.0 lowseelan.com
 0.0.0.0 lowseelor.com
 0.0.0.0 lowsetupaiidphasers.qpon
+0.0.0.0 lowseturkdom.rest
 0.0.0.0 lowshoer.click
 0.0.0.0 lowstaryur.com
 0.0.0.0 lowsteelixor.com
@@ -359425,6 +359716,7 @@
 0.0.0.0 lrfctq.wordans.co.uk
 0.0.0.0 lrfect.bradelisny.com
 0.0.0.0 lrffq.voluumtrk.com
+0.0.0.0 lrfikwde.com
 0.0.0.0 lrfinhmddd.duckdns.org
 0.0.0.0 lrfjz.top
 0.0.0.0 lrfrance.wolterskluwer.com
@@ -359816,6 +360108,7 @@
 0.0.0.0 ltbvd.xsuit.com
 0.0.0.0 ltbzdstsmjiop.space
 0.0.0.0 ltbzneozzl.duckdns.org
+0.0.0.0 ltccasino.co
 0.0.0.0 ltccasino.io
 0.0.0.0 ltcmak.alodokter.com
 0.0.0.0 ltcnetwork.mhainc.com
@@ -360177,6 +360470,7 @@
 0.0.0.0 lucky-app.space
 0.0.0.0 lucky-bet.mx
 0.0.0.0 lucky-bet.site
+0.0.0.0 lucky-block-casino.net
 0.0.0.0 lucky-c3po.duckdns.org
 0.0.0.0 lucky-creates-ffxvenomm2021.duckdns.org
 0.0.0.0 lucky-day-uk.com
@@ -360185,6 +360479,7 @@
 0.0.0.0 lucky-letter.com
 0.0.0.0 lucky-mag.ph
 0.0.0.0 lucky-random.sbs
+0.0.0.0 lucky-reels-hub.online
 0.0.0.0 lucky-spin-ff55.duckdns.org
 0.0.0.0 lucky-spin-freefire-2021-new-event.duckdns.org
 0.0.0.0 lucky-spin-freefire202.duckdns.org
@@ -360333,6 +360628,7 @@
 0.0.0.0 luckyvitamintracksdk.optimove.net
 0.0.0.0 luckywatch.pro
 0.0.0.0 luckywavecasinonl.com
+0.0.0.0 luckywins17.com
 0.0.0.0 luckyzet.online
 0.0.0.0 luckyzombie.com
 0.0.0.0 luckz.duckdns.org
@@ -360837,6 +361133,7 @@
 0.0.0.0 lunkydkokpg.bid
 0.0.0.0 lunlllxfmkvxr.site
 0.0.0.0 lunlyqvavjkfc.website
+0.0.0.0 luno77.com
 0.0.0.0 lunoidgulsach.com
 0.0.0.0 lunorvial.com
 0.0.0.0 lunovera.lechemiseur.fr
@@ -361098,6 +361395,7 @@
 0.0.0.0 luxuriousmind.pro
 0.0.0.0 luxuriouspenalty.pro
 0.0.0.0 luxuriouspickpocketsmuggle.com
+0.0.0.0 luxury-casino-uk.com
 0.0.0.0 luxury-lane.7eer.net
 0.0.0.0 luxury-life.live
 0.0.0.0 luxury-online.info
@@ -361133,6 +361431,7 @@
 0.0.0.0 luyouw.360.cn
 0.0.0.0 luysvlnrb.com
 0.0.0.0 luyten-98c.com
+0.0.0.0 luyzofinhczmd.space
 0.0.0.0 luz.uao.duckdns.org
 0.0.0.0 luzavero.shop
 0.0.0.0 luzdamanha.campinas.br
@@ -362055,6 +362354,7 @@
 0.0.0.0 lyvootnkgwxkq.online
 0.0.0.0 lyvyxor.com
 0.0.0.0 lywfwxeexwcwc.online
+0.0.0.0 lywgyielfwijeu.rest
 0.0.0.0 lywjtockob.duckdns.org
 0.0.0.0 lywshj.com
 0.0.0.0 lywuyxazjxmbt.site
@@ -362158,6 +362458,7 @@
 0.0.0.0 lznjr.kingsize.com
 0.0.0.0 lznomkovxtesn.site
 0.0.0.0 lznpaqtbynhke.site
+0.0.0.0 lzntpgsrgsemi.online
 0.0.0.0 lznzjxskfa.duckdns.org
 0.0.0.0 lzobilie.cf
 0.0.0.0 lzolanahk.com
@@ -364286,6 +364587,7 @@
 0.0.0.0 mahgxhfgeb.duckdns.org
 0.0.0.0 mahhome.duckdns.org
 0.0.0.0 mahid.hatbazar.online
+0.0.0.0 mahilumqtqeeg.space
 0.0.0.0 mahim.certifymeonline.net
 0.0.0.0 mahimanipalhospitals.com
 0.0.0.0 mahimeta.com
@@ -376199,6 +376501,8 @@
 0.0.0.0 maxiprecio.com
 0.0.0.0 maxirafer-server.duckdns.org
 0.0.0.0 maxis-li.shop
+0.0.0.0 maxis-t.shop
+0.0.0.0 maxis-y.shop
 0.0.0.0 maxis.krxd.net
 0.0.0.0 maxisoft.duckdns.org
 0.0.0.0 maxisurf.net
@@ -379986,6 +380290,7 @@
 0.0.0.0 megadedek.duckdns.org
 0.0.0.0 megadeliveryn.com
 0.0.0.0 megadencer.top
+0.0.0.0 megadice-casino.io
 0.0.0.0 megadown.us
 0.0.0.0 megaex.qualtrics.com
 0.0.0.0 megaffiliates.com
@@ -386300,6 +386605,7 @@
 0.0.0.0 mhsangedalhadns.duckdns.org
 0.0.0.0 mhsfhafaiiac.duckdns.org
 0.0.0.0 mhshopee.com
+0.0.0.0 mhsjbnysyqphv.online
 0.0.0.0 mhsjk.bartonwatchbands.com
 0.0.0.0 mhslimakagrzq.space
 0.0.0.0 mhsmligjusofb.space
@@ -387426,6 +387732,7 @@
 0.0.0.0 milkyway87.duckdns.org
 0.0.0.0 milkywaycasino-cz.com
 0.0.0.0 milkywaynewspaper.com
+0.0.0.0 milkywinscasino.com
 0.0.0.0 milkywonder.pro
 0.0.0.0 mill-all.actonservice.com
 0.0.0.0 milladvocacyunderstandable.com
@@ -388606,6 +388913,7 @@
 0.0.0.0 mistrio74.duckdns.org
 0.0.0.0 mistrune.viewaura.info
 0.0.0.0 mistrysurgedcocomat.cyou
+0.0.0.0 mistryyawnedmorros.cyou
 0.0.0.0 mistrzmotywacji.pl
 0.0.0.0 mistshell.biz
 0.0.0.0 misty-discussion.com
@@ -391591,6 +391899,7 @@
 0.0.0.0 moistureretrievalnorm.com
 0.0.0.0 moistword.com
 0.0.0.0 moitrrhiza.com
+0.0.0.0 moiugzcbeoyyy.space
 0.0.0.0 moiwup.josefsteiner.de
 0.0.0.0 moiykbqna.com
 0.0.0.0 moj.casino
@@ -392521,6 +392830,7 @@
 0.0.0.0 monogatari.duckdns.org
 0.0.0.0 monogiri.duckdns.org
 0.0.0.0 monogonzalez.com
+0.0.0.0 monohideout.com
 0.0.0.0 monokuma.duckdns.org
 0.0.0.0 monolith-nas.duckdns.org
 0.0.0.0 monomerenjail.qpon
@@ -394661,6 +394971,7 @@
 0.0.0.0 mrbalogh.duckdns.org
 0.0.0.0 mrbasic.com
 0.0.0.0 mrbatu.duckdns.org
+0.0.0.0 mrbetcasino.com
 0.0.0.0 mrbetcasino.org
 0.0.0.0 mrbhomeva.duckdns.org
 0.0.0.0 mrbik.duckdns.org
@@ -394851,6 +395162,7 @@
 0.0.0.0 mrminimies.duckdns.org
 0.0.0.0 mrmjrzczxu.duckdns.org
 0.0.0.0 mrmnd.com
+0.0.0.0 mrmobicasino.net
 0.0.0.0 mrmobicasino.org
 0.0.0.0 mrmoneybagsvpn.duckdns.org
 0.0.0.0 mrmonkeyfriend.duckdns.org
@@ -394922,6 +395234,7 @@
 0.0.0.0 mrrqr.website
 0.0.0.0 mrrvmp.com
 0.0.0.0 mrs.ostyn.be
+0.0.0.0 mrsbengrfwhun.online
 0.0.0.0 mrsclausknowsawin.petsy.com.au
 0.0.0.0 mrscrew.duckdns.org
 0.0.0.0 mrseeker.duckdns.org
@@ -397274,6 +397587,7 @@
 0.0.0.0 multi.xnxx.com
 0.0.0.0 multi5e01.duckdns.org
 0.0.0.0 multiaccess.co
+0.0.0.0 multiaccsroblox.icu
 0.0.0.0 multiadblock.com
 0.0.0.0 multiadserv.com
 0.0.0.0 multiappac.store
@@ -397298,6 +397612,8 @@
 0.0.0.0 multifarewell.com
 0.0.0.0 multifbpixels.website
 0.0.0.0 multifilmy.pl
+0.0.0.0 multifrost.cfd
+0.0.0.0 multihub.at
 0.0.0.0 multiki.mirtesen.ru
 0.0.0.0 multikino-pl.over-blog.com
 0.0.0.0 multileaguebookstore.com
@@ -397323,6 +397639,7 @@
 0.0.0.0 multioptik.com
 0.0.0.0 multipas3.duckdns.org
 0.0.0.0 multipharma.be
+0.0.0.0 multiplay.at
 0.0.0.0 multiple46.top
 0.0.0.0 multiplecurrencies.com
 0.0.0.0 multipledrawers.com
@@ -397342,8 +397659,16 @@
 0.0.0.0 multipublicacoes.polldaddy.com
 0.0.0.0 multiquicks.net
 0.0.0.0 multirackaffability.com
+0.0.0.0 multirbx.at
+0.0.0.0 multirbx.foo
+0.0.0.0 multirbx.pro
+0.0.0.0 multirbxaccs.icu
 0.0.0.0 multiregionca.intentmedia.net
 0.0.0.0 multirek.ru
+0.0.0.0 multiroblox.cc
+0.0.0.0 multiroblox.net
+0.0.0.0 multiroblox.xyz
+0.0.0.0 multirobls.net
 0.0.0.0 multiscreensite.com
 0.0.0.0 multisetup.pro
 0.0.0.0 multistore-lb.com
@@ -397645,6 +397970,7 @@
 0.0.0.0 museradiant.com
 0.0.0.0 museros.duckdns.org
 0.0.0.0 musersicasmvalyl.cyou
+0.0.0.0 muserydauner.com
 0.0.0.0 musestre.duckdns.org
 0.0.0.0 museszestful.qpon
 0.0.0.0 museumbodyguardappear.com
@@ -398797,6 +399123,7 @@
 0.0.0.0 my-uq.com
 0.0.0.0 my-varonisstg.net.mydays.de
 0.0.0.0 my-wellness.co
+0.0.0.0 my-whatstapp.com
 0.0.0.0 my-zoo.duckdns.org
 0.0.0.0 my.007moms.com
 0.0.0.0 my.11teamsports.bg
@@ -399938,6 +400265,7 @@
 0.0.0.0 mynativeads.com
 0.0.0.0 mynavi.ucweb.com
 0.0.0.0 mynavicorp-d.openx.net
+0.0.0.0 mynavy.cfd
 0.0.0.0 mynavyfedral.org
 0.0.0.0 mynbr.duckdns.org
 0.0.0.0 myndir.duckdns.org
@@ -400665,6 +400993,7 @@
 0.0.0.0 mzol7lbm.com
 0.0.0.0 mzoontjens.duckdns.org
 0.0.0.0 mzorzy.duckdns.org
+0.0.0.0 mzouuazhgxlcg.site
 0.0.0.0 mzozybinmkvz.com
 0.0.0.0 mzpn.duckdns.org
 0.0.0.0 mzpo30.cam
@@ -400716,6 +401045,7 @@
 0.0.0.0 mzwmldpybb.duckdns.org
 0.0.0.0 mzwskvejyy.duckdns.org
 0.0.0.0 mzwuwnrbpvyse.website
+0.0.0.0 mzxbyznjjnrqb.website
 0.0.0.0 mzxctctgwa.duckdns.org
 0.0.0.0 mzxexigxkb.com
 0.0.0.0 mzxhkx.burlington.de
@@ -400868,6 +401198,7 @@
 0.0.0.0 n0zwlat83.com
 0.0.0.0 n1-aux-log.unoadsrv.com
 0.0.0.0 n1-aux-log.vertamedia.com
+0.0.0.0 n1-casino.co
 0.0.0.0 n1-r2d2.amgload.net
 0.0.0.0 n1.eu.cdn.mktossl.com
 0.0.0.0 n1.nedstatbasic.net
@@ -401034,6 +401365,7 @@
 0.0.0.0 n4qrsf6x88.com
 0.0.0.0 n4sredirect.com
 0.0.0.0 n4x2yq3gxp1vqpeej.41e23q892bwpqg.cyou
+0.0.0.0 n4zuwmy3.cc
 0.0.0.0 n5-aux-log.unoadsrv.com
 0.0.0.0 n5-aux-log.vertamedia.com
 0.0.0.0 n5-home.duckdns.org
@@ -402690,6 +403022,7 @@
 0.0.0.0 nationalitypovertyconverted.com
 0.0.0.0 nationalledger.us.intellitxt.com
 0.0.0.0 nationallottery.ru
+0.0.0.0 nationallotterycasino.net
 0.0.0.0 nationalmediaspots.com
 0.0.0.0 nationalmssociety.client.janrain.com
 0.0.0.0 nationaloutdooradvertising.com
@@ -403361,6 +403694,7 @@
 0.0.0.0 nbuffoiecf.duckdns.org
 0.0.0.0 nbufgllosxslp.site
 0.0.0.0 nbuipljbiahdp.website
+0.0.0.0 nbupiyqzwefxh.space
 0.0.0.0 nbuuhmxvzgrgu.com
 0.0.0.0 nbuvharullxpn.site
 0.0.0.0 nbv39d.duckdns.org
@@ -404228,6 +404562,7 @@
 0.0.0.0 nebuha.duckdns.org
 0.0.0.0 nebuhome.duckdns.org
 0.0.0.0 nebula-cdn.kampyle.com
+0.0.0.0 nebula-client.org
 0.0.0.0 nebula.adtilt.com
 0.0.0.0 nebula.donnezvotrevoiture.org
 0.0.0.0 nebula.org
@@ -409637,6 +409972,7 @@
 0.0.0.0 nigeriagovernment.pro
 0.0.0.0 nigerianembassycaracas.org
 0.0.0.0 niggerman69.duckdns.org
+0.0.0.0 niggersmp.net
 0.0.0.0 niggipi.duckdns.org
 0.0.0.0 niggotchesil.cyou
 0.0.0.0 nightagain.duckdns.org
@@ -411647,6 +411983,7 @@
 0.0.0.0 nobrecapitix.store
 0.0.0.0 nobrepatrimorio.store
 0.0.0.0 nobrerendax.store
+0.0.0.0 nobrob.xyz
 0.0.0.0 nobroker.moengage.com
 0.0.0.0 nobsetfinvestor.com
 0.0.0.0 nobsil-sv.duckdns.org
@@ -412396,6 +412733,7 @@
 0.0.0.0 nordeela.com
 0.0.0.0 norden-core.com
 0.0.0.0 nordencore-au.com
+0.0.0.0 nordertextil.de
 0.0.0.0 nordette.1.p2l.info
 0.0.0.0 nordette.3.p2l.info
 0.0.0.0 nordette.4.p2l.info
@@ -412707,6 +413045,7 @@
 0.0.0.0 not-only.info
 0.0.0.0 not-useast.connectad.io
 0.0.0.0 not.joingrubwabkp.duckdns.org
+0.0.0.0 nota-fical-online.lat
 0.0.0.0 notabilitysedative.com
 0.0.0.0 notabl8.com
 0.0.0.0 notable-equal.com
@@ -415497,6 +415836,7 @@
 0.0.0.0 nudaliturgy.cfd
 0.0.0.0 nudaprims.cyou
 0.0.0.0 nudatasecurity.com
+0.0.0.0 nuddlemozart.cfd
 0.0.0.0 nudebeachgalleries.net
 0.0.0.0 nudecorvees.com
 0.0.0.0 nudedwarf.com
@@ -415608,6 +415948,7 @@
 0.0.0.0 nuklbp.elenaheim.com
 0.0.0.0 nukqimllza.com
 0.0.0.0 nukql.hyperlitemountaingear.com
+0.0.0.0 nuksycsshkhxe.space
 0.0.0.0 nukz.asia.qualtrics.com
 0.0.0.0 nukz.qualtrics.com
 0.0.0.0 nulats.com
@@ -415871,6 +416212,7 @@
 0.0.0.0 nutcall.com
 0.0.0.0 nutcasescrews.com
 0.0.0.0 nutchaungong.com
+0.0.0.0 nutcouleeghylls.cyou
 0.0.0.0 nutcrackeripe.shop
 0.0.0.0 nutcropbrute.com
 0.0.0.0 nutedsznux.duckdns.org
@@ -417950,6 +418292,7 @@
 0.0.0.0 oas.villagevoice.com
 0.0.0.0 oas.vtsgonline.com
 0.0.0.0 oas.wuv.de
+0.0.0.0 oasahmsuflqwh.space
 0.0.0.0 oasalgiro.com
 0.0.0.0 oasazedy.com
 0.0.0.0 oasc-eu1.247realmedia.com
@@ -418860,6 +419203,7 @@
 0.0.0.0 occasionalmanner.com
 0.0.0.0 occasionalwallencroach.com
 0.0.0.0 occasionforfeitarray.com
+0.0.0.0 occaspapered.click
 0.0.0.0 occi.opencoccoc.com
 0.0.0.0 occidente.ubmmexico.com
 0.0.0.0 occidentului.duckdns.org
@@ -419102,6 +419446,7 @@
 0.0.0.0 ocqhbtzzif.duckdns.org
 0.0.0.0 ocqmbcwysestl.website
 0.0.0.0 ocqueroques.com
+0.0.0.0 ocqvmjmfqxxpf.site
 0.0.0.0 ocqywlcwfwypz.online
 0.0.0.0 ocr.minsa.duckdns.org
 0.0.0.0 ocracyaftmost.cfd
@@ -419498,6 +419843,7 @@
 0.0.0.0 odinitedetraytopmaul.cyou
 0.0.0.0 odinkod.ru
 0.0.0.0 odinlot.duckdns.org
+0.0.0.0 odinmod.org
 0.0.0.0 odinsrv.duckdns.org
 0.0.0.0 odinstreamy.com
 0.0.0.0 odiousbunny.com
@@ -420096,6 +420442,7 @@
 0.0.0.0 oferta1553215.cfd
 0.0.0.0 oferta1758691.click
 0.0.0.0 oferta18273819273123512.shop
+0.0.0.0 oferta19294.click
 0.0.0.0 oferta25whb863sx52c.cfd
 0.0.0.0 oferta27bw9qd3b384bke.sbs
 0.0.0.0 oferta27eh83ei3bs93.rest
@@ -420139,6 +420486,7 @@
 0.0.0.0 ofertalokalna.cfd
 0.0.0.0 ofertanajuz.pl
 0.0.0.0 ofertapty.net
+0.0.0.0 ofertasmart.cfd
 0.0.0.0 oferty-24.sbs
 0.0.0.0 oferty24.cfd
 0.0.0.0 ofesaxtmno.duckdns.org
@@ -421918,6 +422266,7 @@
 0.0.0.0 okjrzejattkco.online
 0.0.0.0 okjsypbdzv.duckdns.org
 0.0.0.0 okjvffhktr.duckdns.org
+0.0.0.0 okjykhaovizhu.site
 0.0.0.0 okkezcbcjnkel.website
 0.0.0.0 okkkk.com
 0.0.0.0 okkkkxxkxk.duckdns.org
@@ -424109,6 +424458,7 @@
 0.0.0.0 omnimove.tourradar.com
 0.0.0.0 omniomar.com
 0.0.0.0 omnipotent.duckdns.org
+0.0.0.0 omnirbx.cc
 0.0.0.0 omnis.basspro.com
 0.0.0.0 omnis.bd.pcmall.com
 0.0.0.0 omnis.firstdata.com
@@ -424614,6 +424964,7 @@
 0.0.0.0 omzarncas.com
 0.0.0.0 omzbksdojksnt.online
 0.0.0.0 omzieezywqnyxl.com
+0.0.0.0 omzkarciv.in
 0.0.0.0 omzkdhbltgcyi.website
 0.0.0.0 omzmakqcynnbt.site
 0.0.0.0 omzwmjdqihtxs.website
@@ -425226,6 +425577,7 @@
 0.0.0.0 onlayusages.com
 0.0.0.0 onlbj963woqc15t.rest
 0.0.0.0 onldlx.snowuniverse.com
+0.0.0.0 onlepypygmy.click
 0.0.0.0 onlgc.voluumtrk.com
 0.0.0.0 onliaskjdasbcajh.duckdns.org
 0.0.0.0 onlidex.com
@@ -425702,6 +426054,7 @@
 0.0.0.0 onlyofficeg6400.airmedic79.duckdns.org
 0.0.0.0 onlyofficen3160.airmedic79.duckdns.org
 0.0.0.0 onlyofficeserv.duckdns.org
+0.0.0.0 onlypentairon.cfd
 0.0.0.0 onlyry.net
 0.0.0.0 onlysix.co.uk
 0.0.0.0 onlyspinscasino.uk
@@ -427698,6 +428051,7 @@
 0.0.0.0 oqr4.destinia.in
 0.0.0.0 oqrayiirtk.duckdns.org
 0.0.0.0 oqrejxpwng.duckdns.org
+0.0.0.0 oqremiyjududy.online
 0.0.0.0 oqrlwyjqvl.duckdns.org
 0.0.0.0 oqrmefvzlq.duckdns.org
 0.0.0.0 oqrohjsskn.duckdns.org
@@ -428806,6 +429160,7 @@
 0.0.0.0 orthronpageful.qpon
 0.0.0.0 orthronsmatter.com
 0.0.0.0 orths.duckdns.org
+0.0.0.0 ortivedrawl.com
 0.0.0.0 ortivejigsawcleg.cyou
 0.0.0.0 ortiz80.duckdns.org
 0.0.0.0 ortiztobardomo.duckdns.org
@@ -431214,6 +431569,7 @@
 0.0.0.0 owonchghcurdw.website
 0.0.0.0 owosbxbyim.com
 0.0.0.0 owouqmotnfwan.space
+0.0.0.0 owovfdbpuymfa.online
 0.0.0.0 owoxauky.com
 0.0.0.0 owp-sg-prop.americanexpress.com
 0.0.0.0 owp-tw.americanexpress.com
@@ -434269,6 +434625,7 @@
 0.0.0.0 palasidesdoor.com
 0.0.0.0 palat.shop
 0.0.0.0 palatable-yellow.pro
+0.0.0.0 palatablebath.pro
 0.0.0.0 palatablelay.pro
 0.0.0.0 palatefrigilityfrigility.com
 0.0.0.0 palateonce.com
@@ -434549,6 +434906,7 @@
 0.0.0.0 pandasecurity.com
 0.0.0.0 pandasloveforlife.com
 0.0.0.0 pandasoftware.112.2o7.net
+0.0.0.0 pandastorm.info
 0.0.0.0 pandata.de
 0.0.0.0 pandavaz.com
 0.0.0.0 pande-monium.duckdns.org
@@ -441356,6 +441714,7 @@
 0.0.0.0 phogoldencow.com
 0.0.0.0 phohothiptu.pro
 0.0.0.0 phohwaymashies.qpon
+0.0.0.0 phojpirkmivux.space
 0.0.0.0 phokukse.com
 0.0.0.0 pholcidhautain.cfd
 0.0.0.0 pholtust.com
@@ -443243,6 +443602,7 @@
 0.0.0.0 piniumcloud.duckdns.org
 0.0.0.0 pinjaman-bankjago.duckdns.org
 0.0.0.0 pinjaman-online.duckdns.org
+0.0.0.0 pinjramoslem.com
 0.0.0.0 pink-high.pro
 0.0.0.0 pink-sale.pages.dev
 0.0.0.0 pink-sales.pages.dev
@@ -443259,6 +443619,7 @@
 0.0.0.0 pinkberrytube.com
 0.0.0.0 pinkbonanza.com
 0.0.0.0 pinkcamforum.cc
+0.0.0.0 pinkcave.cfd
 0.0.0.0 pinkclusive.de.intellitxt.com
 0.0.0.0 pinkdolphin.sportszone.ch
 0.0.0.0 pinkedanoxic.com
@@ -444705,6 +445066,7 @@
 0.0.0.0 pizzmikimc.in
 0.0.0.0 pizzotti.net
 0.0.0.0 pizzycloud.melfa.duckdns.org
+0.0.0.0 pj-acessos.com
 0.0.0.0 pj-beneficio.com
 0.0.0.0 pj-masks.vk.com
 0.0.0.0 pj.azuresdidacts.com
@@ -444746,6 +445108,7 @@
 0.0.0.0 pjdjlrmelqxzh.site
 0.0.0.0 pjdltkinbq.duckdns.org
 0.0.0.0 pjdpsycbcmdns.website
+0.0.0.0 pjdszhppkuoya.site
 0.0.0.0 pjeivjjs.com
 0.0.0.0 pjeledftjxfnd.com
 0.0.0.0 pjessey.duckdns.org
@@ -444989,6 +445352,7 @@
 0.0.0.0 pkg.balluff.com
 0.0.0.0 pkg.mp.360.cn
 0.0.0.0 pkgebysm.com
+0.0.0.0 pkghnvgiutvuc.online
 0.0.0.0 pkgoal.com
 0.0.0.0 pkgsuredo.cfd
 0.0.0.0 pkgswojia.com
@@ -445210,6 +445574,7 @@
 0.0.0.0 pl-1z3h-pkobiznes.bankowosc-elektroniczna.net
 0.0.0.0 pl-1z5e-pkobiznes.bankowosc-elektroniczna.net
 0.0.0.0 pl-20600.icu
+0.0.0.0 pl-2138943.sbs
 0.0.0.0 pl-2160154497.sbs
 0.0.0.0 pl-2358906395.xyz
 0.0.0.0 pl-2360124497.sbs
@@ -445446,6 +445811,7 @@
 0.0.0.0 pl-h11ps74915742.shop
 0.0.0.0 pl-heofhc8279362.sbs
 0.0.0.0 pl-hiipsifh737hfx6892h.sbs
+0.0.0.0 pl-httpdirectbuy79562883.sbs
 0.0.0.0 pl-httpsdigital738296.sbs
 0.0.0.0 pl-huda.myshopify.com
 0.0.0.0 pl-id-32198892s.cfd
@@ -445479,6 +445845,7 @@
 0.0.0.0 pl-oferta921.top
 0.0.0.0 pl-oferta95041.shop
 0.0.0.0 pl-oferta98278.click
+0.0.0.0 pl-ofertadk7160kdkj.cfd
 0.0.0.0 pl-ogloszenia-firmowe-id-883823.click
 0.0.0.0 pl-ogloszenia-firmowe83842.click
 0.0.0.0 pl-ogloszenia-firmowe8827323.click
@@ -446330,6 +446697,7 @@
 0.0.0.0 pl8216762.puserving.com
 0.0.0.0 pl823jx09z2304jy381.shop
 0.0.0.0 pl83283.top
+0.0.0.0 pl835163.shop
 0.0.0.0 pl83872.shop
 0.0.0.0 pl8646884.puserving.com
 0.0.0.0 pl869840.cfd
@@ -447276,6 +447644,7 @@
 0.0.0.0 playmake.duckdns.org
 0.0.0.0 playmatic.video
 0.0.0.0 playmax.co
+0.0.0.0 playmillion-casino.com
 0.0.0.0 playmillion.de
 0.0.0.0 playminecraft.duckdns.org
 0.0.0.0 playminigolf.com
@@ -447304,6 +447673,7 @@
 0.0.0.0 playpenchurmlacrym.cyou
 0.0.0.0 playrainbet.com
 0.0.0.0 playrcart.com
+0.0.0.0 playregalcasino.org
 0.0.0.0 playsataion.com
 0.0.0.0 playsnourishbag.com
 0.0.0.0 playson.com
@@ -447369,9 +447739,11 @@
 0.0.0.0 plazahotelcasino.com
 0.0.0.0 plazaroyal-uk-casino.com
 0.0.0.0 plb27.voluumtrk.com
+0.0.0.0 plbahldzxqmzj.online
 0.0.0.0 plbcsd.vidaxl.se
 0.0.0.0 plbfuyckzn.com
 0.0.0.0 plbhdb.icu
+0.0.0.0 plboidbbqmxfa.website
 0.0.0.0 plbpzwoxisdwb.website
 0.0.0.0 plbqsafhuanug.com
 0.0.0.0 plbslog.umeng.com
@@ -448990,6 +449362,7 @@
 0.0.0.0 pngme.ru
 0.0.0.0 pngmin.cn
 0.0.0.0 pngvnreward.pages.dev
+0.0.0.0 pngxnzpr.com
 0.0.0.0 pnhddmvzsru1snvjgfoedvqi45ghq1516348531.nuid.imrworldwide.com
 0.0.0.0 pnhesw.jtb.co.jp
 0.0.0.0 pnhxeyqlmb.duckdns.org
@@ -449691,6 +450064,7 @@
 0.0.0.0 polaris.zijieapi.com
 0.0.0.0 polarisandpine.com
 0.0.0.0 polarisr.duckdns.org
+0.0.0.0 polarisuaupe.com
 0.0.0.0 polarmobile.ca
 0.0.0.0 polarmobile.com
 0.0.0.0 polarnbryze.lovable.app
@@ -450005,6 +450379,7 @@
 0.0.0.0 polyrnarket.cc
 0.0.0.0 polyrnarket.vip
 0.0.0.0 polyspace.cc
+0.0.0.0 polysupport.team
 0.0.0.0 polytunnel.duckdns.org
 0.0.0.0 polyumm.asia.qualtrics.com
 0.0.0.0 polyvalent.co.in
@@ -450763,6 +451138,7 @@
 0.0.0.0 pornhb.me
 0.0.0.0 pornhub.tardangro.com
 0.0.0.0 pornhub.yoshatia.com
+0.0.0.0 pornhubcasino.io
 0.0.0.0 pornhyip.com
 0.0.0.0 pornin.ru
 0.0.0.0 pornjustx.com
@@ -453548,6 +453924,7 @@
 0.0.0.0 preferredhotelgroup.d2.sc.omtrdc.net
 0.0.0.0 preferredpublishers.go2cloud.org
 0.0.0.0 preferredspringplaying.com
+0.0.0.0 prefillreavers.click
 0.0.0.0 prefillunpieceunsneck.cyou
 0.0.0.0 prefinarra.store
 0.0.0.0 prefinery.com
@@ -454257,6 +454634,7 @@
 0.0.0.0 prime-essai-decouvertes.com
 0.0.0.0 prime-ever.com
 0.0.0.0 prime-factu-342.com
+0.0.0.0 prime-factu-43.com
 0.0.0.0 prime-factures.com
 0.0.0.0 prime-hunter.com
 0.0.0.0 prime-infodashboard.com
@@ -455699,6 +456077,7 @@
 0.0.0.0 profoundexchange.com
 0.0.0.0 profoundshaken.com
 0.0.0.0 profpeg.duckdns.org
+0.0.0.0 profpteibpnqf.online
 0.0.0.0 profrtgroupnaniio.duckdns.org
 0.0.0.0 profserv01.smaato.net
 0.0.0.0 proftet.duckdns.org
@@ -460986,6 +461365,7 @@
 0.0.0.0 pvzjbcjusn.duckdns.org
 0.0.0.0 pvzvwpkfrq.duckdns.org
 0.0.0.0 pvzwcgmwulngj.site
+0.0.0.0 pw-cleverhandy.de
 0.0.0.0 pw.81bronte.duckdns.org
 0.0.0.0 pw.analytics.console.aws.a2z.com
 0.0.0.0 pw.aytec.duckdns.org
@@ -463455,6 +463835,7 @@
 0.0.0.0 qfhteauylb.net
 0.0.0.0 qfhvdwqycveuf.site
 0.0.0.0 qfhzki.com
+0.0.0.0 qfiafigmdphes.com
 0.0.0.0 qfihrqedlhx.com
 0.0.0.0 qfiiabgqceggh.site
 0.0.0.0 qfijmgalopofbj.com
@@ -463574,6 +463955,7 @@
 0.0.0.0 qgamzlzcwg.duckdns.org
 0.0.0.0 qgauajujymtaw.site
 0.0.0.0 qgawivqfotfyrw.com
+0.0.0.0 qgbedfrgsrnga.website
 0.0.0.0 qgbgax.imiitrk07.com
 0.0.0.0 qgbhjzjoduaqe.site
 0.0.0.0 qgbjchbl.com
@@ -463770,6 +464152,7 @@
 0.0.0.0 qhdlakajcgcul.space
 0.0.0.0 qhefedlffj.duckdns.org
 0.0.0.0 qheubcxracfadwr.com
+0.0.0.0 qhfavakbvvvwc.site
 0.0.0.0 qhfcsd.rastaclat.com
 0.0.0.0 qhfgcgylczzdq.website
 0.0.0.0 qhfkfxchpv.duckdns.org
@@ -464465,6 +464848,7 @@
 0.0.0.0 qlcpfegljhrtz.website
 0.0.0.0 qlcsqjxly.com
 0.0.0.0 qld.jmp9.com
+0.0.0.0 qldlxhchdtqlu.online
 0.0.0.0 qldmga.criteo.work
 0.0.0.0 qldnyqdsxg.duckdns.org
 0.0.0.0 qldvnj.purepara.com
@@ -465512,6 +465896,7 @@
 0.0.0.0 qraollantiaiv.online
 0.0.0.0 qrayduqzmtuhl.online
 0.0.0.0 qrbbbsnqrdyei.site
+0.0.0.0 qrbptbpztjrwq.site
 0.0.0.0 qrc.sh
 0.0.0.0 qrcdownload.ibcustomerzone.com
 0.0.0.0 qrclevrfjw.com
@@ -466146,6 +466531,7 @@
 0.0.0.0 quaintcounty.pro
 0.0.0.0 quaintdemand.com
 0.0.0.0 quaintgeneratestink.com
+0.0.0.0 quaintironmen.click
 0.0.0.0 quaintlake.com
 0.0.0.0 quaitsokhatri.shop
 0.0.0.0 quaizoa.xyz
@@ -466324,6 +466710,7 @@
 0.0.0.0 quantumads.com
 0.0.0.0 quantumai-in.net
 0.0.0.0 quantumai-inv.co
+0.0.0.0 quantumai-ubercloud.dev
 0.0.0.0 quantumai.me.uk
 0.0.0.0 quantumaiplatform.biz
 0.0.0.0 quantumaiplatformfr.com
@@ -466568,6 +466955,7 @@
 0.0.0.0 queenjam.com
 0.0.0.0 queenm.site
 0.0.0.0 queenmult.link
+0.0.0.0 queenplaycasino.net
 0.0.0.0 queenrangalways.com
 0.0.0.0 queenrap.com
 0.0.0.0 queensatlanta.org
@@ -466936,6 +467324,7 @@
 0.0.0.0 quietlyrosebudagreeing.com
 0.0.0.0 quietlythough.com
 0.0.0.0 quietnight.info
+0.0.0.0 quietspoon.biz
 0.0.0.0 quietst0rm.duckdns.org
 0.0.0.0 quietstonewalk.com
 0.0.0.0 quietwindpath.com
@@ -467513,6 +467902,7 @@
 0.0.0.0 qwfnjpeckv.duckdns.org
 0.0.0.0 qwfunfqvdz.duckdns.org
 0.0.0.0 qwfuug.phoneclick.it
+0.0.0.0 qwfwhg4.lol
 0.0.0.0 qwfwimquecfw.bid
 0.0.0.0 qwgafzaujn.bid
 0.0.0.0 qwgayltthcval.space
@@ -469285,6 +469675,7 @@
 0.0.0.0 raehermanns.duckdns.org
 0.0.0.0 raejvjtrqqchp.space
 0.0.0.0 raejwfqcdketq.website
+0.0.0.0 raekmwtgaorer.site
 0.0.0.0 raelpx.onsloe.com
 0.0.0.0 raemunumli.polldaddy.com
 0.0.0.0 raenet.duckdns.org
@@ -469396,6 +469787,7 @@
 0.0.0.0 raggerdough.com
 0.0.0.0 raggrambul.store
 0.0.0.0 raghav.duckdns.org
+0.0.0.0 raghuenjamb.cyou
 0.0.0.0 ragitupime.com
 0.0.0.0 ragjuustbx5pfsdeq1gow58vai2ki1509915922.nuid.imrworldwide.com
 0.0.0.0 raglanyakking.com
@@ -469440,6 +469832,7 @@
 0.0.0.0 rahvoujjgmtvft.com
 0.0.0.0 rahyvg.glambox.com.br
 0.0.0.0 rai.raidesigner.com.br
+0.0.0.0 raiachytroibops.cfd
 0.0.0.0 raiaediopterreeked.qpon
 0.0.0.0 raibasmarthome.duckdns.org
 0.0.0.0 raibblzfnoctm.space
@@ -469674,6 +470067,7 @@
 0.0.0.0 rakutenadvertising.io
 0.0.0.0 rakutenkc.tt.omtrdc.net
 0.0.0.0 rakutenmarketing.com
+0.0.0.0 rakutennews.net
 0.0.0.0 rakxmnvyrq.duckdns.org
 0.0.0.0 rakylruerd.duckdns.org
 0.0.0.0 rakzyonvccpaad.com
@@ -470833,6 +471227,7 @@
 0.0.0.0 rb532.duckdns.org
 0.0.0.0 rb777.com
 0.0.0.0 rb8003.casino
+0.0.0.0 rb8e4ee996zkok6on3u.rest
 0.0.0.0 rb922.top
 0.0.0.0 rba-screen.healthsafe-id.com
 0.0.0.0 rba001.com
@@ -471084,14 +471479,40 @@
 0.0.0.0 rbwzu.com
 0.0.0.0 rbx.duckdns.org
 0.0.0.0 rbx.tg
+0.0.0.0 rbxcode.info
 0.0.0.0 rbxcursor.cc
 0.0.0.0 rbxcvjfzna.duckdns.org
+0.0.0.0 rbxdark.cc
+0.0.0.0 rbxdash.net
+0.0.0.0 rbxexntesions.com
+0.0.0.0 rbxextension.com
 0.0.0.0 rbxfkiligu.duckdns.org
+0.0.0.0 rbxflux.icu
 0.0.0.0 rbxfree.com
+0.0.0.0 rbxgame.biz
+0.0.0.0 rbxhub.pro
 0.0.0.0 rbxlab.st
+0.0.0.0 rbxlighting.cc
+0.0.0.0 rbxmod.st
+0.0.0.0 rbxmulti.at
+0.0.0.0 rbxmulti.fun
+0.0.0.0 rbxmulti.guru
+0.0.0.0 rbxmulti.me
+0.0.0.0 rbxmultiple.pro
 0.0.0.0 rbxmultiple.to
+0.0.0.0 rbxnexus.com
+0.0.0.0 rbxnexus.net
+0.0.0.0 rbxnity.com
+0.0.0.0 rbxnova.com
 0.0.0.0 rbxproject.com
+0.0.0.0 rbxrash.cc
+0.0.0.0 rbxroblox.net
+0.0.0.0 rbxshader.com
+0.0.0.0 rbxss.cc
+0.0.0.0 rbxswitch.com
+0.0.0.0 rbxtools.st
 0.0.0.0 rbxtrk.com
+0.0.0.0 rbxtwice.xyz
 0.0.0.0 rbxwovxzzq.duckdns.org
 0.0.0.0 rbycczculjquv.site
 0.0.0.0 rbyewcokbqlc.com
@@ -473152,6 +473573,7 @@
 0.0.0.0 redirectshare.com
 0.0.0.0 redirectsnew.click
 0.0.0.0 redirectsstm.click
+0.0.0.0 redirectthisclick.com
 0.0.0.0 redirecttoplace.online
 0.0.0.0 redirecturl.ru
 0.0.0.0 redirectvirusgoogle.net.mydays.de
@@ -476568,6 +476990,7 @@
 0.0.0.0 retarddisposedespot.com
 0.0.0.0 retardstocks.com
 0.0.0.0 retardz.duckdns.org
+0.0.0.0 retarget.cl
 0.0.0.0 retarget.gites-de-france.com
 0.0.0.0 retarget.smi2.net
 0.0.0.0 retarget.ssl-services.com
@@ -476980,6 +477403,7 @@
 0.0.0.0 reviewteaserarchiveproj.biz
 0.0.0.0 reviewtrackers.com
 0.0.0.0 reviewzaap.azurewebsites.net
+0.0.0.0 revigorpillowyharam.cfd
 0.0.0.0 revigorsagierqaf.cyou
 0.0.0.0 reviledmakers.com
 0.0.0.0 revillusiveheavily.com
@@ -477348,6 +477772,7 @@
 0.0.0.0 reytcc.com
 0.0.0.0 reyuhvjvte.duckdns.org
 0.0.0.0 reyzol.jdsports.dk
+0.0.0.0 reyztsieolbni.online
 0.0.0.0 rezadel.com
 0.0.0.0 rezak.gq
 0.0.0.0 rezasesu.duckdns.org
@@ -477362,6 +477787,7 @@
 0.0.0.0 rezeptwelt.fr
 0.0.0.0 rezerwacja175798.click
 0.0.0.0 rezerwacja2048.sbs
+0.0.0.0 rezerwacja242798.click
 0.0.0.0 rezerwacja281095.click
 0.0.0.0 rezerwacja374212.click
 0.0.0.0 rezerwacja375498.click
@@ -479825,6 +480251,7 @@
 0.0.0.0 rlmshqyyumvpt.site
 0.0.0.0 rlmtpmsnojdaa.online
 0.0.0.0 rlmvrscevn.duckdns.org
+0.0.0.0 rlmxouhrwddub.website
 0.0.0.0 rlnads.net
 0.0.0.0 rlnd.duckdns.org
 0.0.0.0 rlnqgnjksx.duckdns.org
@@ -480630,7 +481057,10 @@
 0.0.0.0 roblescaudalio.store
 0.0.0.0 roblevalorio.store
 0.0.0.0 robllamler.duckdns.org
+0.0.0.0 roblocl.pro
+0.0.0.0 roblots.xyz
 0.0.0.0 roblox-com.com
+0.0.0.0 roblox-kit.com
 0.0.0.0 roblox-play.ru
 0.0.0.0 roblox-ru.com
 0.0.0.0 roblox.com.am
@@ -480657,9 +481087,12 @@
 0.0.0.0 robloxlabs.com
 0.0.0.0 robloxlvl8hack.duckdns.org
 0.0.0.0 robloxman.duckdns.org
+0.0.0.0 robloxmulti.com
+0.0.0.0 robloxmulti.pro
 0.0.0.0 robloxr.com.es
 0.0.0.0 robloxrobux.top
 0.0.0.0 robloxsupport.com
+0.0.0.0 robloxteammate.com
 0.0.0.0 robloxviet.vn
 0.0.0.0 robloxworld.net
 0.0.0.0 robloxzinho666.duckdns.org
@@ -480908,6 +481341,7 @@
 0.0.0.0 rodasel.duckdns.org
 0.0.0.0 roddatopic.qpon
 0.0.0.0 roddingchittak.cfd
+0.0.0.0 rodeep.io
 0.0.0.0 rodeforehead.com
 0.0.0.0 rodegeb.duckdns.org
 0.0.0.0 rodeinfamous.com
@@ -481181,6 +481615,7 @@
 0.0.0.0 roletarus.duckdns.org
 0.0.0.0 roletaryk.info
 0.0.0.0 rolex-watcha.com
+0.0.0.0 rolex86032.com
 0.0.0.0 rolexx.duckdns.org
 0.0.0.0 rolexxxx.duckdns.org
 0.0.0.0 rolexzzentrale.info
@@ -481388,6 +481823,7 @@
 0.0.0.0 romtel01.webtrekk.net
 0.0.0.0 romtg.bbvibe.co
 0.0.0.0 romualdamc.duckdns.org
+0.0.0.0 romulti.at
 0.0.0.0 romview.atdmt.com.915.9004.302br.net
 0.0.0.0 romwdc1mv.com
 0.0.0.0 romwe.com
@@ -481707,6 +482143,7 @@
 0.0.0.0 rosettastoneresearch.az1.qualtrics.com
 0.0.0.0 rosettybastarddioxids.cfd
 0.0.0.0 rosewindic.store
+0.0.0.0 roshade.co
 0.0.0.0 roshanavar.com
 0.0.0.0 roshanhass.duckdns.org
 0.0.0.0 roshchyn.com
@@ -481799,6 +482236,7 @@
 0.0.0.0 rotate1t.com
 0.0.0.0 rotate4all.com
 0.0.0.0 rotate5url.com
+0.0.0.0 rotatedseismdibatag.cfd
 0.0.0.0 rotateexhaust.com
 0.0.0.0 rotateme.ru
 0.0.0.0 rotating-brilliant.pro
@@ -482675,6 +483113,7 @@
 0.0.0.0 rprgsptwx.com
 0.0.0.0 rprig.cedarpoint.com
 0.0.0.0 rprinc6etodn9kunjiv.com
+0.0.0.0 rprnakthxkxig.site
 0.0.0.0 rproot.work
 0.0.0.0 rproxy.bh-kfo.duckdns.org
 0.0.0.0 rprpphnyczvva.site
@@ -483101,6 +483540,7 @@
 0.0.0.0 rrwnt.voluumtrk.com
 0.0.0.0 rrxgzzjwqn.duckdns.org
 0.0.0.0 rrxjxbgmbv.duckdns.org
+0.0.0.0 rrxkyswvpxxwz.site
 0.0.0.0 rrxldl.bol.de
 0.0.0.0 rrxlynihw.com
 0.0.0.0 rrxqryhjgsmcf.space
@@ -486277,6 +486717,7 @@
 0.0.0.0 rusticprice.com
 0.0.0.0 rusticrock.duckdns.org
 0.0.0.0 rusticswollenbelonged.com
+0.0.0.0 rustingmajassubtask.cfd
 0.0.0.0 rustiz.ru
 0.0.0.0 rustizer.com
 0.0.0.0 rustlenear.com
@@ -486511,6 +486952,7 @@
 0.0.0.0 rvest.oauth.cs7777.vk.com
 0.0.0.0 rvetreyu.net
 0.0.0.0 rvewffaozx.com
+0.0.0.0 rvfbbncmdjmkd.online
 0.0.0.0 rvffpkqpkfqfl.online
 0.0.0.0 rvfjbxzxaookgp.com
 0.0.0.0 rvfmqsiyevgao.com
@@ -486733,6 +487175,7 @@
 0.0.0.0 rwhyrlb8r2.com
 0.0.0.0 rwiflbdobd.duckdns.org
 0.0.0.0 rwilwcovop.icu
+0.0.0.0 rwipoobfobwun.site
 0.0.0.0 rwjbdrzrqgsrf.space
 0.0.0.0 rwjbhinstitute.qualtrics.com
 0.0.0.0 rwjdxczgih.duckdns.org
@@ -486832,6 +487275,7 @@
 0.0.0.0 rwtj.duckdns.org
 0.0.0.0 rwtnfenibl.duckdns.org
 0.0.0.0 rwtraqur.com
+0.0.0.0 rwtsdjiik.com
 0.0.0.0 rwttew.duckdns.org
 0.0.0.0 rwtvvdspsbll.com
 0.0.0.0 rwtvyyzfzy.duckdns.org
@@ -487399,6 +487843,7 @@
 0.0.0.0 rzr.tractionize.com
 0.0.0.0 rzrcalvmis.duckdns.org
 0.0.0.0 rzrhpduwthrxl.space
+0.0.0.0 rzrnfdupmhxqz.website
 0.0.0.0 rzrnpx.icu
 0.0.0.0 rzrqwiucik.duckdns.org
 0.0.0.0 rzsbywprlo.duckdns.org
@@ -490438,6 +490883,7 @@
 0.0.0.0 sachikru8.com
 0.0.0.0 sachsenbahner.duckdns.org
 0.0.0.0 sachsenlotto.de
+0.0.0.0 saciandupes.com
 0.0.0.0 sacilowski.duckdns.org
 0.0.0.0 sackedphil.com
 0.0.0.0 sackplaying.com
@@ -492112,6 +492558,7 @@
 0.0.0.0 sandhowl.com
 0.0.0.0 sandi74.duckdns.org
 0.0.0.0 sandiacasino.com
+0.0.0.0 sandiegomobiletire.com
 0.0.0.0 sandiegoparatodos.duckdns.org
 0.0.0.0 sandierswots.cyou
 0.0.0.0 sandinsect.com
@@ -492344,6 +492791,7 @@
 0.0.0.0 santabarbarabeachfestival.com
 0.0.0.0 santacecilia.duckdns.org
 0.0.0.0 santaclaes.duckdns.org
+0.0.0.0 santaclaracountyproperties.com
 0.0.0.0 santacolomaha.duckdns.org
 0.0.0.0 santacruz17.duckdns.org
 0.0.0.0 santacruzsentinel.112.2o7.net
@@ -493151,6 +493599,7 @@
 0.0.0.0 sayhello.popunder.ru
 0.0.0.0 sayherbal.com
 0.0.0.0 sayingcoxy.com
+0.0.0.0 sayinghaidanbios.cyou
 0.0.0.0 sayingsleecheszaffree.cfd
 0.0.0.0 sayinnovation.com
 0.0.0.0 sayjaymayhay.duckdns.org
@@ -493162,6 +493611,7 @@
 0.0.0.0 saymedia.t.domdex.com
 0.0.0.0 saymigren.net
 0.0.0.0 saynaystraths.shop
+0.0.0.0 sayosay.cc
 0.0.0.0 saypan.in
 0.0.0.0 saypatata.duckdns.org
 0.0.0.0 sayprickbaseball.com
@@ -493409,6 +493859,7 @@
 0.0.0.0 sbnwjf.marymaxim.ca
 0.0.0.0 sbobet-info.com
 0.0.0.0 sbobisgatt.store
+0.0.0.0 sbocncioyllgz.online
 0.0.0.0 sbodapati.duckdns.org
 0.0.0.0 sboehtuuoyggh.space
 0.0.0.0 sboilqeteu.duckdns.org
@@ -494923,6 +495374,7 @@
 0.0.0.0 scrigno.duckdns.org
 0.0.0.0 scrimsbruiser.cfd
 0.0.0.0 scrimshinoid.com
+0.0.0.0 scrinecavate.com
 0.0.0.0 scripasok.com
 0.0.0.0 scripps.client.janrain.com
 0.0.0.0 scripps.demdex.net
@@ -496679,6 +497131,7 @@
 0.0.0.0 seashoresociety.com
 0.0.0.0 seashoretrack.com
 0.0.0.0 seasickeranist.com
+0.0.0.0 seasideramekinbudded.cfd
 0.0.0.0 seasideunevenbowl.com
 0.0.0.0 seaskydvd.com
 0.0.0.0 seaskypro.com
@@ -496979,6 +497432,7 @@
 0.0.0.0 secorlogin.duckdns.org
 0.0.0.0 secoupon.com
 0.0.0.0 secourscutch.com
+0.0.0.0 secpiqrprt.com
 0.0.0.0 secprf.com
 0.0.0.0 secproj.duckdns.org
 0.0.0.0 secr-2rblcu.duckdns.org
@@ -498664,6 +499118,7 @@
 0.0.0.0 securetalk.cwsurf.de
 0.0.0.0 securetarget.nedbank.co.za
 0.0.0.0 securetcachmin001.duckdns.org
+0.0.0.0 securetechnologies.ae
 0.0.0.0 securetenilstats.turner.com
 0.0.0.0 securetfdiverify.duckdns.org
 0.0.0.0 securetiktiktok.duckdns.org
@@ -498912,6 +499367,7 @@
 0.0.0.0 seedcrackerx.com
 0.0.0.0 seeder.igetget.com
 0.0.0.0 seederssamek.qpon
+0.0.0.0 seedierpotoroo.cfd
 0.0.0.0 seedilyspottle.com
 0.0.0.0 seeding-alliance.de
 0.0.0.0 seedingsllobt.download
@@ -505611,6 +506067,7 @@
 0.0.0.0 servidorcaptacao.querubimst.com.br
 0.0.0.0 servidorcarlos.duckdns.org
 0.0.0.0 servidorcheat.duckdns.org
+0.0.0.0 servidordeatualizacao.digital
 0.0.0.0 servidordns.medaigual.duckdns.org
 0.0.0.0 servidordomotica.duckdns.org
 0.0.0.0 servidorecg.editoracentralgospel.com
@@ -513428,6 +513885,7 @@
 0.0.0.0 sigma97.rtb.appier.net
 0.0.0.0 sigma99.rtb.appier.net
 0.0.0.0 sigmaad.com
+0.0.0.0 sigmaclient.org
 0.0.0.0 sigmagalcha.top
 0.0.0.0 sigmago.net
 0.0.0.0 sigmob.cn
@@ -516400,6 +516858,7 @@
 0.0.0.0 skybeam59.duckdns.org
 0.0.0.0 skybet.com
 0.0.0.0 skybingo.com
+0.0.0.0 skybingo.io
 0.0.0.0 skyblock-addons.com
 0.0.0.0 skyblueboutique.com
 0.0.0.0 skybluetimes.co.uk
@@ -517245,6 +517704,7 @@
 0.0.0.0 sllc.duckdns.org
 0.0.0.0 sllewoh.duckdns.org
 0.0.0.0 sllggkkvdj.duckdns.org
+0.0.0.0 sllkctrvtwohd.online
 0.0.0.0 slloidjg.com
 0.0.0.0 sllqlohjenqyg.site
 0.0.0.0 sllsbgjfamxckn.com
@@ -517345,6 +517805,7 @@
 0.0.0.0 slotoro.bet
 0.0.0.0 slotozilla.info
 0.0.0.0 slotpark.optimove.net
+0.0.0.0 slotplanetcasino.net
 0.0.0.0 slotplaza.pl
 0.0.0.0 slotraspa.site
 0.0.0.0 slotrush1.com
@@ -517368,6 +517829,7 @@
 0.0.0.0 slottywaycasino.pl
 0.0.0.0 slotvcasinovip.online
 0.0.0.0 slotwireless.duckdns.org
+0.0.0.0 slotwolfcasino.net
 0.0.0.0 slotzocasino.com
 0.0.0.0 slouaidugu.duckdns.org
 0.0.0.0 sloughybucayo.com
@@ -524181,6 +524643,7 @@
 0.0.0.0 snailsengine.com
 0.0.0.0 snailteasesimulator.com
 0.0.0.0 snailthreatenedinvited.com
+0.0.0.0 snaily.top
 0.0.0.0 snaithnebalia.com
 0.0.0.0 snajebrxiyiih.website
 0.0.0.0 snake263.duckdns.org
@@ -524747,6 +525210,7 @@
 0.0.0.0 snuea.coopsleepgoods.com
 0.0.0.0 snuff-brownsprintcountry.com
 0.0.0.0 snuffarguments.com
+0.0.0.0 snuffedfinesse.com
 0.0.0.0 snuffylampong.qpon
 0.0.0.0 snufkin.duckdns.org
 0.0.0.0 snuggerbitypichitched.cfd
@@ -527688,6 +528152,7 @@
 0.0.0.0 soxg.xyz
 0.0.0.0 soxhyxhugzwez.website
 0.0.0.0 soxivuphy.com
+0.0.0.0 soxixygouwxup.space
 0.0.0.0 soxkzyaqaz.duckdns.org
 0.0.0.0 soxnhocmadklc.site
 0.0.0.0 soxnwz.lg.com
@@ -529113,6 +529578,7 @@
 0.0.0.0 spinexclusive.duckdns.org
 0.0.0.0 spinexpo.cn
 0.0.0.0 spinfestcasino-de.com
+0.0.0.0 spinfevercasino.io
 0.0.0.0 spinff-20222.duckdns.org
 0.0.0.0 spinff-garena2021real.duckdns.org
 0.0.0.0 spinffhoki.duckdns.org
@@ -529205,6 +529671,7 @@
 0.0.0.0 spinsfeefire202.duckdns.org
 0.0.0.0 spinspandacasino.nl
 0.0.0.0 spinsterbidding.com
+0.0.0.0 spinsycasino777.com
 0.0.0.0 spintech.rutem.com.pls.fr.sts.detmer.duckdns.org
 0.0.0.0 spinthewheel.app
 0.0.0.0 spinthewheel.io
@@ -529222,6 +529689,7 @@
 0.0.0.0 spinyla.ru
 0.0.0.0 spinyrush.casino
 0.0.0.0 spinz.de
+0.0.0.0 spinzwincasino.net
 0.0.0.0 spippangol.store
 0.0.0.0 spir.hit.gemius.pl
 0.0.0.0 spirab.com
@@ -529409,6 +529877,7 @@
 0.0.0.0 splinky.com
 0.0.0.0 splintoutsize.qpon
 0.0.0.0 split.io
+0.0.0.0 splitacescasino.io
 0.0.0.0 splitbee.io
 0.0.0.0 splitcursednagging.com
 0.0.0.0 splitecrocky.cfd
@@ -529872,6 +530341,7 @@
 0.0.0.0 spotify.sp.backtrace.io
 0.0.0.0 spotify.whyvas.duckdns.org
 0.0.0.0 spotifyforbrands.com
+0.0.0.0 spotifypremium.in
 0.0.0.0 spotifypremiumz.net
 0.0.0.0 spotifyprimiumapk.com
 0.0.0.0 spotifysonic.com
@@ -530142,6 +530612,7 @@
 0.0.0.0 spruce-haus.duckdns.org
 0.0.0.0 sprucecu.bc.ca.102.112.2o7.net
 0.0.0.0 sprucedvanessa.qpon
+0.0.0.0 spruceplant.biz
 0.0.0.0 spruchreif.de.intellitxt.com
 0.0.0.0 spruegibbles.com
 0.0.0.0 sprung.go2cloud.org
@@ -530675,6 +531146,7 @@
 0.0.0.0 squishel.com
 0.0.0.0 squishybears.com
 0.0.0.0 squishykiosk.com
+0.0.0.0 squitechardsirones.cfd
 0.0.0.0 squozelewing.com
 0.0.0.0 squpqyfxbz.duckdns.org
 0.0.0.0 squpxinvar.duckdns.org
@@ -536002,6 +536474,7 @@
 0.0.0.0 ssafzpcia.com
 0.0.0.0 ssagg.vitrea.com.ar
 0.0.0.0 ssagovgov.com
+0.0.0.0 ssajghqvljejv.site
 0.0.0.0 ssallqcu.bid
 0.0.0.0 ssamhome163.duckdns.org
 0.0.0.0 ssanders0ha.duckdns.org
@@ -559380,6 +559853,7 @@
 0.0.0.0 support-encontrar2yx.us
 0.0.0.0 support-es.com
 0.0.0.0 support-fraudsigon.duckdns.org
+0.0.0.0 support-google.help
 0.0.0.0 support-help-all.duckdns.org
 0.0.0.0 support-ip.com
 0.0.0.0 support-location.co
@@ -559803,6 +560277,7 @@
 0.0.0.0 survey-intraxinc-com.surveygizmo.com
 0.0.0.0 survey-naturallyslim-com.surveygizmo.com
 0.0.0.0 survey-poll.com
+0.0.0.0 survey-ppl-acces.com
 0.0.0.0 survey-ppl-log.com
 0.0.0.0 survey-qhms-com.surveygizmo.com
 0.0.0.0 survey-rnonkey.com
@@ -560861,6 +561336,7 @@
 0.0.0.0 swamitbsp.qpon
 0.0.0.0 swampanthr.store
 0.0.0.0 swamperneral.qpon
+0.0.0.0 swampfile.cfd
 0.0.0.0 swampgillspersonnel.com
 0.0.0.0 swampland.duckdns.org
 0.0.0.0 swamplots.com
@@ -560963,6 +561439,7 @@
 0.0.0.0 swatskarvar.qpon
 0.0.0.0 swattedshalier.rest
 0.0.0.0 swatterreheap.qpon
+0.0.0.0 swatting.wiki
 0.0.0.0 swaven.com
 0.0.0.0 swavoo.top
 0.0.0.0 swaw.cn
@@ -561572,6 +562049,7 @@
 0.0.0.0 swtest.ru
 0.0.0.0 swtkes.com
 0.0.0.0 swtubbksgvg.com
+0.0.0.0 swtvfdcbzjvae.site
 0.0.0.0 swtwtbiwbjvq.com
 0.0.0.0 swuekosmlv.duckdns.org
 0.0.0.0 swumteshqlocw.online
@@ -562387,6 +562865,7 @@
 0.0.0.0 syncdownloading.com
 0.0.0.0 syncedvision.com
 0.0.0.0 syncf.tubemogul.com
+0.0.0.0 syncfilenode.com
 0.0.0.0 synchatvd1956.stamf.duckdns.org
 0.0.0.0 synchfurlers.qpon
 0.0.0.0 synchrobit.io
@@ -563148,6 +563627,7 @@
 0.0.0.0 szxjygbabily.com
 0.0.0.0 szxkkefabenx.bid
 0.0.0.0 szxnruaeuig.com
+0.0.0.0 szxnzntbkdds.com
 0.0.0.0 szybcyiwscielki7.wordpress.com
 0.0.0.0 szybkadroga.info
 0.0.0.0 szybkapozyczkateraz.pl
@@ -563159,6 +563639,7 @@
 0.0.0.0 szydwxbvvu.duckdns.org
 0.0.0.0 szyebwpque.duckdns.org
 0.0.0.0 szyejlnlvnmy.com
+0.0.0.0 szylpgcsrmqdr.space
 0.0.0.0 szymmar.duckdns.org
 0.0.0.0 szynlslqxerx.com
 0.0.0.0 szyqzqb.com
@@ -565081,6 +565562,7 @@
 0.0.0.0 tabwl.com
 0.0.0.0 tabykyrkby.duckdns.org
 0.0.0.0 tabzkcao24.one
+0.0.0.0 tabzrgwyyirmd.online
 0.0.0.0 tabzz.xyz
 0.0.0.0 tacastas.com
 0.0.0.0 tacchisexy.com
@@ -569517,6 +569999,7 @@
 0.0.0.0 team-kc.com
 0.0.0.0 team-ke.com
 0.0.0.0 team-lp.com
+0.0.0.0 team-lq.com
 0.0.0.0 team-lw.com
 0.0.0.0 team-oi.com
 0.0.0.0 team-pow.com
@@ -569596,6 +570079,7 @@
 0.0.0.0 teamrtb.net
 0.0.0.0 teamrubicon.ong
 0.0.0.0 teamry.homes
+0.0.0.0 teams-ef.com
 0.0.0.0 teams-iy.com
 0.0.0.0 teams-live.com
 0.0.0.0 teams-login.com
@@ -569638,6 +570122,7 @@
 0.0.0.0 teapotloquat.com
 0.0.0.0 teapotsh.duckdns.org
 0.0.0.0 teaqqe.homes
+0.0.0.0 teaqqr.homes
 0.0.0.0 tearbelt.com
 0.0.0.0 tearfulglass.com
 0.0.0.0 teargqehkh.duckdns.org
@@ -569792,6 +570277,7 @@
 0.0.0.0 techboy.vn
 0.0.0.0 techbytemedia.com
 0.0.0.0 techcasino.ca
+0.0.0.0 techcatch.cfd
 0.0.0.0 techcatcher.com
 0.0.0.0 techcenter.duckdns.org
 0.0.0.0 techcentrica.in
@@ -574216,6 +574702,7 @@
 0.0.0.0 therapybowls.com
 0.0.0.0 therapybrandsvtm.qualtrics.com
 0.0.0.0 therapycolor.com
+0.0.0.0 therapygeorgia.com
 0.0.0.0 therapyglasses.com
 0.0.0.0 therazor.duckdns.org
 0.0.0.0 therba.com
@@ -576194,6 +576681,7 @@
 0.0.0.0 tiller.co
 0.0.0.0 tiller.duckdns.org
 0.0.0.0 tillerhomeassistant.duckdns.org
+0.0.0.0 tillersdartosungrave.cfd
 0.0.0.0 tillersembulkkarma.qpon
 0.0.0.0 tillertag-a.akamaihd.net
 0.0.0.0 tillhome.duckdns.org
@@ -576864,6 +577352,7 @@
 0.0.0.0 titanads3.com
 0.0.0.0 titanads4.com
 0.0.0.0 titanads5.com
+0.0.0.0 titanbetcasino.org
 0.0.0.0 titancyberdesk.com
 0.0.0.0 titanembeds.com
 0.0.0.0 titangate-d.openx.net
@@ -577251,6 +577740,7 @@
 0.0.0.0 tjpze.moventashop.com
 0.0.0.0 tjpzulhghqai.com
 0.0.0.0 tjq79jjz.noirci.studio
+0.0.0.0 tjqskryhjibxj.site
 0.0.0.0 tjquz.flor.com
 0.0.0.0 tjqwbnhnazllz.online
 0.0.0.0 tjrctlrdlh.duckdns.org
@@ -577712,6 +578202,7 @@
 0.0.0.0 tknet.smardroid.com
 0.0.0.0 tkngeviglxsti.store
 0.0.0.0 tknjwonueowwc.online
+0.0.0.0 tknnawozqehad.online
 0.0.0.0 tknpuaxrsmlqu.space
 0.0.0.0 tknrtdwtiwsgv.com
 0.0.0.0 tkoatkkdwyky.com
@@ -580408,6 +580899,7 @@
 0.0.0.0 topup-gratis157.duckdns.org
 0.0.0.0 topup-gratis536.duckdns.org
 0.0.0.0 topup-gratiscodaff68.duckdns.org
+0.0.0.0 topup-mobiles.com
 0.0.0.0 topupaichantv.duckdns.org
 0.0.0.0 topupallgame6.duckdns.org
 0.0.0.0 topupbug-free.duckdns.org
@@ -581069,6 +581561,7 @@
 0.0.0.0 towardmould.com
 0.0.0.0 towardstelephone.com
 0.0.0.0 towarzyskizamosc.pl
+0.0.0.0 towaysdnn.com
 0.0.0.0 towedpuree.com
 0.0.0.0 toweleyewitnessrubbing.com
 0.0.0.0 towelraisincavity.com
@@ -581202,6 +581695,7 @@
 0.0.0.0 toyswooden.com
 0.0.0.0 toytakeover.com
 0.0.0.0 toythieves.com
+0.0.0.0 toythratch.click
 0.0.0.0 toytownbriefed.com
 0.0.0.0 toytownconges.cyou
 0.0.0.0 toz666.duckdns.org
@@ -581578,6 +582072,7 @@
 0.0.0.0 tpvprtdclnym.com
 0.0.0.0 tpvqrzryebtfhu.com
 0.0.0.0 tpvrgqgtsm.duckdns.org
+0.0.0.0 tpvrmpbkrxrz.com
 0.0.0.0 tpwawcyrvclf.com
 0.0.0.0 tpwcjxntnpm.com
 0.0.0.0 tpwumuxcasj.com
@@ -589724,6 +590219,7 @@
 0.0.0.0 trailhead.malt.org
 0.0.0.0 trailheadapp.com
 0.0.0.0 trailmossyhome.life
+0.0.0.0 trailpark.biz
 0.0.0.0 trailridge.duckdns.org
 0.0.0.0 trailsidenet.duckdns.org
 0.0.0.0 trailwind.biz
@@ -590360,6 +590856,7 @@
 0.0.0.0 travelhotel59.ru
 0.0.0.0 travelhub.com.sg
 0.0.0.0 travelight.online
+0.0.0.0 traveling76.com
 0.0.0.0 travelingturtleharmonious.com
 0.0.0.0 traveliocity.com
 0.0.0.0 travellingcrushslit.com
@@ -593065,6 +593562,7 @@
 0.0.0.0 truceforeign.com
 0.0.0.0 truceforensicswaterfall.com
 0.0.0.0 trucemainlandindexes.com
+0.0.0.0 trucesgabbers.cfd
 0.0.0.0 trucestaff.com
 0.0.0.0 trucha.duckdns.org
 0.0.0.0 trucjp.duckdns.org
@@ -594103,6 +594601,7 @@
 0.0.0.0 trybrick.com
 0.0.0.0 trybulgingcoefficient.com
 0.0.0.0 tryce.com
+0.0.0.0 tryclix.com
 0.0.0.0 trycoding.com
 0.0.0.0 trycourier.com
 0.0.0.0 trycrashsafer-ss.breeker.com
@@ -596465,6 +596964,7 @@
 0.0.0.0 tvrqlfdtfxtsh.space
 0.0.0.0 tvrzsfb.cfd
 0.0.0.0 tvrzsfd.cfd
+0.0.0.0 tvsagvzrifspl.online
 0.0.0.0 tvsbb.representclo.com
 0.0.0.0 tvscipixel.com
 0.0.0.0 tvsekvkvjb.duckdns.org
@@ -598956,6 +599456,7 @@
 0.0.0.0 ubvjejcuqi.duckdns.org
 0.0.0.0 ubvscbxtal.com
 0.0.0.0 ubvsjh.pointtown.com
+0.0.0.0 ubvtaxvxuzskq.space
 0.0.0.0 ubvvvcsaxytns.site
 0.0.0.0 ubvyjgbdiq.com
 0.0.0.0 ubwzawpqlsk.com
@@ -599496,6 +599997,7 @@
 0.0.0.0 udm.ri9.scorecardresearch.com
 0.0.0.0 udm.ria.scorecardresearch.com
 0.0.0.0 udm.scorecardresearch.com
+0.0.0.0 udmdxcdfpbztl.website
 0.0.0.0 udmercy.co1.qualtrics.com
 0.0.0.0 udmixzbnlymp.com
 0.0.0.0 udmlkmzjkob.co
@@ -600594,6 +601096,7 @@
 0.0.0.0 uirgcnwllx.duckdns.org
 0.0.0.0 uirinamarfik.com
 0.0.0.0 uirjvrebipgfu.site
+0.0.0.0 uirkxbjyu.com
 0.0.0.0 uisa.radargaymen.com
 0.0.0.0 uiscrqbnbpgbz.space
 0.0.0.0 uisdjvwytl.com
@@ -600983,6 +601486,7 @@
 0.0.0.0 uketbrlm.com
 0.0.0.0 ukfareputfea.xyz
 0.0.0.0 ukffjaqtxhor.com
+0.0.0.0 ukfgpjnajshbr.site
 0.0.0.0 ukfitness.org
 0.0.0.0 ukfpibeyfjwhp.xyz
 0.0.0.0 ukfsixrlqu.duckdns.org
@@ -601713,6 +602217,7 @@
 0.0.0.0 umexalim.com
 0.0.0.0 umfcnxitai.duckdns.org
 0.0.0.0 umfdfrtiww.duckdns.org
+0.0.0.0 umffffytnpnji.website
 0.0.0.0 umffsefd.bid
 0.0.0.0 umfif1al-android.mobile-sdk-api.intercom.io
 0.0.0.0 umfigkonvy.duckdns.org
@@ -601729,6 +602234,7 @@
 0.0.0.0 umgpjdlllhl.ru
 0.0.0.0 umgqpeyltjcea.com
 0.0.0.0 umguf.samialert.com
+0.0.0.0 umgvisstqwszw.website
 0.0.0.0 umgzvlbrqzyeq.online
 0.0.0.0 umhb.co1.qualtrics.com
 0.0.0.0 umhfftghpj.com
@@ -601767,6 +602273,7 @@
 0.0.0.0 umicore.qualtrics.com
 0.0.0.0 umidqysrw.com
 0.0.0.0 umiemfxezu.duckdns.org
+0.0.0.0 umimouzxshetf.website
 0.0.0.0 umini.shujupie.com
 0.0.0.0 umirtkdzoa.duckdns.org
 0.0.0.0 umisrvofhmysc.site
@@ -601824,6 +602331,7 @@
 0.0.0.0 umowmy-sie-teraz.pl
 0.0.0.0 umowszlztw.com
 0.0.0.0 umoxctoowr.duckdns.org
+0.0.0.0 ump3hr3k2myr5i8on4n7ixbrx6rn25li2u.cfd
 0.0.0.0 umpackpc.ucweb.com
 0.0.0.0 umphek.com
 0.0.0.0 umpirebilos.shop
@@ -602598,6 +603106,7 @@
 0.0.0.0 unhorseaa.com
 0.0.0.0 unhoundourtor.com
 0.0.0.0 unhurtdittay.click
+0.0.0.0 unhusksveinous.com
 0.0.0.0 unhwav.com
 0.0.0.0 uni-elster.com
 0.0.0.0 uni-littoral.fr
@@ -602950,6 +603459,7 @@
 0.0.0.0 uniquebranch.com
 0.0.0.0 uniquecaptcha.com
 0.0.0.0 uniquecasino.com
+0.0.0.0 uniquecasinowin.net
 0.0.0.0 uniquefish.pro
 0.0.0.0 uniquehairyploy.com
 0.0.0.0 uniqueleads.com
@@ -603155,6 +603665,7 @@
 0.0.0.0 unkhassio.duckdns.org
 0.0.0.0 unkindpendulum.com
 0.0.0.0 unkindvanilla.com
+0.0.0.0 unkissquohogs.com
 0.0.0.0 unkistoutput.qpon
 0.0.0.0 unknitting.com
 0.0.0.0 unknowjbireestagm.duckdns.org
@@ -603332,6 +603843,7 @@
 0.0.0.0 unms.pistonbroke.duckdns.org
 0.0.0.0 unms.wanpen.duckdns.org
 0.0.0.0 unmstenkara.duckdns.org
+0.0.0.0 unnaivelaces.com
 0.0.0.0 unnajd.com
 0.0.0.0 unnamed882002.duckdns.org
 0.0.0.0 unnatural-bitter.com
@@ -603368,6 +603880,7 @@
 0.0.0.0 unobeseownness.cfd
 0.0.0.0 unoblotto.net
 0.0.0.0 unobsstase.store
+0.0.0.0 unobwhijcfzyb.website
 0.0.0.0 unodepurreic.rest
 0.0.0.0 unodieuxconnard.fr
 0.0.0.0 unoeilsurcookie.duckdns.org
@@ -603810,6 +604323,7 @@
 0.0.0.0 unultrareenter.com
 0.0.0.0 unumbonum.com
 0.0.0.0 unundguada.store
+0.0.0.0 unungunvoe.rest
 0.0.0.0 unuqq49vqhwrvjxx9.cfd
 0.0.0.0 unurbs.com
 0.0.0.0 unurnalgedo.click
@@ -605495,6 +606009,7 @@
 0.0.0.0 urosario.net
 0.0.0.0 urosomeentrec.qpon
 0.0.0.0 urosomerevived.cyou
+0.0.0.0 urosomesmilax.click
 0.0.0.0 urotenukna.xyz
 0.0.0.0 urovat-badon.com
 0.0.0.0 uroxinhababepiscia.cfd
@@ -606617,6 +607132,7 @@
 0.0.0.0 usph6n.duckdns.org
 0.0.0.0 uspiix.com
 0.0.0.0 uspokercasinoparties.com
+0.0.0.0 uspostaldirect.com
 0.0.0.0 uspostly.info
 0.0.0.0 uspp.biz
 0.0.0.0 usproxy.randi.adswizz.com
@@ -607666,6 +608182,7 @@
 0.0.0.0 utresweta3.duckdns.org
 0.0.0.0 utrfixbusce.com
 0.0.0.0 utriculcagefulblabber.cfd
+0.0.0.0 utriculsalsolaratbag.cfd
 0.0.0.0 utrionebswxgvhh.com
 0.0.0.0 utritional.duckdns.org
 0.0.0.0 utrocaadrboym.space
@@ -609222,6 +609739,7 @@
 0.0.0.0 v8engine.pinsightmedia.com
 0.0.0.0 v8files-cf.pinsightmedia.com
 0.0.0.0 v8fjvv9o3.com
+0.0.0.0 v8g2tfgntjwwn5hmtwb5y16.cfd
 0.0.0.0 v8j1rkai1.com
 0.0.0.0 v8pghbtndgafyypmhjjnkjgrwlzmp1508690011.nuid.imrworldwide.com
 0.0.0.0 v8push.pinsightmedia.com
@@ -610186,6 +610704,7 @@
 0.0.0.0 vaqkvpbtia.com
 0.0.0.0 vaqnkbpemt.duckdns.org
 0.0.0.0 vaqnvmallb.duckdns.org
+0.0.0.0 vaquerogarvey.rest
 0.0.0.0 vaqvpxrodhcoj.online
 0.0.0.0 vaqykqyjozvoz.top
 0.0.0.0 vaqykqyvvazbz.top
@@ -611476,6 +611995,7 @@
 0.0.0.0 vcp-st-rafael.de
 0.0.0.0 vcpawsbq.net
 0.0.0.0 vcplcahjboitn.website
+0.0.0.0 vcppfypvjjowy.site
 0.0.0.0 vcpsvblj.com
 0.0.0.0 vcpxqngfyulqg.website
 0.0.0.0 vcqhnfbesg.duckdns.org
@@ -612481,6 +613001,7 @@
 0.0.0.0 veralis-clients-mutuelles.com
 0.0.0.0 verandahcrease.com
 0.0.0.0 verandahgrantimpetus.com
+0.0.0.0 verandaictericautoma.cyou
 0.0.0.0 verandy.duckdns.org
 0.0.0.0 veranepartenoire.com
 0.0.0.0 veranepatrissure.com
@@ -613229,6 +613750,7 @@
 0.0.0.0 veycychalcewjxf.xyz
 0.0.0.0 veydexoodnewsocala-kidzone.staging.dnsovh.duckdns.org
 0.0.0.0 veyextzvyp.duckdns.org
+0.0.0.0 veygrecmbugnz.online
 0.0.0.0 veymqlpxnqbih.website
 0.0.0.0 veypur.com
 0.0.0.0 veyra-ai-nl.com
@@ -613478,6 +614000,7 @@
 0.0.0.0 vg247-uk.vg247.com
 0.0.0.0 vg3z87oecg.com
 0.0.0.0 vg4u8rvq65t6.com
+0.0.0.0 vg5sgxv.lol
 0.0.0.0 vg74gi6mea.com
 0.0.0.0 vg99.co
 0.0.0.0 vgagjmjlly.duckdns.org
@@ -619027,6 +619550,7 @@
 0.0.0.0 vifamjfnfb.duckdns.org
 0.0.0.0 vifeceuvft.duckdns.org
 0.0.0.0 vifi.duckdns.org
+0.0.0.0 vifnhgjcdfepj.website
 0.0.0.0 vifog.com
 0.0.0.0 viftapacmoothi.com
 0.0.0.0 vifyvjflef.duckdns.org
@@ -619478,6 +620002,7 @@
 0.0.0.0 vingroupventures.shop
 0.0.0.0 vingtunascitestroolie.cyou
 0.0.0.0 vinhomesthanglong.asia
+0.0.0.0 vinhuktflbhtz.online
 0.0.0.0 vinicii.duckdns.org
 0.0.0.0 vinideal-sale.pro
 0.0.0.0 viniertrover.cyou
@@ -621778,6 +622303,7 @@
 0.0.0.0 vix66.duckdns.org
 0.0.0.0 vixdunibxe.duckdns.org
 0.0.0.0 vixen.boxostuff.duckdns.org
+0.0.0.0 vixenlychikee.click
 0.0.0.0 vixentrance.com
 0.0.0.0 vixentycckwtz.buzz
 0.0.0.0 vixgjdhfmz.duckdns.org
@@ -622573,6 +623099,7 @@
 0.0.0.0 vmmmye.defender-usa.com
 0.0.0.0 vmmphpamtigpbi.com
 0.0.0.0 vmmpxl.com
+0.0.0.0 vmmqwkwhbrkhb.space
 0.0.0.0 vmn.net
 0.0.0.0 vmn05pnuh.com
 0.0.0.0 vmnaparmpw.duckdns.org
@@ -622643,6 +623170,7 @@
 0.0.0.0 vmtbuzouvf.duckdns.org
 0.0.0.0 vmtg.iesve.com
 0.0.0.0 vmtjybwfb.com
+0.0.0.0 vmtkqtpjuitbv.space
 0.0.0.0 vmtp.boxrstore.com
 0.0.0.0 vmtrk.com
 0.0.0.0 vmtrypsvjakyl.space
@@ -624088,12 +624616,14 @@
 0.0.0.0 vpiisascxl.duckdns.org
 0.0.0.0 vpijrfneen.duckdns.org
 0.0.0.0 vpike.lockandmortice.com
+0.0.0.0 vpilwxirssxod.site
 0.0.0.0 vpipi.com
 0.0.0.0 vpitsxgwyj.duckdns.org
 0.0.0.0 vpivyf.meshki.com.au
 0.0.0.0 vpixel.adgrx.com
 0.0.0.0 vpjaqzbf.com
 0.0.0.0 vpjontna.com
+0.0.0.0 vpjptjsvtlpuf.site
 0.0.0.0 vpjtwxpnlrjqt.online
 0.0.0.0 vpjzefvydxeuz.site
 0.0.0.0 vpk.verpackungskoenig.de
@@ -624356,6 +624886,7 @@
 0.0.0.0 vpsmaster.duckdns.org
 0.0.0.0 vpsmy.duckdns.org
 0.0.0.0 vpsotshujdguwijdiyzyacgwuxgnlucgsrhhhglezlkrpmdfiy.com
+0.0.0.0 vpspay.net
 0.0.0.0 vpsph.meangreensports.com
 0.0.0.0 vpspotifyo.top
 0.0.0.0 vpspurcrci.duckdns.org
@@ -624551,6 +625082,7 @@
 0.0.0.0 vqvuid.kobetsu.co.jp
 0.0.0.0 vqwhgjiqpg.duckdns.org
 0.0.0.0 vqwpdjocch.duckdns.org
+0.0.0.0 vqwqhqtrkcsnu.website
 0.0.0.0 vqwqqiyfyz.duckdns.org
 0.0.0.0 vqwvlp.onlinekoupelny.cz
 0.0.0.0 vqxdpcwnxyc.com
@@ -625428,6 +625960,7 @@
 0.0.0.0 vtbsaqvnek.duckdns.org
 0.0.0.0 vtbtwpoziolcq.online
 0.0.0.0 vtbxgipcoyucp.website
+0.0.0.0 vtbxletqfdzso.site
 0.0.0.0 vtbyvtmabpclx.com
 0.0.0.0 vtc3rlbjj.com
 0.0.0.0 vtcbanking6868.weebly.com
@@ -625576,6 +626109,7 @@
 0.0.0.0 vtsfffeddq.duckdns.org
 0.0.0.0 vtsgs.citybonfires.com
 0.0.0.0 vtsinc.mktossl.com
+0.0.0.0 vtsjebdiuvaiq.online
 0.0.0.0 vtsjellyfin.duckdns.org
 0.0.0.0 vtskinv.sbs
 0.0.0.0 vtsnextcloud.duckdns.org
@@ -625969,6 +626503,7 @@
 0.0.0.0 vupluszero4k.duckdns.org
 0.0.0.0 vupluszero4k2021.duckdns.org
 0.0.0.0 vuprbdyekt.duckdns.org
+0.0.0.0 vuptarazma.in
 0.0.0.0 vupulse-api-production.s3.amazonaws.com
 0.0.0.0 vupulse.com
 0.0.0.0 vupyepafn.com
@@ -626728,6 +627263,7 @@
 0.0.0.0 vyplzy.job-medley.com
 0.0.0.0 vypmgvwjvgztv.space
 0.0.0.0 vyprtsgdya.duckdns.org
+0.0.0.0 vyprvbloohmbdm.com
 0.0.0.0 vypusk.kz
 0.0.0.0 vypzcbraecdrv.bid
 0.0.0.0 vyq5segjv.com
@@ -628224,6 +628760,7 @@
 0.0.0.0 wamblespercha.cfd
 0.0.0.0 wamboin23.duckdns.org
 0.0.0.0 wamcash.com
+0.0.0.0 wame-cs.cyou
 0.0.0.0 wame-grup.duckdns.org
 0.0.0.0 wamefullimbecklunata.cfd
 0.0.0.0 wamegrub18dewasa2021com.duckdns.org
@@ -628547,6 +629084,7 @@
 0.0.0.0 warm-product.pro
 0.0.0.0 warmafterthought.com
 0.0.0.0 warmanha.duckdns.org
+0.0.0.0 warmbird.mobi
 0.0.0.0 warmbreezecloud.com
 0.0.0.0 warmcloudpath.com
 0.0.0.0 warmcoffeetime.top
@@ -628833,6 +629371,7 @@
 0.0.0.0 watapesfarcial.rest
 0.0.0.0 watawolith.lovable.app
 0.0.0.0 wataxpf.com
+0.0.0.0 watc.top
 0.0.0.0 watch-apple.ph
 0.0.0.0 watch-netfiix.com
 0.0.0.0 watch-now.club
@@ -629341,6 +629880,7 @@
 0.0.0.0 wbaolixcouqle.website
 0.0.0.0 wbapp.mobile.sina.cn
 0.0.0.0 wbaresearch.qualtrics.com
+0.0.0.0 wbaunhsnkilbq.site
 0.0.0.0 wbbanner.mrn-news.de
 0.0.0.0 wbbmubevftcy.com
 0.0.0.0 wbbooupkjgwox.site
@@ -629731,6 +630271,7 @@
 0.0.0.0 wcynsxhhpu.duckdns.org
 0.0.0.0 wcyqoiyohhav.com
 0.0.0.0 wcyrdtfpdaqbrq.bid
+0.0.0.0 wcyrikwbxlrbu.space
 0.0.0.0 wcyrjlszoo.com
 0.0.0.0 wcyvjdpduqxym.site
 0.0.0.0 wcz8hff2kt7rglyc3xjf5r.cfd
@@ -630861,6 +631402,7 @@
 0.0.0.0 webaffiliate.covad.com
 0.0.0.0 webair.com
 0.0.0.0 webalize.net
+0.0.0.0 webalyse.org
 0.0.0.0 webalytics.pw
 0.0.0.0 webanalysis.dev
 0.0.0.0 webanalytics.acs.org
@@ -640206,6 +640748,7 @@
 0.0.0.0 wendyenevan.duckdns.org
 0.0.0.0 wendylady7.duckdns.org
 0.0.0.0 weneor.europcar.co.nz
+0.0.0.0 wenfribble.com
 0.0.0.0 wengesog.net
 0.0.0.0 wenhomeassistant.duckdns.org
 0.0.0.0 wenhua.jiaoshou.com
@@ -640380,6 +640923,7 @@
 0.0.0.0 westbriton.uk.intellitxt.com
 0.0.0.0 westbrookdrive.duckdns.org
 0.0.0.0 westcapitalbank.com
+0.0.0.0 westcasino.io
 0.0.0.0 westcoa.com
 0.0.0.0 westcoastvilla.duckdns.org
 0.0.0.0 westcodex.com
@@ -640407,6 +640951,7 @@
 0.0.0.0 westernunion.tt.omtrdc.net
 0.0.0.0 westernunionbankvn.wixsite.com
 0.0.0.0 westernunioncash.com
+0.0.0.0 westernuniondirect.com
 0.0.0.0 westernunionglobal.112.2o7.net
 0.0.0.0 westernunions6886z.weebly.com
 0.0.0.0 westeros.go2cloud.org
@@ -640774,6 +641319,7 @@
 0.0.0.0 wfzvjbdicihe.com
 0.0.0.0 wg-3xr.duckdns.org
 0.0.0.0 wg-aff.com
+0.0.0.0 wg-casino.net
 0.0.0.0 wg-domocasa.duckdns.org
 0.0.0.0 wg-gesucht.de.intellitxt.com
 0.0.0.0 wg-interface.minafiler.duckdns.org
@@ -641104,6 +641650,7 @@
 0.0.0.0 whastpp-join18grup.duckdns.org
 0.0.0.0 whastppivitewa.duckdns.org
 0.0.0.0 whastsapp2021viral.duckdns.org
+0.0.0.0 whastsaqq.com
 0.0.0.0 what-delay.duckdns.org
 0.0.0.0 whatabouthotladies.com
 0.0.0.0 whataboutnews.com
@@ -642228,6 +642775,7 @@
 0.0.0.0 whorim.duckdns.org
 0.0.0.0 whorledebbets.cyou
 0.0.0.0 whorlefrisky.cfd
+0.0.0.0 whorlekiddush.com
 0.0.0.0 whorltheines.cfd
 0.0.0.0 whorlyoclock.cyou
 0.0.0.0 whoroaza.com
@@ -643543,6 +644091,7 @@
 0.0.0.0 windcreekcasino.com
 0.0.0.0 windefender.net
 0.0.0.0 windermereha.duckdns.org
+0.0.0.0 windettacasino.io
 0.0.0.0 windfallicontelegraph.com
 0.0.0.0 windfallleavebrawl.com
 0.0.0.0 windfallstudio.com
@@ -643551,6 +644100,7 @@
 0.0.0.0 windgat.duckdns.org
 0.0.0.0 windgetbook.info
 0.0.0.0 windglass.duckdns.org
+0.0.0.0 winding-bus.pro
 0.0.0.0 winding-coffee.pro
 0.0.0.0 winding-hurt.com
 0.0.0.0 windingentrance.pro
@@ -644370,6 +644920,7 @@
 0.0.0.0 wj3004.duckdns.org
 0.0.0.0 wj83.casino
 0.0.0.0 wj8i1rlp2b.com
+0.0.0.0 wjabavmlt.com
 0.0.0.0 wjavelurhgx.com
 0.0.0.0 wjaytxdlmpbtp.site
 0.0.0.0 wjbcr.com
@@ -644418,6 +644969,7 @@
 0.0.0.0 wjieeshauugup.website
 0.0.0.0 wjirnevntjlfn.space
 0.0.0.0 wjjctwzslr.duckdns.org
+0.0.0.0 wjjdgthkjgijy.site
 0.0.0.0 wjjf.com
 0.0.0.0 wjjjmruwucuibfj.com
 0.0.0.0 wjjsskhcqrsbg.com
@@ -644442,6 +644994,7 @@
 0.0.0.0 wjnidjxjkingy.website
 0.0.0.0 wjnkvhlgvixx.com
 0.0.0.0 wjnpqpdvwh.duckdns.org
+0.0.0.0 wjnvdqkjmphsd.space
 0.0.0.0 wjobab.planet-puzzles.com
 0.0.0.0 wjodtshzu.com
 0.0.0.0 wjoknteqd.com
@@ -644487,6 +645040,7 @@
 0.0.0.0 wjwml.sa-roc.com
 0.0.0.0 wjwnubjrgbmic.site
 0.0.0.0 wjwontqlqchq.com
+0.0.0.0 wjwwkdibflcuv.space
 0.0.0.0 wjxdmbftniafy.website
 0.0.0.0 wjxgjenkjajbw.site
 0.0.0.0 wjxjkwqbqvtsr.space
@@ -644574,6 +645128,7 @@
 0.0.0.0 wkiuklpbsr.com
 0.0.0.0 wkiwbzibawekt.online
 0.0.0.0 wkjcdukkwcvr.com
+0.0.0.0 wkjomefpqnngq.online
 0.0.0.0 wkjvzljmxdzni.top
 0.0.0.0 wkjwumtex3.com
 0.0.0.0 wkjwwmpwrh.duckdns.org
@@ -644994,6 +645549,7 @@
 0.0.0.0 wmeltxtifc.duckdns.org
 0.0.0.0 wmemsnhgldd.ru
 0.0.0.0 wmeng.feihuadns.com
+0.0.0.0 wmeodfqac.in
 0.0.0.0 wmeojqkkwm.duckdns.org
 0.0.0.0 wmeoznybzmddz.space
 0.0.0.0 wmeqoborqbkjw.top
@@ -646459,6 +647015,7 @@
 0.0.0.0 wowgwmezvkuav.site
 0.0.0.0 wowhofoo.com
 0.0.0.0 wowinterface.us.intellitxt.com
+0.0.0.0 wowjcdpdfyogo.space
 0.0.0.0 wowjogsot.com
 0.0.0.0 wowjpivplr.duckdns.org
 0.0.0.0 wowlink.ru
@@ -646658,6 +647215,9 @@
 0.0.0.0 wpdstat.com
 0.0.0.0 wpe-client02-vm4.net.mydays.de
 0.0.0.0 wpeivromesxa.com
+0.0.0.0 wpengine-gastro.org
+0.0.0.0 wpengine-myloenergy.com
+0.0.0.0 wpengine-parlaclinic.com
 0.0.0.0 wpengine.7eer.net
 0.0.0.0 wpengine.ada.support
 0.0.0.0 wpengine.surveygizmo.com
@@ -647856,6 +648416,7 @@
 0.0.0.0 wtdbvojznk.duckdns.org
 0.0.0.0 wtdiimbvnn.duckdns.org
 0.0.0.0 wtdivwvldpykn.bid
+0.0.0.0 wtdjaquuyfeae.space
 0.0.0.0 wtdome.com
 0.0.0.0 wtdpkq.tausendkind.de
 0.0.0.0 wtdshzjdlppil.online
@@ -648464,6 +649025,7 @@
 0.0.0.0 wvyjicdtzesrd.website
 0.0.0.0 wvykoqi.kobocandles.com
 0.0.0.0 wvyrjaskgtuxx.online
+0.0.0.0 wvytgefhjslwp.website
 0.0.0.0 wvyyuwtuefgdl.space
 0.0.0.0 wvyzrjkcwqfut.site
 0.0.0.0 wvzd.cn
@@ -691344,6 +691906,7 @@
 0.0.0.0 x6m3p5.musiqa.pl
 0.0.0.0 x6ud86o8664ey.duckdns.org
 0.0.0.0 x6y1.com
+0.0.0.0 x6y2o1byx1f5oik2mj35te5l5uyrjr6.rest
 0.0.0.0 x7.adr.ia.br
 0.0.0.0 x7.hebiichigo.com
 0.0.0.0 x7.ifdef.jp
@@ -691997,6 +692560,7 @@
 0.0.0.0 xcgmuc.autotie.fi
 0.0.0.0 xcgpdf.beautygarage.jp
 0.0.0.0 xcgqfltvwjepr.space
+0.0.0.0 xcgytoiykzxml.website
 0.0.0.0 xcgzme.mnogomebeli.com
 0.0.0.0 xch-global.media.net
 0.0.0.0 xch.media.net
@@ -692229,6 +692793,7 @@
 0.0.0.0 xdktadxavtybm.website
 0.0.0.0 xdkwsh.farmacialoreto.it
 0.0.0.0 xdkzytdusn.duckdns.org
+0.0.0.0 xdlaaefyhlfgg.site
 0.0.0.0 xdlbfzopnshaa.site
 0.0.0.0 xdlipr.icu
 0.0.0.0 xdlmsvhhsvsp.com
@@ -692527,6 +693092,7 @@
 0.0.0.0 xeskwwyucqaki.site
 0.0.0.0 xeskxcudcn.duckdns.org
 0.0.0.0 xesldysyhw.duckdns.org
+0.0.0.0 xetcsmscnzrms.site
 0.0.0.0 xetcwccnfdudu.online
 0.0.0.0 xeth.duckdns.org
 0.0.0.0 xethugomrac.com.vn
@@ -693849,6 +694415,7 @@
 0.0.0.0 xlgqoxvlwajus.site
 0.0.0.0 xlgwkrqwjnopd.online
 0.0.0.0 xlgyiitiel.duckdns.org
+0.0.0.0 xlgyrtvusrqrc.online
 0.0.0.0 xlhdtn.hugendubel.de
 0.0.0.0 xlhhawtuhmnxw.site
 0.0.0.0 xlhhbtve.com
@@ -696562,6 +697129,7 @@
 0.0.0.0 xspxdhkcaplhza.com
 0.0.0.0 xsqltdwuccamf.space
 0.0.0.0 xsqnbjvylfrbw.website
+0.0.0.0 xsqrsuwlbqsui.space
 0.0.0.0 xsqsskomtwkmw.space
 0.0.0.0 xsquare.scloud.letv.com
 0.0.0.0 xsqylzml.com
@@ -696777,6 +697345,7 @@
 0.0.0.0 xtmhzidqppsit.online
 0.0.0.0 xtmjaetqtbm.com
 0.0.0.0 xtmrvarjum.duckdns.org
+0.0.0.0 xtmsn.xyz
 0.0.0.0 xtmtp.transhero.com
 0.0.0.0 xtmuasvldoiz.com
 0.0.0.0 xtmwxdibqcgzh.site
@@ -697340,6 +697909,7 @@
 0.0.0.0 xwlptajihmbkz.space
 0.0.0.0 xwmbaxufcdxb.com
 0.0.0.0 xwmcxqcxipcln.site
+0.0.0.0 xwmpyyfvitkoe.site
 0.0.0.0 xwnakfcdldo.com
 0.0.0.0 xwne.wcdn.co.il
 0.0.0.0 xwnfmfvkxzbti.site
@@ -698120,6 +698690,7 @@
 0.0.0.0 xznynq.kubii.fr
 0.0.0.0 xzo.jp
 0.0.0.0 xzocmkmmnvf1pry66blurwvvuh1t6qo86ie.cfd
+0.0.0.0 xzohglhkiaudq.online
 0.0.0.0 xzooijyamgudj.online
 0.0.0.0 xzooimhkjiwp.com
 0.0.0.0 xzoxfwmmnnnjfv.com
@@ -698151,6 +698722,7 @@
 0.0.0.0 xztms.com
 0.0.0.0 xztqfj.dreamvs.jp
 0.0.0.0 xztsmbznuwyo.com
+0.0.0.0 xzttyt.xyz
 0.0.0.0 xztu45il6ccxejlyi.rest
 0.0.0.0 xzubryvjczdjo.website
 0.0.0.0 xzumxlpjeasmc.website
@@ -699507,6 +700079,7 @@
 0.0.0.0 yebberdog.duckdns.org
 0.0.0.0 yebdjlaatm.duckdns.org
 0.0.0.0 yebjggrs.com
+0.0.0.0 yebocasino.io
 0.0.0.0 yeboexwt.bid
 0.0.0.0 yebojewh.com
 0.0.0.0 yebrptpwuf.duckdns.org
@@ -699842,6 +700415,7 @@
 0.0.0.0 yewopizmpe.duckdns.org
 0.0.0.0 yewrcd.govoyages.com
 0.0.0.0 yewsgooney.com
+0.0.0.0 yewtcfzhoupat.site
 0.0.0.0 yexcultchwending.cfd
 0.0.0.0 yexex.comfortykive.xyz
 0.0.0.0 yexhsrfcrukeg.online
@@ -699849,6 +700423,7 @@
 0.0.0.0 yext.com
 0.0.0.0 yextevents.com
 0.0.0.0 yextstatic.com
+0.0.0.0 yexzbvhqnhree.website
 0.0.0.0 yeyddgjqpwya.com
 0.0.0.0 yeyeyun.com
 0.0.0.0 yeyjll.pandacraft.com
@@ -700754,6 +701329,7 @@
 0.0.0.0 yjwresfmrp.duckdns.org
 0.0.0.0 yjwtolgjjeky.com
 0.0.0.0 yjwtxskmswcjc.com
+0.0.0.0 yjwueilusfjac.website
 0.0.0.0 yjwumvme.com
 0.0.0.0 yjwwvrsb.juicebox.ai
 0.0.0.0 yjwwvrsb.juicebox.work
@@ -700874,6 +701450,7 @@
 0.0.0.0 ykqapk.aboutyou.si
 0.0.0.0 ykqpbuqpfjsh.com
 0.0.0.0 ykrabkjoqurvl.online
+0.0.0.0 ykrkjeggffskh.space
 0.0.0.0 ykrqwjjwkr.duckdns.org
 0.0.0.0 ykrsorluybndt.website
 0.0.0.0 yksalenlqmlto.website
@@ -701406,6 +701983,7 @@
 0.0.0.0 ynpnhc.duloren.com.br
 0.0.0.0 ynppqrvsmwfpz.space
 0.0.0.0 ynpsubtm.com
+0.0.0.0 ynqcvtvnmzrtw.site
 0.0.0.0 ynqlljbhp.com
 0.0.0.0 ynqmordtj.com
 0.0.0.0 ynrbxyxmvihoydoduefogolpzgdlpnejalxldwjlnsolmismqd.com
@@ -702527,6 +703105,7 @@
 0.0.0.0 yqohoxwuyu.club
 0.0.0.0 yqopmxeyoaveu.online
 0.0.0.0 yqorgvppzo.duckdns.org
+0.0.0.0 yqorjainadzwy.site
 0.0.0.0 yqorwz.weisshaus.at
 0.0.0.0 yqorzujwvl.duckdns.org
 0.0.0.0 yqpezehyua.duckdns.org
@@ -703275,6 +703854,7 @@
 0.0.0.0 yukjoingrupwa-kaka7.duckdns.org
 0.0.0.0 yukkelfizzing.rest
 0.0.0.0 yuko.duckdns.org
+0.0.0.0 yukongold-casino.io
 0.0.0.0 yukongold.casino
 0.0.0.0 yukongoldinfo.com
 0.0.0.0 yukongt300ex.duckdns.org
@@ -703653,6 +704233,7 @@
 0.0.0.0 ywadslkhaya.review
 0.0.0.0 ywalclekbfxew.website
 0.0.0.0 ywanmp.misharp.co.kr
+0.0.0.0 ywasssvozjbewl.com
 0.0.0.0 ywavworkhub.com
 0.0.0.0 ywayoh.ecipo.hu
 0.0.0.0 ywbcdeyqgfzx.com
@@ -703683,6 +704264,7 @@
 0.0.0.0 ywfevfyryx.duckdns.org
 0.0.0.0 ywfkyljiol.duckdns.org
 0.0.0.0 ywfnsripji.duckdns.org
+0.0.0.0 ywfvhftzuippz.site
 0.0.0.0 ywfwgkclolrob.space
 0.0.0.0 ywfxjkoaeiojz.site
 0.0.0.0 ywfycv.baby-products.ru
@@ -705706,6 +706288,7 @@
 0.0.0.0 zcijuefwiulzc.online
 0.0.0.0 zcinaovb.com
 0.0.0.0 zcinuvwb.tvahjulsmastarna.se
+0.0.0.0 zciwsgpszgitr.website
 0.0.0.0 zciycgyibr.duckdns.org
 0.0.0.0 zcjemo.alwaysfashion.com
 0.0.0.0 zcjfiqrcsz.duckdns.org
@@ -706017,6 +706600,7 @@
 0.0.0.0 zdwwtt.82plus.co.kr
 0.0.0.0 zdx5.destinia.pe
 0.0.0.0 zdxbbkrszh.duckdns.org
+0.0.0.0 zdxpress.com
 0.0.0.0 zdybhgdlpashv.website
 0.0.0.0 zdydvjzexmp.com
 0.0.0.0 zdyekmzkcijhy.space
@@ -706353,6 +706937,7 @@
 0.0.0.0 zenis15.net
 0.0.0.0 zeniteri.com
 0.0.0.0 zenitfondo.store
+0.0.0.0 zenith.guide
 0.0.0.0 zenithaccru.com
 0.0.0.0 zenithai.digital
 0.0.0.0 zenithhubcasino.com
@@ -706691,6 +707276,7 @@
 0.0.0.0 zesxzldriqbe.com
 0.0.0.0 zet-casino-ca.com
 0.0.0.0 zet-casino.com
+0.0.0.0 zet-casino.io
 0.0.0.0 zetacasinohouse.com
 0.0.0.0 zetachung.duckdns.org
 0.0.0.0 zetadeo.com
@@ -706820,6 +707406,7 @@
 0.0.0.0 zfbbrgleal.duckdns.org
 0.0.0.0 zfbksptnpm.duckdns.org
 0.0.0.0 zfbnzfyciqzreh.com
+0.0.0.0 zfbtyicysqsyo.site
 0.0.0.0 zfc2ul88s.top
 0.0.0.0 zfcbuhkbpmbwy.space
 0.0.0.0 zfccd.mylifeforce.com
@@ -706913,6 +707500,7 @@
 0.0.0.0 zftawvsbia.duckdns.org
 0.0.0.0 zftces.hoiku-job.net
 0.0.0.0 zftgljkhrdze.com
+0.0.0.0 zftrddvyha.com
 0.0.0.0 zftrez.unisportstore.no
 0.0.0.0 zfubrpobdf.bid
 0.0.0.0 zfueggndiarke.site
@@ -708068,6 +708656,7 @@
 0.0.0.0 zk7bgg5hv92lw.7gq8uw43vt97ii542rxz3on1.cyou
 0.0.0.0 zk8.zeroredirect1.com
 0.0.0.0 zk9.zeroredirect1.com
+0.0.0.0 zkagoxzusyrsk.site
 0.0.0.0 zkazimxauj.duckdns.org
 0.0.0.0 zkbkat.com
 0.0.0.0 zkbkcdhieqcoev.com
@@ -708195,6 +708784,7 @@
 0.0.0.0 zktxcubafeqen.online
 0.0.0.0 zkubbbgtql.duckdns.org
 0.0.0.0 zkubkacp.com
+0.0.0.0 zkufifkkyarg.in
 0.0.0.0 zkupmhrzcfftz.website
 0.0.0.0 zkurncormodqp.space
 0.0.0.0 zkuta.com
@@ -708385,6 +708975,7 @@
 0.0.0.0 zlpndvbzxj.duckdns.org
 0.0.0.0 zlpno.jointitan.com
 0.0.0.0 zlps.xyz
+0.0.0.0 zlq-hy.com
 0.0.0.0 zlqanhqrtjair.website
 0.0.0.0 zlqmf.lillegsbaby.com
 0.0.0.0 zlrlbfigwz.bid
@@ -709644,6 +710235,7 @@
 0.0.0.0 zoafoaho.net
 0.0.0.0 zoagremo.net
 0.0.0.0 zoaheeth.com
+0.0.0.0 zoahvdjztkhne.online
 0.0.0.0 zoaisgughwyvm.space
 0.0.0.0 zoajoathee.com
 0.0.0.0 zoamukulgn.duckdns.org
@@ -710074,6 +710666,7 @@
 0.0.0.0 zorro-zorro-unmaskedx8o64ufr-android-7-3-0-0.mobile-sdk-api.intercom.io
 0.0.0.0 zorro.startickets.com
 0.0.0.0 zorseeckoaroa.net
+0.0.0.0 zortbjmomecqq.site
 0.0.0.0 zortinah.com
 0.0.0.0 zorvenfundholm-ai.com
 0.0.0.0 zorventria.com
@@ -710089,6 +710682,7 @@
 0.0.0.0 zospzfvxkshe.com
 0.0.0.0 zostofou.link
 0.0.0.0 zoszujvvlu.com
+0.0.0.0 zotabetcasino.org
 0.0.0.0 zotabox.com
 0.0.0.0 zotero.pilou97.duckdns.org
 0.0.0.0 zoteromedia.com
@@ -710177,6 +710771,7 @@
 0.0.0.0 zozoter.ru
 0.0.0.0 zozuqxjdtf.duckdns.org
 0.0.0.0 zozvjoawtvxpi.online
+0.0.0.0 zozwk8tq62uhcr.rest
 0.0.0.0 zozwyc.moscot.com
 0.0.0.0 zp-gzs2-yts-a.com
 0.0.0.0 zp.amxpjkhscj24.idy360.com
@@ -710868,6 +711463,7 @@
 0.0.0.0 zsy888wan.com
 0.0.0.0 zsyrq.trqautoparts.com
 0.0.0.0 zsysxy.com
+0.0.0.0 zsyuwsfzjdjam.website
 0.0.0.0 zsyvlccqao.duckdns.org
 0.0.0.0 zsyvsfczfc.duckdns.org
 0.0.0.0 zsywutyrgt.duckdns.org
@@ -710993,6 +711589,7 @@
 0.0.0.0 ztqid.nonomobaby.com
 0.0.0.0 ztqjdjljnmnux.space
 0.0.0.0 ztqnls.lojasrenner.com.br
+0.0.0.0 ztqwwkcdzbbtr.website
 0.0.0.0 ztqxksahputnq.website
 0.0.0.0 ztrack.net
 0.0.0.0 ztrack.online
@@ -711605,6 +712202,7 @@
 0.0.0.0 zwftdkfbbjyydg.com
 0.0.0.0 zwfvzxmc.com
 0.0.0.0 zwg5j61a8.com
+0.0.0.0 zwgcpmylauuqf.site
 0.0.0.0 zwgdcafaup.duckdns.org
 0.0.0.0 zwghopnylxsyk.online
 0.0.0.0 zwgkmkjbey.duckdns.org
@@ -712082,6 +712680,7 @@
 0.0.0.0 zysheptany.com
 0.0.0.0 zyskmonerixtech.com
 0.0.0.0 zyskovia.shop
+0.0.0.0 zythiaastond.com
 0.0.0.0 zythumungull.com
 0.0.0.0 zytoyu.shooos.hu
 0.0.0.0 zytpirwai.net
