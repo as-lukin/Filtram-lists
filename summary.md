@@ -1,5 +1,5 @@
 <!-- STATS_START -->
-> 🕒 Last updated: **2026-12-07 12:19 UTC**  |  🔒 Total unique domains: **5,063,969**
+> 🕒 Last updated: **2026-12-08 13:48 UTC**  |  🔒 Total unique domains: **5,067,981**
 
 | Category | Entries |
 |----------|---------|
@@ -7,9 +7,9 @@
 | Messengers | 70 |
 | Adult Content | 1,078,771 |
 | Gambling & Betting | 302,304 |
-| Ads & Advertising | 713,336 |
+| Ads & Advertising | 715,407 |
 | Trackers & Analytics | 231 |
 | Cryptocurrency | 1,355 |
-| Phishing & Malware | 3,166,136 |
-| **Total (ALL)** | **5,063,969** |
+| Phishing & Malware | 3,168,094 |
+| **Total (ALL)** | **5,067,981** |
 <!-- STATS_END -->
