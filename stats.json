@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-20 08:51 UTC",
-  "total": 5076229,
+  "updated": "2026-12-21 09:53 UTC",
+  "total": 5077063,
   "categories": {
     "social": 1683,
     "messengers": 70,
     "adult": 1090236,
     "gambling": 302304,
-    "ads": 717402,
+    "ads": 717848,
     "tracking": 231,
     "crypto": 1355,
-    "phishing": 3179033
+    "phishing": 3179436
   },
   "services": {
     "telegram": 10,
