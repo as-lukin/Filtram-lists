@@ -1,6 +1,6 @@
 # ==============================================================
 # DNS Blocklist: WeChat
-# Updated: 2026-12-31 09:58 UTC
+# Updated: 2027-01-01 10:26 UTC
 # Format: plain domain (one per line — suffix matching applied by consumers)
 # Total entries: 6
 # Description: messenger | group_id=110

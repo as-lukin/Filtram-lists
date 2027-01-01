@@ -1,6 +1,6 @@
 # ==============================================================
 # DNS Blocklist: LinkedIn
-# Updated: 2026-12-31 09:58 UTC
+# Updated: 2027-01-01 10:26 UTC
 # Format: plain domain (one per line — suffix matching applied by consumers)
 # Total entries: 4
 # Description: social | group_id=132
